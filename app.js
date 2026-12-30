@@ -138,19 +138,23 @@
     return { sha: file.sha, data: normalizeAnnotations(JSON.parse(fromBase64(file.content))) };
   }
 
-  // The GitHub API answers with the newest annotations; the copy served with the page
-  // can lag behind by several minutes, so it is only the fallback.
+  // The copy served with the page shows at once, and can lag behind the saved annotations by several minutes.
+  async function servedAnnotations() {
+    try {
+      const response = await fetchJSON("data/annotations.json", { cache: "no-cache" }, 6000);
+      if (response.ok) return normalizeAnnotations(await response.json());
+    } catch {
+      // A missing copy leaves the page without annotations until the GitHub API answers.
+    }
+    return { issues: {} };
+  }
+
+  // The GitHub API answers with the newest annotations; it is only unreachable or slow.
   async function loadAnnotations() {
     try {
       return (await readAnnotations(state.token)).data;
     } catch {
-      try {
-        const response = await fetchJSON("data/annotations.json", { cache: "no-cache" }, 6000);
-        if (response.ok) return normalizeAnnotations(await response.json());
-      } catch {
-        // An unreachable GitHub leaves the page without annotations.
-      }
-      return { issues: {} };
+      return null;
     }
   }
 
@@ -426,11 +430,10 @@
     const spellings = new Map();
     const totals = new Map();
     for (const issue of data.issues) {
-      for (const label of issue.labels) {
-        const key = label.name.toLowerCase();
-        spellings.set(label.name, (spellings.get(label.name) || 0) + 1);
+      for (const key of new Set(issue.labels.map((label) => label.name.toLowerCase()))) {
         totals.set(key, (totals.get(key) || 0) + 1);
       }
+      for (const label of issue.labels) spellings.set(label.name, (spellings.get(label.name) || 0) + 1);
     }
     const keys = [...totals.keys()].sort(
       (a, b) =>
@@ -819,6 +822,8 @@
   }
 
   async function main() {
+    // The annotations are requested alongside the issue list, so they add no round trip.
+    const served = servedAnnotations();
     try {
       const response = await fetch("data/issues.json", { cache: "no-cache" });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
@@ -850,9 +855,13 @@
       state.current = null;
       rowsEl.querySelector(".is-selected")?.classList.remove("is-selected");
     });
+    state.annotations = await servedAnnotations();
     refresh();
-    state.annotations = await loadAnnotations();
-    refresh();
+    const newest = await loadAnnotations();
+    if (newest) {
+      state.annotations = newest;
+      refresh();
+    }
   }
 
   main();
