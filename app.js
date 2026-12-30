@@ -3,19 +3,36 @@
   "use strict";
 
   const STATUS_LABELS = { awaiting: "待回复", replied: "已回复", acceptance: "待验收", closed: "已关闭" };
+  const MARK_COLORS = { blue: "蓝", orange: "橙", aqua: "青" };
+  const REPO = "Jsheng2019/gitcode-requirements";
+  const BRANCH = "main";
+  const GITHUB_USER = "https://api.github.com/user";
+  const ANNOTATIONS_API = `https://api.github.com/repos/${REPO}/contents/data/annotations.json`;
+  const TOKEN_URL = "https://github.com/settings/personal-access-tokens/new";
+  const TOKEN_KEY = "gitcode-requirements.token";
+  const LOGIN_KEY = "gitcode-requirements.login";
   const CLAMP_HEIGHT = 420;
-  const CHEVRON =
-    '<svg class="chevron" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">' +
-    '<path d="M3.5 6l4.5 4.5L12.5 6" fill="none" stroke="currentColor" stroke-width="1.6" ' +
-    'stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
-  const state = { status: "all", query: "", sort: "created" };
+  const state = {
+    status: "all",
+    query: "",
+    sort: "created_at",
+    dir: "desc",
+    annotations: { issues: {} },
+    token: readSetting(TOKEN_KEY),
+    login: readSetting(LOGIN_KEY),
+    current: null,
+  };
   let data = null;
 
   const byId = (id) => document.getElementById(id);
   const tabsEl = byId("tabs");
-  const listEl = byId("list");
+  const rowsEl = byId("rows");
   const resultEl = byId("result");
+  const noticeEl = byId("notice");
+  const tableEl = document.querySelector(".req-table");
+  const sheetEl = byId("sheet");
+  const sheetBodyEl = byId("sheet-body");
 
   function el(tag, className, text) {
     const node = document.createElement(tag);
@@ -23,6 +40,169 @@
     if (text !== undefined) node.textContent = text;
     return node;
   }
+
+  function readSetting(key) {
+    try {
+      return localStorage.getItem(key);
+    } catch {
+      return null;
+    }
+  }
+
+  function writeSetting(key, value) {
+    try {
+      if (value === null) localStorage.removeItem(key);
+      else localStorage.setItem(key, value);
+    } catch {
+      // Storage can be unavailable in a private window; the page still works without it.
+    }
+  }
+
+  async function fetchJSON(url, options, timeout) {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), timeout);
+    try {
+      return await fetch(url, { ...options, signal: controller.signal });
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  function describeHttp(status) {
+    const reasons = {
+      401: "令牌无效",
+      403: "令牌不可用，或没有这个仓库的写入权限",
+      404: "找不到标注文件，或令牌没有这个仓库的访问权限",
+    };
+    return reasons[status] || `GitHub 返回了 ${status}`;
+  }
+
+  function friendly(error) {
+    if (error.name === "AbortError") return "连接 GitHub 超时，请检查网络";
+    if (error instanceof TypeError) return "无法连接 GitHub，请检查网络";
+    return error.message;
+  }
+
+  function nowText() {
+    return new Date().toLocaleString("sv-SE", { timeZone: "Asia/Shanghai" }).slice(0, 16);
+  }
+
+  function setStatus(node, text, isError) {
+    node.textContent = text;
+    node.classList.toggle("is-error", Boolean(isError));
+  }
+
+  // Annotations are stored in data/annotations.json inside this site's own repository.
+
+  function toBase64(text) {
+    const bytes = new TextEncoder().encode(text);
+    let binary = "";
+    for (const byte of bytes) binary += String.fromCharCode(byte);
+    return btoa(binary);
+  }
+
+  function fromBase64(text) {
+    const binary = atob(text.replace(/\s/g, ""));
+    return new TextDecoder().decode(Uint8Array.from(binary, (char) => char.charCodeAt(0)));
+  }
+
+  function normalizeAnnotations(data) {
+    const issues = {};
+    const records = data && typeof data.issues === "object" ? data.issues : {};
+    for (const [number, record] of Object.entries(records)) {
+      if (!record || typeof record !== "object") continue;
+      issues[number] = {
+        label: typeof record.label === "string" ? record.label : "",
+        note: typeof record.note === "string" ? record.note : "",
+        color: record.color in MARK_COLORS ? record.color : "blue",
+        updated_at: typeof record.updated_at === "string" ? record.updated_at : "",
+        updated_by: typeof record.updated_by === "string" ? record.updated_by : "",
+      };
+    }
+    return { issues };
+  }
+
+  async function readAnnotations(token) {
+    const response = await fetchJSON(
+      ANNOTATIONS_API,
+      { headers: token ? { Authorization: `Bearer ${token}` } : {}, cache: "no-store" },
+      token ? 15000 : 6000,
+    );
+    if (response.status === 404) return { sha: null, data: { issues: {} } };
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const file = await response.json();
+    return { sha: file.sha, data: normalizeAnnotations(JSON.parse(fromBase64(file.content))) };
+  }
+
+  // The GitHub API answers with the newest annotations; the copy served with the page
+  // can lag behind by several minutes, so it is only the fallback.
+  async function loadAnnotations() {
+    try {
+      return (await readAnnotations(state.token)).data;
+    } catch {
+      try {
+        const response = await fetchJSON("data/annotations.json", { cache: "no-cache" }, 6000);
+        if (response.ok) return normalizeAnnotations(await response.json());
+      } catch {
+        // An unreachable GitHub leaves the page without annotations.
+      }
+      return { issues: {} };
+    }
+  }
+
+  async function writeAnnotation(number, record) {
+    // Someone else may save in between: re-read and apply this change on top of theirs.
+    for (let attempt = 0; attempt < 3; attempt++) {
+      const file = await readAnnotations(state.token);
+      if (record) file.data.issues[number] = record;
+      else delete file.data.issues[number];
+      const response = await fetchJSON(
+        ANNOTATIONS_API,
+        {
+          method: "PUT",
+          headers: { Authorization: `Bearer ${state.token}`, "Content-Type": "application/json" },
+          body: JSON.stringify({
+            message: record ? `Annotate #${number}` : `Remove annotation for #${number}`,
+            content: toBase64(JSON.stringify(file.data, null, 1) + "\n"),
+            branch: BRANCH,
+            ...(file.sha ? { sha: file.sha } : {}),
+          }),
+        },
+        20000,
+      );
+      if (response.ok) {
+        state.annotations = file.data;
+        return;
+      }
+      if (response.status !== 409 && response.status !== 422) throw new Error(describeHttp(response.status));
+    }
+    throw new Error("标注刚被别人改动，请再试一次");
+  }
+
+  async function fetchLogin(token) {
+    const response = await fetchJSON(GITHUB_USER, { headers: { Authorization: `Bearer ${token}` } }, 10000);
+    if (!response.ok) throw new Error(describeHttp(response.status));
+    return (await response.json()).login;
+  }
+
+  async function ensureLogin() {
+    if (state.login) return;
+    state.login = await fetchLogin(state.token);
+    writeSetting(LOGIN_KEY, state.login);
+  }
+
+  function annotationOf(number) {
+    return state.annotations.issues[number] || null;
+  }
+
+  function markChip(record) {
+    const chip = el("span", "mark");
+    chip.style.setProperty("--mark", `var(--mark-${record.color})`);
+    chip.append(el("i"), record.label);
+    return chip;
+  }
+
+  // Rendered Markdown
 
   function renderMarkdown(container, markdown) {
     const template = document.createElement("template");
@@ -50,72 +230,8 @@
     container.append(content);
   }
 
-  function labelChips(labels) {
-    const chips = el("span", "chips");
-    for (const label of labels) {
-      const chip = el("span", "chip");
-      const dot = el("i");
-      if (/^#[0-9a-f]{3,8}$/i.test(label.color)) dot.style.setProperty("--chip", label.color);
-      chip.append(dot, label.name);
-      chips.append(chip);
-    }
-    return chips;
-  }
-
-  function fact(term, value) {
-    const cell = el("dd");
-    if (typeof value === "string") cell.textContent = value;
-    else cell.append(value);
-    const row = el("div");
-    row.append(el("dt", "", term), cell);
-    return row;
-  }
-
-  function buildReplies(issue) {
-    const section = el("section");
-    section.append(el("h3", "", "回复记录"));
-    const list = el("ol", "replies");
-    for (const comment of issue.comments) {
-      const item = el("li", "reply");
-      const head = el("div", "reply-head");
-      head.append(el("span", "reply-author", comment.author || "已注销用户"));
-      if (comment.is_author) head.append(el("span", "tag", "本人"));
-      head.append(el("time", "", comment.created_at || ""));
-      item.append(head, el("div", "md"));
-      list.append(item);
-      renderMarkdown(item.lastElementChild, comment.body);
-    }
-    section.append(list);
-    return section;
-  }
-
-  function buildDetail(issue, detail) {
-    const facts = el("dl", "facts");
-    const kind = [issue.type, ...issue.tags].join(" · ");
-    facts.append(fact("类型", kind), fact("优先级", issue.priority || "未填写"));
-    facts.append(fact("标签", labelChips(issue.labels)));
-    facts.append(fact("提交时间", issue.created_at || ""), fact("最近更新", issue.updated_at || ""));
-    if (issue.closed_at) facts.append(fact("关闭时间", issue.closed_at));
-    if (issue.internal_record) {
-      const link = el("a", "", issue.internal_record);
-      link.href = issue.internal_record;
-      link.target = "_blank";
-      link.rel = "noopener noreferrer";
-      facts.append(fact("内部记录", link));
-    }
-    detail.append(facts, el("h3", "", `${issue.type}描述`), el("div", "md"));
-    renderMarkdown(detail.lastElementChild, issue.body);
-    if (issue.comments.length) detail.append(buildReplies(issue));
-
-    const source = el("a", "ghost", `在 GitCode 查看 #${issue.number} ↗`);
-    source.href = issue.url;
-    source.target = "_blank";
-    source.rel = "noopener noreferrer";
-    detail.append(source);
-  }
-
-  function clampLongBlocks(detail) {
-    for (const block of detail.querySelectorAll(".reply .md:not(.measured)")) {
+  function clampLongBlocks(container) {
+    for (const block of container.querySelectorAll(".reply .md:not(.measured)")) {
       block.classList.add("measured");
       if (block.scrollHeight <= CLAMP_HEIGHT) continue;
       const button = el("button", "expand", "展开全文");
@@ -132,76 +248,104 @@
     }
   }
 
-  function buildCard(issue) {
-    const article = el("article", "req");
-    const detail = el("div", "req-detail");
-    detail.id = `req-${issue.number}`;
-    detail.hidden = true;
+  // Requirements table
 
-    const toggle = el("button", "req-toggle");
-    toggle.type = "button";
-    toggle.setAttribute("aria-expanded", "false");
-    toggle.setAttribute("aria-controls", detail.id);
-    toggle.addEventListener("click", () => {
-      const open = toggle.getAttribute("aria-expanded") === "true";
-      toggle.setAttribute("aria-expanded", String(!open));
-      detail.hidden = open;
-      if (open) return;
-      if (!detail.childElementCount) buildDetail(issue, detail);
-      clampLongBlocks(detail);
-    });
+  function statusBadge(issue) {
+    return el("span", `status status-${issue.status}`, STATUS_LABELS[issue.status]);
+  }
 
-    const head = el("span", "req-head");
-    head.append(el("span", `status status-${issue.status}`, STATUS_LABELS[issue.status]), el("span", "tag", issue.type));
-    for (const tag of issue.tags) head.append(el("span", "tag", tag));
-    if (issue.priority) head.append(el("span", "tag", `优先级 ${issue.priority}`));
+  function buildRow(issue) {
+    const row = el("tr", "row");
+    row.dataset.status = issue.status;
+    row.dataset.number = issue.number;
+    row.title = issue.title;
+    const record = annotationOf(issue.number);
 
-    const meta = el("span", "req-meta");
-    meta.append(el("span", "num", `#${issue.number}`), el("span", "", `${issue.created_at.slice(0, 10)} 提交`));
-    meta.append(el("span", "", `${issue.updated_at.slice(0, 10)} 更新`));
-    meta.append(el("span", "", issue.reply_count ? `${issue.reply_count} 条回复` : "暂无回复"));
+    const titleButton = el("button", "title-btn");
+    titleButton.type = "button";
+    if (record) {
+      const dot = el("span", "title-dot");
+      dot.style.setProperty("--mark", record.label ? `var(--mark-${record.color})` : "var(--line-strong)");
+      titleButton.append(dot);
+    }
+    titleButton.append(el("span", "num", `#${issue.number}`), el("span", "title-text", issue.title));
+    const sub = [STATUS_LABELS[issue.status], issue.type, issue.reply_count ? `${issue.reply_count} 条回复` : null, record && record.label];
+    const titleCell = el("td", "c-title");
+    titleCell.append(titleButton, el("span", "row-sub", sub.filter(Boolean).join(" · ")));
 
-    const main = el("span", "req-main");
-    main.append(head, el("span", "req-title", issue.title));
-    if (issue.summary) main.append(el("span", "req-summary", issue.summary));
-    main.append(meta);
-    const chevron = el("span");
-    chevron.innerHTML = CHEVRON;
-    toggle.append(main, chevron);
-    article.append(toggle, detail);
-    return article;
+    const markCell = el("td", "c-mark");
+    if (record) {
+      if (record.label) markCell.append(markChip(record));
+      else {
+        const chip = el("span", "mark");
+        chip.append(el("i", "plain"));
+        markCell.append(chip);
+      }
+      if (record.note) markCell.append(el("span", "mark-note", record.note));
+    }
+
+    const statusCell = el("td", "c-status");
+    statusCell.append(statusBadge(issue));
+    row.append(
+      statusCell,
+      titleCell,
+      el("td", "c-type", issue.type),
+      el("td", "c-date", issue.created_at.slice(0, 10)),
+      el("td", "c-date c-updated", issue.updated_at.slice(0, 10)),
+      el("td", "c-count", String(issue.reply_count)),
+      markCell,
+    );
+    row.addEventListener("click", () => openSheet(issue, row));
+    return row;
   }
 
   function searchText(issue) {
-    const labels = issue.labels.map((label) => label.name).join(" ");
-    return [issue.number, issue.title, issue.summary, issue.body, issue.type, ...issue.tags, labels, STATUS_LABELS[issue.status]]
+    const record = annotationOf(issue.number);
+    return [
+      issue.number,
+      issue.title,
+      issue.summary,
+      issue.body,
+      issue.type,
+      ...issue.tags,
+      ...issue.labels.map((label) => label.name),
+      STATUS_LABELS[issue.status],
+      record ? record.label : "",
+      record ? record.note : "",
+    ]
       .join(" ")
       .toLowerCase();
   }
 
   function visibleIssues() {
     const query = state.query.trim().toLowerCase();
-    const shown = data.issues.filter(
-      (issue) =>
-        (state.status === "all" || issue.status === state.status) &&
-        (!query || issue.search.includes(query)),
-    );
-    const key = state.sort === "updated" ? "updated_at" : "created_at";
-    return shown.slice().sort((a, b) => b[key].localeCompare(a[key]));
+    const factor = state.dir === "desc" ? -1 : 1;
+    return data.issues
+      .filter(
+        (issue) =>
+          (state.status === "all" || issue.status === state.status) && (!query || issue.search.includes(query)),
+      )
+      .sort((a, b) =>
+        state.sort === "reply_count"
+          ? factor * (a.reply_count - b.reply_count)
+          : factor * a[state.sort].localeCompare(b[state.sort]),
+      );
   }
 
-  function renderList() {
+  function renderRows() {
     const shown = visibleIssues();
     const query = state.query.trim();
     const filtered = state.status !== "all" || query !== "";
-    listEl.replaceChildren(...shown.map(buildCard));
-    resultEl.replaceChildren(document.createTextNode(filtered ? `筛选出 ${shown.length} 条` : `共 ${shown.length} 条`));
-    if (!shown.length) {
-      const message = query ? `没有找到与“${query}”匹配的需求` : "这个状态下暂无需求";
-      resultEl.firstChild.textContent = message;
-      listEl.replaceChildren(el("p", "notice", message));
+    rowsEl.replaceChildren(...shown.map(buildRow));
+    tableEl.hidden = shown.length === 0;
+    noticeEl.hidden = shown.length !== 0;
+    if (!shown.length) noticeEl.textContent = query ? `没有找到与“${query}”匹配的需求` : "这个状态下暂无需求";
+    if (state.current) {
+      rowsEl.querySelector(`.row[data-number="${state.current.number}"]`)?.classList.add("is-selected");
     }
+    resultEl.replaceChildren();
     if (filtered) {
+      resultEl.append(document.createTextNode(`筛选出 ${shown.length} 条`));
       const clear = el("button", "link-button", "清除筛选");
       clear.type = "button";
       clear.addEventListener("click", clearFilters);
@@ -209,12 +353,28 @@
     }
   }
 
+  function syncSortHeaders() {
+    for (const button of document.querySelectorAll(".sort")) {
+      const cell = button.closest("th");
+      if (button.dataset.key === state.sort) {
+        cell.setAttribute("aria-sort", state.dir === "desc" ? "descending" : "ascending");
+      } else cell.removeAttribute("aria-sort");
+    }
+  }
+
+  function applySort(key) {
+    if (state.sort === key) state.dir = state.dir === "desc" ? "asc" : "desc";
+    else Object.assign(state, { sort: key, dir: "desc" });
+    syncSortHeaders();
+    renderRows();
+  }
+
   function clearFilters() {
     state.status = "all";
     state.query = "";
     byId("search").value = "";
     syncTabs();
-    renderList();
+    renderRows();
   }
 
   function syncTabs() {
@@ -234,13 +394,309 @@
         tab.addEventListener("click", () => {
           state.status = key;
           syncTabs();
-          renderList();
+          renderRows();
         });
         return tab;
       }),
     );
     syncTabs();
   }
+
+  // Record sheet
+
+  function fact(term, value) {
+    const cell = el("dd");
+    if (typeof value === "string") cell.textContent = value;
+    else cell.append(value);
+    const row = el("div");
+    row.append(el("dt", "", term), cell);
+    return row;
+  }
+
+  function labelChips(labels) {
+    const chips = el("span", "chips");
+    for (const label of labels) {
+      const chip = el("span", "chip");
+      const dot = el("i");
+      if (/^#[0-9a-f]{3,8}$/i.test(label.color)) dot.style.setProperty("--chip", label.color);
+      chip.append(dot, label.name);
+      chips.append(chip);
+    }
+    return chips;
+  }
+
+  function sectionTitle(text) {
+    return el("h3", "section-title", text);
+  }
+
+  function buildFacts(issue) {
+    const facts = el("dl", "facts");
+    facts.append(fact("提交时间", issue.created_at || ""), fact("最近更新", issue.updated_at || ""));
+    if (issue.closed_at) facts.append(fact("关闭时间", issue.closed_at));
+    facts.append(fact("优先级", issue.priority || "未填写"), fact("标签", labelChips(issue.labels)));
+    if (issue.internal_record) {
+      const link = el("a", "", "查看内部记录");
+      link.href = issue.internal_record;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      facts.append(fact("内部记录", link));
+    }
+    return facts;
+  }
+
+  function buildReplies(issue) {
+    const list = el("ol", "replies");
+    for (const comment of issue.comments) {
+      const item = el("li", "reply");
+      const head = el("div", "reply-head");
+      head.append(el("span", "reply-author", comment.author || "已注销用户"));
+      if (comment.is_author) head.append(el("span", "tag", "本人"));
+      head.append(el("time", "", comment.created_at || ""));
+      item.append(head, el("div", "md"));
+      list.append(item);
+      renderMarkdown(item.lastElementChild, comment.body);
+    }
+    return list;
+  }
+
+  function buildSheetBody(issue) {
+    const body = el("div");
+    const statusLine = el("div", "sheet-status");
+    statusLine.append(statusBadge(issue), el("span", "sheet-kind", [issue.type, ...issue.tags].join(" · ")));
+    const title = el("h2", "sheet-title", issue.title);
+    title.id = "sheet-title";
+    const description = el("div", "md");
+    body.append(statusLine, title, buildFacts(issue), annotationSection(issue), sectionTitle(`${issue.type}描述`), description);
+    renderMarkdown(description, issue.body);
+    if (issue.comments.length) body.append(sectionTitle("回复记录"), buildReplies(issue));
+    sheetBodyEl.replaceChildren(body);
+  }
+
+  function openSheet(issue, row) {
+    rowsEl.querySelector(".is-selected")?.classList.remove("is-selected");
+    row.classList.add("is-selected");
+    // Closing the sheet returns focus here, so the row stays usable from the keyboard.
+    row.querySelector(".title-btn").focus({ preventScroll: true });
+    state.current = issue;
+    byId("sheet-number").textContent = `#${issue.number}`;
+    byId("sheet-link").href = issue.url;
+    buildSheetBody(issue);
+    if (!sheetEl.open) sheetEl.showModal();
+    sheetEl.focus({ preventScroll: true });
+    clampLongBlocks(sheetBodyEl);
+  }
+
+  // Annotation editing
+
+  function annotationSection(issue) {
+    const section = el("section");
+    const holder = el("div");
+    section.append(sectionTitle("标注"), holder);
+    renderAnnotationView(issue, holder);
+    return section;
+  }
+
+  function renderAnnotationView(issue, holder) {
+    holder.replaceChildren();
+    const record = annotationOf(issue.number);
+    if (!record) {
+      const add = el("button", "btn-quiet", "添加标注");
+      add.type = "button";
+      add.addEventListener("click", () => startEditing(issue, holder));
+      holder.append(add);
+      return;
+    }
+    const view = el("div", "annot-view");
+    if (record.label) view.append(markChip(record));
+    if (record.note) view.append(el("p", "annot-note", record.note));
+    const meta = [record.updated_by, record.updated_at && `标注于 ${record.updated_at}`].filter(Boolean).join(" ");
+    if (meta) view.append(el("div", "annot-meta", meta));
+    const edit = el("button", "btn-quiet", "编辑");
+    edit.type = "button";
+    edit.addEventListener("click", () => startEditing(issue, holder));
+    const remove = el("button", "btn-quiet btn-danger", "删除");
+    remove.type = "button";
+    remove.addEventListener("click", async () => {
+      if (!remove.classList.contains("is-arming")) {
+        remove.classList.add("is-arming");
+        remove.textContent = "再点一次确认删除";
+        setTimeout(() => {
+          remove.classList.remove("is-arming");
+          remove.textContent = "删除";
+        }, 4000);
+        return;
+      }
+      remove.disabled = true;
+      try {
+        await writeAnnotation(issue.number, null);
+        renderRows();
+        renderAnnotationView(issue, holder);
+      } catch (error) {
+        setStatus(status, `删除失败：${friendly(error)}`, true);
+      }
+      remove.disabled = false;
+    });
+    const status = el("p", "form-status");
+    status.setAttribute("role", "status");
+    const actions = el("div", "annot-actions");
+    actions.append(edit, remove, status);
+    view.append(actions);
+    holder.append(view);
+  }
+
+  function startEditing(issue, holder) {
+    if (state.token) renderAnnotationEditor(issue, holder);
+    else renderTokenForm(issue, holder);
+  }
+
+  function renderTokenForm(issue, holder) {
+    const form = el("form", "annot-form");
+    const input = el("input", "text-input");
+    Object.assign(input, { type: "password", required: true, autocomplete: "off" });
+    input.placeholder = "GitHub 个人访问令牌";
+    const verify = el("button", "btn", "验证并继续");
+    verify.type = "submit";
+    const cancel = el("button", "btn-quiet", "取消");
+    cancel.type = "button";
+    cancel.addEventListener("click", () => renderAnnotationView(issue, holder));
+    const row = el("div", "form-row");
+    row.append(input, verify, cancel);
+    const status = el("p", "form-status");
+    status.setAttribute("role", "status");
+    const need = el("p", "hint");
+    need.append(document.createTextNode(`保存标注需要一个对仓库 ${REPO} 有写入权限的 GitHub 个人访问令牌。令牌只保存在当前浏览器里。`));
+    const create = el("p", "hint");
+    const link = el("a", "", "在 GitHub 上创建");
+    link.href = TOKEN_URL;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    create.append(document.createTextNode("还没有令牌？"), link, document.createTextNode("。创建时只授权这一个仓库，并把 Contents 权限设为读写。"));
+    form.append(need, create, row, status);
+    holder.replaceChildren(form);
+    input.focus();
+    form.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      const token = input.value.trim();
+      verify.disabled = true;
+      setStatus(status, "正在验证令牌…");
+      try {
+        const login = await fetchLogin(token);
+        state.token = token;
+        state.login = login;
+        writeSetting(TOKEN_KEY, token);
+        writeSetting(LOGIN_KEY, login);
+        renderAnnotationEditor(issue, holder);
+      } catch (error) {
+        setStatus(status, `令牌未通过验证：${friendly(error)}`, true);
+      }
+      verify.disabled = false;
+    });
+  }
+
+  function field(name, control) {
+    const row = el(control.matches("input, textarea") ? "label" : "div", "field");
+    row.append(el("span", "form-label", name), control);
+    return row;
+  }
+
+  function renderAnnotationEditor(issue, holder) {
+    const existing = annotationOf(issue.number) || { color: "blue" };
+    const form = el("form", "annot-form");
+
+    const swatches = el("div", "swatches");
+    swatches.setAttribute("role", "radiogroup");
+    swatches.setAttribute("aria-label", "标记颜色");
+    for (const [color, name] of Object.entries(MARK_COLORS)) {
+      const option = el("label", "swatch");
+      option.style.setProperty("--mark", `var(--mark-${color})`);
+      const radio = el("input");
+      radio.type = "radio";
+      radio.name = "mark-color";
+      radio.value = color;
+      radio.checked = color === existing.color;
+      radio.setAttribute("aria-label", `${name}色`);
+      option.append(radio);
+      swatches.append(option);
+    }
+
+    const labelInput = el("input", "text-input");
+    Object.assign(labelInput, { type: "text", maxLength: 20 });
+    labelInput.placeholder = "标记，如“重点”，可留空";
+    labelInput.value = existing.label || "";
+    const noteInput = el("textarea", "text-input");
+    Object.assign(noteInput, { rows: 3, maxLength: 1000 });
+    noteInput.placeholder = "备注，可留空";
+    noteInput.value = existing.note || "";
+
+    const picks = el("div", "picks");
+    const used = new Map();
+    for (const record of Object.values(state.annotations.issues)) {
+      if (record.label && !used.has(record.label)) used.set(record.label, record.color);
+    }
+    if (used.size) {
+      picks.append(el("span", "form-label", "已用过的标记"));
+      for (const [label, color] of used) {
+        const pick = el("button", "pick");
+        pick.type = "button";
+        pick.style.setProperty("--mark", `var(--mark-${color})`);
+        pick.append(el("i"), label);
+        pick.addEventListener("click", () => {
+          labelInput.value = label;
+          swatches.querySelector(`input[value="${color}"]`).checked = true;
+        });
+        picks.append(pick);
+      }
+    }
+
+    const status = el("p", "form-status");
+    status.setAttribute("role", "status");
+    const save = el("button", "btn", "保存");
+    save.type = "submit";
+    const cancel = el("button", "btn-quiet", "取消");
+    cancel.type = "button";
+    cancel.addEventListener("click", () => renderAnnotationView(issue, holder));
+    const forget = el("button", "link-button", "清除本浏览器的令牌");
+    forget.type = "button";
+    forget.addEventListener("click", () => {
+      state.token = null;
+      state.login = null;
+      writeSetting(TOKEN_KEY, null);
+      writeSetting(LOGIN_KEY, null);
+      renderAnnotationView(issue, holder);
+    });
+    const actions = el("div", "form-row");
+    actions.append(save, cancel, status, forget);
+
+    form.append(field("颜色", swatches), picks, field("标记", labelInput), field("备注", noteInput), actions);
+    holder.replaceChildren(form);
+    labelInput.focus();
+
+    form.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      const label = labelInput.value.trim();
+      const note = noteInput.value.trim();
+      if (!label && !note) return setStatus(status, "标记和备注至少填一项。", true);
+      save.disabled = true;
+      setStatus(status, "正在保存…");
+      try {
+        await ensureLogin();
+        await writeAnnotation(issue.number, {
+          label,
+          note,
+          color: swatches.querySelector("input:checked").value,
+          updated_at: nowText(),
+          updated_by: state.login,
+        });
+        renderRows();
+        renderAnnotationView(issue, holder);
+      } catch (error) {
+        setStatus(status, `保存失败：${friendly(error)}`, true);
+      }
+      save.disabled = false;
+    });
+  }
+
+  // Start
 
   function renderHead() {
     const repo = el("a", "", data.repo);
@@ -252,7 +708,7 @@
       repo,
       document.createTextNode(` 的需求与问题，共 ${data.issues.length} 条。`),
     );
-    byId("stamp").textContent = `数据导出于 ${data.generated_at}，是导出时的快照；最新状态以 GitCode 上的 issue 为准。`;
+    byId("stamp").textContent = `数据导出于 ${data.generated_at}（北京时间）`;
   }
 
   async function main() {
@@ -261,24 +717,32 @@
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       data = await response.json();
     } catch (error) {
-      listEl.replaceChildren(
-        el("p", "notice", `需求数据加载失败（${error.message}）。请通过网页地址访问本页面，而不是直接打开本地文件。`),
-      );
+      noticeEl.textContent = `需求数据加载失败（${error.message}）。请通过网页地址访问本页面，而不是直接打开本地文件。`;
       byId("lede").textContent = "需求数据未能加载。";
       return;
     }
-    for (const issue of data.issues) issue.search = searchText(issue);
+    const refresh = () => {
+      for (const issue of data.issues) issue.search = searchText(issue);
+      renderRows();
+    };
     renderHead();
     buildTabs();
     byId("search").addEventListener("input", (event) => {
       state.query = event.target.value;
-      renderList();
+      refresh();
     });
-    byId("sort").addEventListener("change", (event) => {
-      state.sort = event.target.value;
-      renderList();
+    for (const button of document.querySelectorAll(".sort")) button.addEventListener("click", () => applySort(button.dataset.key));
+    byId("sheet-close").addEventListener("click", () => sheetEl.close());
+    sheetEl.addEventListener("click", (event) => {
+      if (event.target === sheetEl) sheetEl.close();
     });
-    renderList();
+    sheetEl.addEventListener("close", () => {
+      state.current = null;
+      rowsEl.querySelector(".is-selected")?.classList.remove("is-selected");
+    });
+    refresh();
+    state.annotations = await loadAnnotations();
+    refresh();
   }
 
   main();

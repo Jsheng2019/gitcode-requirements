@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>GitCode 需求跟踪</title>
-  <meta name="description" content="liujinsheng7 提交到 GitCode 的需求与问题：处理状态、优先级、描述和回复记录。">
+  <meta name="description" content="liujinsheng7 提交到 GitCode 的需求与问题：处理状态、标注、描述和回复记录。">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2317191d'/%3E%3Cpath d='M8 11h16M8 16h11M8 21h7' stroke='%23fff' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -18,31 +18,48 @@
 
     <div class="toolbar">
       <div class="tabs" id="tabs" role="group" aria-label="按状态筛选"></div>
-      <div class="tools">
-        <label class="search">
-          <span class="sr-only">搜索需求</span>
-          <input id="search" type="search" placeholder="搜索标题、描述或编号" autocomplete="off">
-        </label>
-        <label class="sort">
-          <span class="sr-only">排序方式</span>
-          <select id="sort">
-            <option value="created">最新提交在前</option>
-            <option value="updated">最近更新在前</option>
-          </select>
-        </label>
-      </div>
+      <label class="search">
+        <span class="sr-only">搜索需求</span>
+        <input id="search" type="search" placeholder="搜索标题、描述或编号" autocomplete="off">
+      </label>
     </div>
 
     <p class="result" id="result" aria-live="polite"></p>
 
-    <main class="list" id="list">
-      <p class="notice">正在加载需求数据…</p>
+    <main class="panel">
+      <table class="req-table" hidden>
+        <thead>
+          <tr>
+            <th class="c-status" scope="col">状态</th>
+            <th class="c-title" scope="col">标题</th>
+            <th class="c-type" scope="col">类型</th>
+            <th class="c-date" scope="col" aria-sort="descending"><button class="sort" type="button" data-key="created_at">提交<span class="arrow" aria-hidden="true"></span></button></th>
+            <th class="c-date c-updated" scope="col"><button class="sort" type="button" data-key="updated_at">更新<span class="arrow" aria-hidden="true"></span></button></th>
+            <th class="c-count" scope="col"><button class="sort" type="button" data-key="reply_count">回复<span class="arrow" aria-hidden="true"></span></button></th>
+            <th class="c-mark" scope="col">标注</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+      <p class="notice" id="notice">正在加载需求数据…</p>
     </main>
 
     <footer class="page-foot">
-      <p>状态依据 issue 的开放情况、“待验收”标签和是否已有回复得出：<strong>待回复</strong>表示尚未收到回复；<strong>已回复</strong>表示已有回复、issue 仍在处理；<strong>待验收</strong>表示 issue 带有“待验收”标签；<strong>已关闭</strong>表示 issue 已关闭。时间均为北京时间。</p>
+      <p>页面数据是导出时的快照，最新状态以 GitCode 上的 issue 为准。</p>
+      <p>状态依据 issue 的开放情况、“待验收”标签和是否已有回复得出：<strong>待回复</strong>为尚未收到回复，<strong>已回复</strong>为已有回复且仍在处理，<strong>待验收</strong>为带有“待验收”标签，<strong>已关闭</strong>为 issue 已关闭。时间均为北京时间。</p>
     </footer>
   </div>
+
+  <dialog class="sheet" id="sheet" tabindex="-1" aria-labelledby="sheet-title">
+    <div class="sheet-bar">
+      <span class="num" id="sheet-number"></span>
+      <a class="link-out" id="sheet-link" target="_blank" rel="noopener noreferrer">在 GitCode 查看 ↗</a>
+      <button class="sheet-close" id="sheet-close" type="button" aria-label="关闭详情">
+        <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M4 4l8 8M12 4l-8 8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <div class="sheet-body" id="sheet-body"></div>
+  </dialog>
 
   <noscript><p class="notice">此页面需要启用 JavaScript 才能显示需求列表。</p></noscript>
 
