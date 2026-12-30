@@ -1,9 +1,0 @@
-{
- "number": 2211,
- "issue_updated_at": "2026-12-29 15:12",
- "comment_count": 0,
- "body": "### 描述\n\n增加成员或者移除成员需要在仓库审计日志进行记录",
- "priority": null,
- "internal_record": null,
- "comments": []
-}

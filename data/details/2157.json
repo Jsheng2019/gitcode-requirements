@@ -1,9 +1,0 @@
-{
- "number": 2157,
- "issue_updated_at": "2026-12-23 10:20",
- "comment_count": 0,
- "body": "### 描述\n\n主题：AtomGit 需求对接（PM 需求管理功能 from 陈栋）\n参与人：陈栋、胡良艺、王章龙、明沛、姚孝添、李奎\n关键结论：\n1、诉求 1：GitCode项目管理看板支持日期组件和预警等能力，\n结论：接纳，下一步：GitCode代表安排方案分析后给出交付时间规划\n2、诉求 2：issue 增加权限管控，支持指定人进行状态流转，\n结论：接纳，短期：联合姚孝添考虑通过机器人结合工作流实现；长期：按 GitCode已有规划实现\n\n会议纪要\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/48f147c7-39a9-484c-b3da-6b0918b34ef5/image.png 'image.png')",
- "priority": null,
- "internal_record": null,
- "comments": []
-}

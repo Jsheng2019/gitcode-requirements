@@ -25,7 +25,6 @@
     current: null,
   };
   let data = null;
-  let followedLabels = new Set();
   const detailCache = new Map();
 
   const byId = (id) => document.getElementById(id);
@@ -285,10 +284,7 @@
     statusCell.append(statusBadge(issue));
 
     const labelsCell = el("td", "c-labels");
-    const labels = issue.labels
-      .slice()
-      .sort((a, b) => Number(followedLabels.has(b.name.toLowerCase())) - Number(followedLabels.has(a.name.toLowerCase())));
-    for (const label of labels.slice(0, 2)) {
+    for (const label of issue.labels.slice(0, 2)) {
       const chip = el("button", "label-chip", label.name);
       chip.type = "button";
       chip.title = `只看带有“${label.name}”标签的需求`;
@@ -298,7 +294,7 @@
       });
       labelsCell.append(chip);
     }
-    if (labels.length > 2) labelsCell.append(el("span", "more-labels", `+${labels.length - 2}`));
+    if (issue.labels.length > 2) labelsCell.append(el("span", "more-labels", `+${issue.labels.length - 2}`));
 
     const markCell = el("td", "c-mark");
     if (record) {
@@ -424,8 +420,8 @@
     syncTabs();
   }
 
-  // The labels the page follows come first in the list; the rest follow by how often they occur.
-  // Labels that differ only in case (CANN and cann) are one choice, named after their more common spelling.
+  // The label menu lists labels by how many issues carry them; labels that differ only in case
+  // (CANN and cann) are one choice, named after their more common spelling.
   function buildLabelOptions() {
     const spellings = new Map();
     const totals = new Map();
@@ -435,11 +431,7 @@
       }
       for (const label of issue.labels) spellings.set(label.name, (spellings.get(label.name) || 0) + 1);
     }
-    const keys = [...totals.keys()].sort(
-      (a, b) =>
-        Number(followedLabels.has(b)) - Number(followedLabels.has(a)) ||
-        totals.get(b) - totals.get(a),
-    );
+    const keys = [...totals.keys()].sort((a, b) => totals.get(b) - totals.get(a) || a.localeCompare(b));
     const shown = (key) =>
       [...spellings.keys()]
         .filter((name) => name.toLowerCase() === key)
@@ -483,24 +475,12 @@
     return el("h3", "section-title", text);
   }
 
-  function followReason(issue) {
-    const matched = issue.labels.map((label) => label.name).filter((name) => followedLabels.has(name.toLowerCase()));
-    const reasons = [];
-    for (const reason of issue.followed_by) {
-      if (reason === "author") reasons.push(`提交人 ${issue.author}`);
-      if (reason === "label") reasons.push(`标签 ${matched.join("、")}`);
-      if (reason === "keyword") reasons.push(`标题含${data.follow.keywords.map((word) => `“${word}”`).join("、")}`);
-    }
-    return reasons.join("；");
-  }
-
   function buildFacts(issue) {
     const facts = el("dl", "facts");
     facts.append(fact("提交人", issue.author), fact("提交时间", issue.created_at || ""), fact("最近更新", issue.updated_at || ""));
     if (issue.closed_at) facts.append(fact("关闭时间", issue.closed_at));
     facts.append(
       fact("回复", issue.reply_count ? `${issue.reply_count} 条` : "暂无"),
-      fact("关注原因", followReason(issue)),
       fact("标签", labelChips(issue.labels)),
     );
     return facts;
@@ -809,14 +789,10 @@
     repo.href = data.repo_url;
     repo.target = "_blank";
     repo.rel = "noopener noreferrer";
-    const followed = data.follow;
-    const quoted = followed.keywords.map((word) => `“${word}”`).join("、");
     byId("lede").replaceChildren(
       document.createTextNode("关注 "),
       repo,
-      document.createTextNode(
-        ` 中提交人为 ${followed.authors.join("、")}、带有 ${followed.labels.join("、")} 标签，或标题含 ${quoted} 的需求与问题。`,
-      ),
+      document.createTextNode(` 中由 ${data.follow.authors.join("、")} 提交的需求与问题。`),
     );
     byId("stamp").textContent = `共 ${data.issues.length} 条，数据导出于 ${data.generated_at}（北京时间）`;
   }
@@ -833,7 +809,6 @@
       byId("lede").textContent = "需求数据未能加载。";
       return;
     }
-    followedLabels = new Set(data.follow.labels.map((name) => name.toLowerCase()));
     const refresh = () => {
       for (const issue of data.issues) issue.search = searchText(issue);
       renderRows();

@@ -1,9 +1,0 @@
-{
- "number": 2171,
- "issue_updated_at": "2026-11-28 17:44",
- "comment_count": 0,
- "body": "### 描述\n\n继承组织级检视配置的业务代码仓，能否按照仓库粒度自定义模型配置，像自定义skill配置一样按照单仓粒度",
- "priority": null,
- "internal_record": null,
- "comments": []
-}

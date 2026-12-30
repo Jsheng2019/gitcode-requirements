@@ -11,8 +11,6 @@ from pathlib import Path
 
 REPO = "gitcode-dev/euler-api-list"
 AUTHORS = ["liujinsheng7", "wangwq129"]
-LABELS = ["Ascend", "boostkit", "cann", "openEuler", "openGauss", "openlibing", "openUBMC"]
-KEYWORDS = ["计算"]
 TZ = timezone(timedelta(hours=8))
 ACCEPTANCE_LABEL = "待验收"
 REJECTED_STATE = "已拒绝"
@@ -86,19 +84,8 @@ def login_of(user):
     return (user or {}).get("login") or ""
 
 
-def label_names(issue):
-    return list(dict.fromkeys(label["name"] for label in issue.get("labels") or []))
-
-
-def followed_by(issue):
-    reasons = []
-    if login_of(issue.get("user")) in AUTHORS:
-        reasons.append("author")
-    if {name.lower() for name in label_names(issue)} & {name.lower() for name in LABELS}:
-        reasons.append("label")
-    if any(keyword in issue["title"] for keyword in KEYWORDS):
-        reasons.append("keyword")
-    return reasons
+def is_followed(issue):
+    return login_of(issue.get("user")) in AUTHORS
 
 
 def is_type_tag(tag):
@@ -210,7 +197,6 @@ def build_record(issue, path):
         "updated_at": fmt(issue.get("updated_at")),
         "closed_at": fmt(issue.get("finished_at")),
         "reply_count": len(replies),
-        "followed_by": followed_by(issue),
     }
     detail = {
         "number": number,
@@ -225,7 +211,7 @@ def build_record(issue, path):
 
 
 def main():
-    issues = [issue for issue in gc("repos/" + REPO + "/issues?state=all&per_page=100", paginate=True) if followed_by(issue)]
+    issues = [issue for issue in gc("repos/" + REPO + "/issues?state=all&per_page=100", paginate=True) if is_followed(issue)]
     issues.sort(key=lambda issue: int(issue["number"]))
     DETAILS.mkdir(parents=True, exist_ok=True)
     paths = {int(issue["number"]): DETAILS / f"{issue['number']}.json" for issue in issues}
@@ -248,7 +234,7 @@ def main():
         "generated_at": datetime.now(TZ).strftime("%Y-%m-%d %H:%M"),
         "repo": REPO,
         "repo_url": f"https://gitcode.com/{REPO}",
-        "follow": {"authors": AUTHORS, "labels": LABELS, "keywords": KEYWORDS},
+        "follow": {"authors": AUTHORS},
         "issues": summaries,
     }
     INDEX.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

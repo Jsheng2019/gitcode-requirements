@@ -1,9 +1,0 @@
-{
- "number": 303,
- "issue_updated_at": "2026-12-23 18:54",
- "comment_count": 0,
- "body": "## 新增 OpenAPI 反馈\n\n请提供您对 OpenAPI 的建议或功能请求\n\n### 功能名称\n\n通过提供 id 获取全部资源评论的内容\n\n### 功能描述\n\n基于 <https://gitcode.com/gitcode-dev/euler-api-list/issues/216>  的需求：\n\n提供通过 id （pr 的全局 id，issue 的全局 id，commit 的 sha）获取全部资源评论的内容接口：\n\n- 通过 issue id 获取 issue 下的所有评论\n- 通过 pr id 获取 pr 下的所有评论\n- 通过 commit sha 获取 commit 下的所有评论\n\n### 使用场景\n\n### 优先级\n\n高",
- "priority": "高",
- "internal_record": null,
- "comments": []
-}

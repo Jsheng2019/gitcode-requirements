@@ -1,9 +1,0 @@
-{
- "number": 2040,
- "issue_updated_at": "2026-12-23 10:27",
- "comment_count": 0,
- "body": "预期：使用官方提供的资源池，使用自定义镜像时，指定用户执行。现象：指定用户不生效\n\n- 链接：https://gitcode.com/ComputingActionTest/bingo/actions/runs/c86a28f0530d4560a72da7aca162a90f/job/0841b6a7ec604ee8b6c56638c717e847\n- 优先级：P0\n- 类型：功能\n- 状态：\n- 影响：业务影响大，openEuler社区镜像会指定用户去执行",
- "priority": null,
- "internal_record": null,
- "comments": []
-}

@@ -1,9 +1,0 @@
-{
- "number": 505,
- "issue_updated_at": "2026-12-23 16:56",
- "comment_count": 0,
- "body": "### 代码仓库迁移不完整\n- openGauss 代码仓存在超过 300M 的 commit 数据，例如  https://gitee.com/opengauss/openGauss-server  中的  commit：17088573132e53ee10a19782bd2a95c4b2a2382e\n- GitCode 代码仓上传不上去，造成代码仓分支迁移不完整\n\n### 下列问题\n1.\t代码仓的Star、Fork、Watch 数据，迁移策略：此数据为用户产生的数据，只同步Gitee数据数量，并且只提供接口查询，页面不展示。 <span style=\"color:#e60000;\">当前接口查询不到此类数据</span>\n2.\tIssue的优先级，迁移策略：数据全量迁移，保持数据与功能完整一致。<span style=\"color:#e60000;\">数据同步失败</span>\nhttps://gitee.com/opengauss/openGauss-server/issues/IBA08I\nhttps://gitcode.com/opengaussmirror/openGauss-server/issues/5\n3.\tIssue的关联分支，迁移策略：数据全量迁移，保持数据与功能完整一致。<span style=\"color:#e60000;\">数据同步失败</span>\nhttps://gitee.com/opengauss/openGauss-server/issues/IBA08I\nhttps://gitcode.com/opengaussmirror/openGauss-server/issues/5\n4.\tPR的提交Commits历史、文件Diff，迁移策略：数据全量迁移，保持数据与功能完整一致。<span style=\"color:#e60000;\">数据同步失败</span>\nhttps://gitcode.com/opengaussmirror/openGauss-server/pull/5441\nhttps://gitee.com/opengauss/openGauss-server/pulls/5441\n5.\tPR的测试结果，迁移策略：数据全量迁移，保持数据与功能完整一致致。<span style=\"color:#e60000;\">数据同步失败</span>\nhttps://gitee.com/opengauss/DSS/pulls/537\nhttps://gitcode.com/opengaussmirror/DSS/pull/537\n6.\tPR的关联的issue，迁移策略：数据全量迁移，保持数据与功能完整一致。<span style=\"color:#e60000;\">数据同步失败</span>\nhttps://gitcode.com/opengaussmirror/openGauss-workbench/pull/961\nhttps://gitee.com/opengauss/openGauss-workbench/pulls/961\n7.\tPR的合并选项，迁移策略：数据全量迁移，保持数据与功能完整一致。<span style=\"color:#e60000;\">数据同步失败</span>\nhttps://gitee.com/opengauss/openGauss-connector-jdbc/pulls/251\nhttps://gitcode.com/opengaussmirror/openGauss-connector-jdbc/pull/251\n8.\tPR评论的评论更新时间，数据全量迁移，保持数据与功能完整一致。<span style=\"color:#e60000;\">数据同步有误，时间为迁移时间</span>",
- "priority": null,
- "internal_record": null,
- "comments": []
-}

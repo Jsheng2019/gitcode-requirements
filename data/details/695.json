@@ -1,9 +1,0 @@
-{
- "number": 695,
- "issue_updated_at": "2026-12-23 16:00",
- "comment_count": 0,
- "body": "### 描述\n\n### 接口中一个字段不再返回了\n[获取某Pull Request的所有Commit信息](https://docs.gitcode.com/docs/apis/get-api-v-5-repos-owner-repo-pulls-number-commits) 接口中之前有下面的字段，现在没有了\n- 文档中\n![image.png](https://cdn-img.gitcode.com/dd/aa/13688d73da416af5cbe1bf87fcb1b1a3ef31238064b85d592d9b00781d653579.png 'image.png')\n- 现在请求\n![image.png](https://cdn-img.gitcode.com/df/cc/7dfcc652ec7208b3052065fa95428689b67a43cda827577227d8d1b73929d9a2.png 'image.png')\n\n- 这个login字段添加：https://gitcode.com/gitcode-dev/euler-api-list/issues/383",
- "priority": null,
- "internal_record": null,
- "comments": []
-}
