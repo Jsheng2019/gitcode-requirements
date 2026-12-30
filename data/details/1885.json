@@ -1,0 +1,16 @@
+{
+ "number": 1885,
+ "issue_updated_at": "2026-12-23 11:40",
+ "comment_count": 1,
+ "body": "### 描述\n\n1、企业版的功能路标，专属能力规划以及后续版本演进说明\n2、企业版是否支持接入CodeX、Claude Code等业界先进能力提升检查准确率\n3、企业版的收费标准和试用方案",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-05-26 14:05",
+   "body": "企业版计划支持的能力原型见：https://xiongjiamu.github.io/atomgit-ee/\n由于规划中的模块内容较多，目前还在处理企业成员权限这块，将会陆续迭代\n\nAI相关能力将基于AtomCode进行集成，暂不考虑CodeX、Claude Code，后续只支持更换模型\n\n企业版收费标准暂未推出，可以联系我们直接开白名单进行试用，目前企业版免费试用"
+  }
+ ]
+}

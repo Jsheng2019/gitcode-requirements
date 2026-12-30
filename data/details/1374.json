@@ -1,0 +1,22 @@
+{
+ "number": 1374,
+ "issue_updated_at": "2026-12-23 12:50",
+ "comment_count": 2,
+ "body": "### 描述\n\ni. GitCode迁移指导弹框缺少退出按钮，对于没有Gitee迁移诉求的用户无法退出，导致用户进入Gitee界面注册。\nii. 点击查看迁移指引，进行到最后一步立即加入，弹框提示用户协议与隐私政策提示，无法勾选到我同意按钮，导致用户无法关注社区。\niii. 关注流程繁琐，一会儿是登录 Gitee，一会儿又是登录 GitCode，两个不同平台页面跳转不畅。\n\nFrom： 朱乃盘",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2025-11-25 16:41",
+   "body": "迁移弹窗已增加关闭按钮\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/a98f701b-d39e-490f-b462-d702220fabc0/image.png 'image.png')"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-11-24 15:54",
+   "body": "问题一：已增加关闭按钮，11月24日晚上上线（注意：可以提醒用户点击空白区域关闭弹窗）\n问题二：内部录单： https://zouwu.gitcode.com/requirements/bug/detail/2863\n问题三：非问题。三方登陆的必要流程，在未登陆gitcode的情况下直接用gitee登陆(注册)即可"
+  }
+ ]
+}

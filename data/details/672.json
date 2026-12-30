@@ -1,0 +1,22 @@
+{
+ "number": 672,
+ "issue_updated_at": "2026-12-23 16:01",
+ "comment_count": 2,
+ "body": "### 描述\n\n![image.png](https://cdn-img.gitcode.com/af/eb/973338a4f915675eb89dea5bcacdbad63f9295dc925968fb89cdc7b8cf4deeec.png 'image.png')\n如图，PR有更新后，版本1的评论没有删除按钮了，最新版本的评论是有删除按钮的",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "weixin_37646636",
+   "is_author": false,
+   "created_at": "2025-04-16 14:21",
+   "body": "![image.png](https://raw.gitcode.com/user-images/assets/3941451/0b6289cb-9166-4029-83eb-b8f30cc5a42e/image.png 'image.png')"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-04-15 10:46",
+   "body": "![image.png](https://raw.gitcode.com/user-images/assets/3941451/2780def6-0659-429d-961a-a7075ba3ee5f/image.png 'image.png')最新版本是可以删除的"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "number": 281,
+ "issue_updated_at": "2026-12-23 18:55",
+ "comment_count": 3,
+ "body": "### 描述\n\n（中优先级）缺少接口：替换 Pull Request 所有标签\n\n参考gitee接口：[替换 Pull Request 所有标签](https://gitee.com/api/v5/swagger#/putV5ReposOwnerRepoPullsNumberLabels)",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2024-11-21 14:14",
+   "body": "已验证\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/e7f69ee7-ff51-4da9-9fa9-4254bf079dd0/image.png 'image.png')\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/ca697933-b792-444e-8b41-c70b3b455505/image.png 'image.png')"
+  },
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2024-11-18 19:35",
+   "body": "验证OK\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/0fe41c30-3331-46eb-8a88-6028109b9768/image.png 'image.png')\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/91c9c004-5851-4fe7-902f-7554ea381bf2/image.png 'image.png')"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2024-11-18 10:18",
+   "body": "该接口已经提供https://docs.gitcode.com/docs/openapi/repos/pulls/#28-%e6%9b%bf%e6%8d%a2-pull-request-%e6%89%80%e6%9c%89%e6%a0%87%e7%ad%be"
+  }
+ ]
+}

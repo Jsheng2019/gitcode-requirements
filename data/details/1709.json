@@ -1,0 +1,28 @@
+{
+ "number": 1709,
+ "issue_updated_at": "2026-12-23 11:48",
+ "comment_count": 3,
+ "body": "### 描述\n\n1.在PR，的“讨论”下面来检查提交者是否完成检视意见修改\n从下面截图可以看到，显示的是提交者并没有修改！\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/2f9c4236-b60b-4129-a415-f3ae6ce7addb/image.png 'image.png')\n\n2.在“文件改动”下面来检查，发现其实提交者已经修改了检视意见，但是有个问题是，这个页面看不到我提的意见在哪里，不显示，如何一个一个跳转检视意见来确认提交这是否修改完毕？\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/bead805c-f47b-487f-b4dc-b149a3b7d914/image.png 'image.png')\n\n3.改一下“最新版本”到上一个版本，可以看到提交的检视意见\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/57f7f8a3-41d5-4f5c-8204-f266d7442dc8/image.png 'image.png')\n\n有没有方式，把检视意见和最新的代码一起展示出来吗？这样去确认检视意见是否修改很麻烦",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-04-30 15:15",
+   "body": "长时间未验收，此单暂时关闭，后续问题重新提单跟踪"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-04-23 15:52",
+   "body": "已上线，待验收。"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-03-05 09:44",
+   "body": "如图所示，可以看到当前PR的所有检视意见并跳转\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/0b82b15d-41de-438a-9dfb-88b778482b8c/image.png 'image.png')"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "number": 774,
+ "issue_updated_at": "2026-12-23 15:55",
+ "comment_count": 1,
+ "body": "### 描述\n\n报错截图：![image.png](https://cdn-img.gitcode.com/ae/ad/1a30e3ad712d9af3d52e1cfe1d4b5a6bd5c33d841f23339cbe7802c27a342cc3.png 'image.png')\n\n{\n    \"error_code\": 400,\n    \"error_code_name\": \"error\",\n    \"error_message\": \"The merge request(id=6928035) cannot be closed, because the mr maybe is not in opened/locked state.\",\n    \"trace_id\": \"73c0c587ab7a13575a1b3b14e540ab00\"\n}",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-05-22 10:38",
+   "body": "经沟通：非bug，用户希望优化提示，显示为中文 ，记录此需求 ，长期演进"
+  }
+ ]
+}

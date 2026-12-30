@@ -1,0 +1,22 @@
+{
+ "number": 269,
+ "issue_updated_at": "2026-12-23 18:55",
+ "comment_count": 2,
+ "body": "### 描述\n\n(中优先级)缺少接口：获取组织PR列表，以获取组织下所有仓库的PR列表\n\n参考gitee接口：[企业 Pull Request 列表](https://gitee.com/api/v5/swagger#/getV5EnterpriseEnterprisePullRequests)",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2024-11-26 10:11",
+   "body": "已验证"
+  },
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2024-11-22 17:56",
+   "body": "文档和接口已增加\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/43c9b7f1-1a45-471e-a7ee-15baad6a0871/image.png 'image.png')\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/5502b318-3170-4bbb-83f1-2b59800f63c0/image.png 'image.png')"
+  }
+ ]
+}

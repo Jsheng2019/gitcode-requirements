@@ -1,0 +1,46 @@
+{
+ "number": 1277,
+ "issue_updated_at": "2026-12-23 13:46",
+ "comment_count": 6,
+ "body": "### 描述\n\n#### 问题一：\n\n![c84c8e7f52bd536c245bb02ccfe44c8.png](https://raw.gitcode.com/user-images/assets/3941451/967c8875-befc-4b04-84bd-9d9cc58d6644/c84c8e7f52bd536c245bb02ccfe44c8.png 'c84c8e7f52bd536c245bb02ccfe44c8.png')\n\n链接： https://gitcode.com/cann/ascend-transformer-boost/pull/1573?ref=&did=2e7d9463e40c91516a414dd79071ca0eefe0d1ca#tid-116889569\n\n左侧才评论完就显示检视意见 **已过期**\n\n对于只删除的文件，若想在删除的地方检视，也能在左侧进行评论，而这样的检视意见一评论出来就是过期状态很不合理\n\n#### 问题二：\n![1761121632181.png](https://raw.gitcode.com/user-images/assets/3941451/99fdf11e-489a-4fef-8e29-2bbb50d7ccc2/1761121632181.png '1761121632181.png')\n\n此处 **评审问题全部解决才能合入** 应该只针对没有过期的检视意见",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-01-12 15:10",
+   "body": "测试案例：https://gitcode.com/gitcode-demo/hlytest/pull/49/diffs?file=README1111.md&version=1&expired=true\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/90f6db94-036e-4062-b39c-bb3d16a59253/image.png 'image.png')"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-01-12 14:41",
+   "body": "改好了吗？"
+  },
+  {
+   "author": "shangliangliang",
+   "is_author": false,
+   "created_at": "2025-11-11 20:32",
+   "body": "问题一：\n1、单行评论提在不变行，默认放于右侧，不再有左右侧区分；\n2、多行评论无法处理，因为即使起始行和末尾行都为不变行，但中间部分可能存在删除和新增行，提在左右框选的内容并不一致，提在左侧仍默认过期；\n问题二：\n1、意见所在行只要被修改，或所选中代码只能在历史版本可见，都会显示已过期；但修改了不代表改对了，仍需要他人把关后手动点解决，所以已过期但未解决评论仍有意义，也应该计算门禁"
+  },
+  {
+   "author": "yao-xiaobai",
+   "is_author": true,
+   "created_at": "2025-10-27 14:08",
+   "body": "我在测试仓库试了是必现现象： https://gitcode.com/opengaussmirror/repo-create2/pull/6?ref=&did=da476d12f4f746b78353cca8bf5cc9db0e96133d#tid-117361674"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2025-10-27 10:15",
+   "body": "![image.png](https://raw.gitcode.com/user-images/assets/3941451/ce791470-d363-4b05-8a99-a6b3f45a1822/image.png 'image.png')"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-10-27 10:11",
+   "body": "已提底座：《关于检视意见过期状态错误的bug反馈》"
+  }
+ ]
+}

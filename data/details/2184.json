@@ -1,0 +1,22 @@
+{
+ "number": 2184,
+ "issue_updated_at": "2026-12-28 14:08",
+ "comment_count": 2,
+ "body": "### 功能名称\n\n 列出项目所有tags API接口\n\n### 功能描述\n\n列出项目所有tags API接口接口返回时间有误，tagger.date字段应返回tag的创建时间，实际返回为commit提交时间commit.date。接口文档链接为https://atomgit-api-doc.atomgit.com/7.tag/142.list_all_tags_of_the_project.html 。\n可以使用https://gitcode.com/xiezhiqiang/test-xzq.git 进行测试，可见test02创建于2026-12-14，关联commit时间为2026-11-24，使用GET /api/v5/repos/{owner}/{repo}/tags接口获取到的tagger.date时间为2026-11-24。\n\n### 使用场景\n\n### 优先级\n\n高",
+ "priority": "高",
+ "internal_record": "https://zouwu.gitcode.com/requirements/requirement/detail/5619",
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-12-18 13:52",
+   "body": "已完成，待验收"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-12-14 19:25",
+   "body": "已确定问题。\n内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/5619"
+  }
+ ]
+}

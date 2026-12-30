@@ -1,0 +1,46 @@
+{
+ "number": 383,
+ "issue_updated_at": "2026-12-23 17:04",
+ "comment_count": 6,
+ "body": "## 接口 获取某Pull Request的所有Commit信息\n\nGET https://api.gitcode.com/api/v5/repos/{owner}/{repo}/pulls/{number}/commits\n\n### 描述\n本地git设置：![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/f40f3d85-f96c-46a3-9eb8-d4f91d2e4b44/image.png 'image.png')\n\n![image.png](https://cdn-img.gitcode.com/bc/bb/69b9c3bb6d49b121978f25711d6d90dad7d80ba034f4ff236a4750a574b7029a.png 'image.png')\n本地git设置的name和email不一致，不是同一个账号的\n应该都以email的账号为准\n\n### 页面上影响的功能\n[在PR里面的提交信息，提交人展示错误](https://gitcode.com/gitcode-dev/euler-api-list/issues/374)",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2024-11-28 15:39",
+   "body": "验证通过\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/09903df4-8096-44a5-9d87-04a5f0b7aa73/image.png 'image.png')\n\n"
+  },
+  {
+   "author": "FDH666",
+   "is_author": false,
+   "created_at": "2024-11-27 21:38",
+   "body": "![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/8c8c0b2f-263a-4b0e-b35a-8fb2dbf6ee4d/image.png 'image.png')"
+  },
+  {
+   "author": "aron1",
+   "is_author": false,
+   "created_at": "2024-11-27 19:36",
+   "body": "已上线：\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/d0b8a398-5852-4337-bbba-0ec63f3b2b72/image.png 'image.png')"
+  },
+  {
+   "author": "tamia",
+   "is_author": false,
+   "created_at": "2024-11-27 11:53",
+   "body": "底座GET /api/v4/projects/{project_id}/merge_requests/{merge_request_iid}/commits 响应示例\n[\n    {\n        \"id\": \"594625fcea85bd8d0460cd00dc6c8d5cb78dd5b4\",\n        \"message\": \"update: 更新文件 dev2 \\n \",\n        \"parent_ids\": [\n            \"50b38a15a25eec504aadbb94fea3da78028b2e7f\"\n        ],\n        \"authored_date\": \"2024-02-29T02:16:41.000Z\",\n        \"author_name\": \"test\",   // author 本地配置\n        \"author_email\": \"test@xxx.com\", // author 本地配置邮箱\n        \"committed_date\": \"2024-02-29T02:16:41.000Z\",\n        \"committer_name\": \"test\", // committer 本地配置\n        \"committer_email\": \"test@xxx.com\", // committer 本地配置邮箱\n        \"open_gpg_verified\": false,\n        \"verification_status\": null,\n        \"gpg_primary_key_id\": null,\n        \"name\": null,\n        \"short_id\": \"594625fc\",\n        \"created_at\": \"2024-02-29T02:16:41.000Z\",\n        \"title\": \"update: 更新文件 dev2 \",\n        \"author_avatar_url\": null,\n        \"author_nick_name\": \"test\", // author昵称\n        \"author_user_name\": \"test\", // author用户名\n        \"committer_avatar_url\": null,\n        \"committer_nick_name\": \"test\", // committer昵称\n        \"committer_user_name\": \"test\", // committer用户名\n        \"relate_url\": null\n    }\n]"
+  },
+  {
+   "author": "ShaoqiangLiu",
+   "is_author": false,
+   "created_at": "2024-11-27 11:43",
+   "body": "用户疑问：commit中有email，但是login在author和committer字段中，确认是否为一一对应关系？\n考虑将email放入author和commiter中"
+  },
+  {
+   "author": "ShaoqiangLiu",
+   "is_author": false,
+   "created_at": "2024-11-27 11:41",
+   "body": "预期效果：返回的login（包含author和commiter）为邮箱对应的真实用户名"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "number": 2174,
+ "issue_updated_at": "2026-12-25 14:19",
+ "comment_count": 1,
+ "body": "### 描述\n\n构建结果是旧的，距离构建成功时间已经合入了代码，没有merge queue，最新的master重放",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-12-25 14:19",
+   "body": "待排期\nhttps://zouwu.gitcode.com/requirements/requirement/detail/5646"
+  }
+ ]
+}

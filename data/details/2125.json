@@ -1,0 +1,22 @@
+{
+ "number": 2125,
+ "issue_updated_at": "2026-12-23 10:22",
+ "comment_count": 2,
+ "body": "### 描述\n\n1. 企业issue 的过滤条件，过滤条件不支持“不包含”选项\n2. 企业issue 不支持自定义列，无法添加备注列\n3. 视图的按钮太小，没法清楚了解自己是在哪个视图里\n\nFrom： zongzesheng",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "yao-xiaobai",
+   "is_author": true,
+   "created_at": "2026-09-24 16:26",
+   "body": "问题二三也帮忙看下 [@lvyiming01](https://gitcode.com/lvyiming01)"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-09-24 11:58",
+   "body": "问题一：已记录，依赖底座，待排期https://zouwu.gitcode.com/requirements/requirement/detail/4430"
+  }
+ ]
+}

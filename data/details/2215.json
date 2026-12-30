@@ -1,0 +1,16 @@
+{
+ "number": 2215,
+ "issue_updated_at": "2026-12-30 14:24",
+ "comment_count": 1,
+ "body": "### 描述\n\n#### 现象\n\n仓库的合入条件勾选\"流水线运行通过\"后，PR 的流水线首次运行失败，之后再次触发并运行成功，但 PR 仍然无法合入。\n\n#### 案例\n\nhttps://gitcode.com/Ascend/flashinfer-ascend/pull/263\n\n该 PR 的流水线 `PR-pipeline_flashinfer-ascend` 由评论 `/compile` 触发，各次运行结果如下：\n\n| 运行 | 触发时间 | 结果 |\n|---|---|---|\n| #770 | 12-29 11:48 | 失败 |\n| #775 | 12-29 14:09 | 失败 |\n| #779 | 12-29 14:32 | 成功 |\n| #792 | 12-29 16:59 | 成功 |\n| #803 | 12-29 20:27 | 成功 |\n\n最新一次运行 #803 已于 12-29 20:56 成功结束，但合入条件仍未放行，PR 无法合入。关闭该开关后，PR 于 12-30 10:24 合入。\n\n#### 期望\n\n\"流水线运行通过\"应以 PR 最近一次流水线运行的结果为准。前一次运行失败、后一次运行成功时，应判定为通过，不受该 PR 历史失败记录的影响。\n\n#### 补充说明\n\n该仓库此前通过标签（lgtm、approved、ci-pipeline-passed）控制合入，没有开启过这个开关，本次是无意中开启后发现的。",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-12-30 14:24",
+   "body": "正在修复中，预计随12月版本元旦节后上线，"
+  }
+ ]
+}

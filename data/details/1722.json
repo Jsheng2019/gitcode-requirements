@@ -1,0 +1,46 @@
+{
+ "number": 1722,
+ "issue_updated_at": "2026-12-23 11:47",
+ "comment_count": 6,
+ "body": "### 描述\n\n## 平台私信能力的预计排期、上线计划\n- 需要提供下 页面和OpenAPI大概的排期、上线日期",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-05-12 10:25",
+   "body": "重复需求，在1821中跟踪"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-04-23 12:25",
+   "body": "已了解你的诉求。当前平台核心定位为代码托管，暂未规划私信、即时沟通类功能。\n具体已经有一个群组功能，可以用作你们测试\nhttps://gitcode.com/im?type=project&resource_id=7649531\n，但您们若为专项运营场景需要该能力，建议同步徐建国另行评估。"
+  },
+  {
+   "author": "haimbb000",
+   "is_author": false,
+   "created_at": "2026-04-14 18:08",
+   "body": "这个需求特别有意义，\n\n我们需要一个 **公开**（不应该少数人特权访问）、**方便** （匿名或大部分开发者都有账号的）的“**社区沟通平台**<span style=\"color:#e60000;\"><span style=\"font-size:48px;\"></span></span>”。\n\n而且这个平台的讨论，应该被搜索引擎便捷搜索。\n\n有没有中国版的slack/discord之类的？ 邮件列表、SIG、微信群组，一个一个信息孤岛，信息太散了。\n\n现在大模型时代，信息被一个一个agent检索到，对开源社区十分有意义。\n\n"
+  },
+  {
+   "author": "mywaaagh_admin",
+   "is_author": false,
+   "created_at": "2026-03-16 17:08",
+   "body": "期望平台能够支持团队进行实时的协作和沟通，类似discord\n场景1：社区的人员大多是不同组织的开发者，没有统一的即时沟通平台，有时候合入代码，开会通知比较难联系\n场景2：实际运作过程中，各个SIG都会考虑建微信群之类的方便联系，但实际这类平台信息容易成为孤岛，如果issue，沟通，讨论都能在atomgit上完成，对社区体验，平台数据整合都有好处"
+  },
+  {
+   "author": "ibforu",
+   "is_author": true,
+   "created_at": "2026-03-11 14:03",
+   "body": "CANN 提需求的是 曾卫峰"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-03-11 11:26",
+   "body": "后续会支持私信功能，暂无具体排期计划，请详细说明下具体原因和可能会造成的阻塞点。"
+  }
+ ]
+}

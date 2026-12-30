@@ -1,0 +1,16 @@
+{
+ "number": 1689,
+ "issue_updated_at": "2026-12-23 11:49",
+ "comment_count": 1,
+ "body": "### 描述\n\n被要求评审”request review标志在评审人提出评审意见之后就会被清除，只有在代码提交人重新邀请评审后才置位，请详细研究github类似功能\n\nFrom: lichaoran",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-02-26 09:55",
+   "body": "如果是要「评审人可以查看到被要求评审的所有PR」，可以在如下图所示位置看到：\n- 对应仓库的PR列表-筛选「需要我审查的」PR\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/4cd4d9c5-e336-4dc8-9698-cf9eb0d8a26c/image.png 'image.png')\n- 工作台-筛选「需要我审查的」PR：https://gitcode.com/pulls\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/9142db04-77d2-42fa-86d3-fe692f28e86e/image.png 'image.png')\n\n另外提到的「request review标志在评审人提出评审意见之后就会被清除，只有在代码提交人重新邀请评审后才置位」这句话没有看明白，能否举例说明或者截图看看是表达什么意思？"
+  }
+ ]
+}

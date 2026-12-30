@@ -1,0 +1,16 @@
+{
+ "number": 271,
+ "issue_updated_at": "2026-12-23 18:55",
+ "comment_count": 1,
+ "body": "### 描述\n\n（中优先级）缺少API：编辑分支\n参考gitee接口：[编辑分支](https://gitee.com/api/v8/swagger#/putEnterpriseIdProjectsProjectIdBranchesName)",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "ibforu",
+   "is_author": false,
+   "created_at": "2024-11-15 17:49",
+   "body": "属于暂不交付的API，关闭"
+  }
+ ]
+}

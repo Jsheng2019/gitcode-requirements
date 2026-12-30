@@ -1,0 +1,16 @@
+{
+ "number": 2021,
+ "issue_updated_at": "2026-12-23 10:28",
+ "comment_count": 1,
+ "body": "预期：workflow_dispatch inputs 类型限制 — boolean 应报错。现象：没有限制，正常运行\n\n- 链接：https://gitcode.com/ComputingActionTest/gitcode-test-4/actions/runs/0e732c6244bf4086a6399c73561a4ca7\n- 优先级：P3\n- 类型：功能\n- 状态：\n- 影响：业务影响小，边缘用例，编写yaml需要注意",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "xx_hao",
+   "is_author": false,
+   "created_at": "2026-07-31 10:41",
+   "body": "boolea类型未校验-- gitcode"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "number": 1997,
+ "issue_updated_at": "2026-12-25 14:59",
+ "comment_count": 2,
+ "body": "### 描述\n\nwiki当前使用代码仓，提交比较麻烦，不是根据md在线修改，修改相对比较复杂\n\nwiki内的内容，无法直接全局搜索，部分知识无法关联搜索\n\nwiki无编排效果",
+ "priority": null,
+ "internal_record": "https://zouwu.gitcode.com/requirements/requirement/detail/4863",
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-12-25 14:59",
+   "body": "已上线，待验收"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-10-23 11:19",
+   "body": "### wiki在线修改已支持\n如图所示，注意，需要具备「wiki-推送」权限点的用户，才能看到这个编辑按钮（wiki能push提交，但是不支持提交PR修改wiki）\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/788bc773-d6e9-4665-88a3-4894c5a1343f/image.png 'image.png')\n\n### wiki全局搜索功能已支持\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/e0b75586-e611-4911-8181-3d1a0e28593a/image.png 'image.png')\n\n### wiki编排效果\nwiki内文件本身是markdown编排效果，wiki页面后续会有支持文件夹的树状结构，跟之前讨论的wiki需求一样\n> 内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/4863"
+  }
+ ]
+}

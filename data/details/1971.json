@@ -1,0 +1,22 @@
+{
+ "number": 1971,
+ "issue_updated_at": "2026-12-23 10:30",
+ "comment_count": 2,
+ "body": "### 描述\n\n在看板里关联issue时，能支持以下场景：\n1. 在导入某个仓库的issue时，支持选择是否自动将后续新的issue自动导入看板\n2. 在导入某个仓库的issue时，支持多选仓库，并支持模糊选择，比如输入MindStudio，则自动多选MindStudio开头的所有仓库\n3. 当开启自动导入新issue时，再增加一个选项，支持自动将某些状态的issue移除看板，这个条件可以按照issue状态，label来选择，支持多选",
+ "priority": null,
+ "internal_record": "https://zouwu.gitcode.com/requirements/requirement/detail/4524",
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-07-17 17:24",
+   "body": "问题一已上线，待验收"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-07-06 20:40",
+   "body": "### 在导入某个仓库的issue时，支持选择是否自动将后续新的issue自动导入看板\n将支持为看板配置自动化工作流（workflow）能力，暂定支持：\n- 通过自动化工作流配置，选中某个项目，自动导入后续「新增」或「描述内容更新」的issue、PR\n\t> 说明：当前先支持配置1个项目，暂不支持同时配置多个项目。\n\n内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/4524\n \n### 在导入某个仓库的issue时，支持多选仓库，并支持模糊选择，比如输入MindStudio，则自动多选MindStudio开头的所有仓库\n暂不支持。\n> 其选中多仓的本质是想选择多仓的issue，也就是不同仓库的issue要在同一个列表中，这一动作暂时支持不了\n\n### 当开启自动导入新issue时，再增加一个选项，支持自动将某些状态的issue移除看板，这个条件可以按照issue状态，label来选择，支持多选\n暂不支持。\n> 同问题1，主要是筛选条件当前暂不支持，比较理想的解决办法是支持按与或非条件筛选过滤，然后再进行移除，当前之所以在问题1中也只支持指定仓库后有更新就导入看板，就是因为筛选功能尚不成熟，所以不太好对依赖筛选项的能力做拓展，强行做的话可能会导致一些误操作，而误移除用户数据将会是高风险行为，所以暂不支持。\n> 待《CANN：Issue/PR 列表搜索框筛选支持布尔操作符(与或非)》需求完成后再行评估\n> - 相关issue：https://gitcode.com/gitcode-dev/euler-api-list/issues/1908\n> - 内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/4430"
+  }
+ ]
+}

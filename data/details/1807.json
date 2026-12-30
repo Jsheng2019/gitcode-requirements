@@ -1,0 +1,22 @@
+{
+ "number": 1807,
+ "issue_updated_at": "2026-12-23 11:43",
+ "comment_count": 2,
+ "body": "![image.png](https://raw.gitcode.com/user-images/assets/3941451/b87f16dc-73bd-4653-a4f8-6689d9e8c6d8/image.png 'image.png')\n\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/a29bdc36-916d-4c10-8c65-3ae2982305d9/image.png 'image.png')\n\n----\n\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/e5878de5-3c92-4d54-8bc8-dcefb09f9f0e/image.png 'image.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-05-06 11:12",
+   "body": "已对问题接口进行优化，并全面排查了所有接口，目前已全部优化。"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2026-04-29 16:32",
+   "body": "用的不是同一个token。token中有项目权限![image.png](https://raw.gitcode.com/user-images/assets/3941451/20bcb606-5310-47c1-9fdc-efd72deb5f80/image.png 'image.png')权限。原来权限是需要项目读写权限，但是这是个读接口，权限应该降级为读权限"
+  }
+ ]
+}

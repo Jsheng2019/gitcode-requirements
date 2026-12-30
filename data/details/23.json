@@ -1,0 +1,22 @@
+{
+ "number": 23,
+ "issue_updated_at": "2026-12-23 22:02",
+ "comment_count": 2,
+ "body": "OpenAPI 部分接口针对是否已支持识别不一致，需要核对\n\n### 描述\n\n# 现在收到2版Excel\n1、计算OSDT（欧拉）接口现状分析_20240731\n\n2、OSDT-机器人涉及的 OpenAPI-20240813\n\n# 对于接口识别有如下冲突，请核对\n- 1、计算OSDT（欧拉）接口现状分析_20240731 识别为<span style=\"color:#e60000;\">不支持</span>，OSDT-机器人涉及的 OpenAPI-20240813识别为<span style=\"color:#0066cc;\">支持</span>。 有GitCode-Docs佐证，现在统一识别为<span style=\"color:#0066cc;\">已支持</span>\n\n指派用户审查 Pull Request\thttps://docs.gitcode.com/docs/openapi/pulls/#15-%e5%a4%84%e7%90%86-pull-request-%e5%ae%a1%e6%9f%a5\n\n获取企业的一个成员\thttps://docs.gitcode.com/docs/openapi/orgs/#3-%e8%8e%b7%e5%8f%96%e7%bb%84%e7%bb%87%e6%88%90%e5%91%98%e8%af%a6%e6%83%85\n\n获取某个用户的公开仓库\thttps://docs.gitcode.com/docs/openapi/repos/#5-%e8%8e%b7%e5%8f%96%e7%94%a8%e6%88%b7%e7%9a%84%e6%9f%90%e4%b8%aa%e4%bb%93%e5%ba%93\n\n更新文件\thttps://docs.gitcode.com/docs/openapi/repos/#6-%e6%9b%b4%e6%96%b0%e6%96%87%e4%bb%b6\n\n- 2、如下接口\n\n列出企业的所有成员\n\n获取仓库所有任务标签\n\n创建仓库任务标签\n\n删除一个仓库任务标签\n\n列出用户所属的组织\n\n列出一个组织的所有成员\n\n#### 计算OSDT（欧拉）接口现状分析_20240731 识别为<span style=\"color:#0066cc;\">支持</span>\n![image.png](https://cdn-img.gitcode.com/ef/ad/16ef47815a0575d7b1dc1fdc5552ea4181a5d1fb3f0aa3d4d21285606006c5d2.png 'image.png')\n\n#### OSDT-机器人涉及的 OpenAPI-20240813识别为<span style=\"color:#e60000;\">不支持</span>\n![image.png](https://cdn-img.gitcode.com/bc/da/b5c17da6f75ee402549a3d80ced6905b3a477b94b5484869c86d700256f3b801.png 'image.png')\n\n但是没有任何佐证，请核对",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "weixin_37646636",
+   "is_author": true,
+   "created_at": "2024-08-23 15:59",
+   "body": "以上6个识别为不支持，需要找用户标记出入参"
+  },
+  {
+   "author": "gitcode-xxm",
+   "is_author": false,
+   "created_at": "2024-08-15 10:57",
+   "body": "- [ ] 列出企业的所有成员\n\n- [ ] 获取仓库所有任务标签\n\n\n- [x] 创建仓库任务标签，目前只找到创建单个 issue 的标签 <https://docs.gitcode.com/docs/openapi/issues/#9%e5%88%9b%e5%bb%baissue%e6%a0%87%e7%ad%be>，经验证，也可以创建出之前不存在的 label\n\n```bash\ncurl --location 'https://api.gitcode.com/api/v5/repos/gitcode-dev/euler-api-list/issues/23/labels' \\\n--header 'PRIVATE-TOKEN: 4g9JyVRAqjSxKPQ1phwM_7gN' \\\n--header 'Content-Type: application/json' \\\n--header 'Cookie: GitCodeUserName=coco_gitcode; HWWAFSESID=825ae739573216a465; HWWAFSESTIME=1723198413523' \\\n--data '[\"feat\", \"bug\"]'\n```\n\n- [ ] 删除一个仓库任务标签\n\n- [ ] 列出用户所属的组织\n\n- [ ] 列出一个组织的所有成员\n\n"
+  }
+ ]
+}

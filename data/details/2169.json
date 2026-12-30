@@ -1,0 +1,22 @@
+{
+ "number": 2169,
+ "issue_updated_at": "2026-11-30 18:31",
+ "comment_count": 2,
+ "body": "### 描述\n\nFrom: yaolijun",
+ "priority": null,
+ "internal_record": "https://zouwu.gitcode.com/requirements/requirement/detail/5519",
+ "comments": [
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-11-30 18:31",
+   "body": "评估本问题依赖底座\n内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/5519"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-11-26 19:52",
+   "body": "### 问题描述记录\n#### 案例\n- https://atomgit.com/src-openeuler/xorg-x11-server/commit/57174d7cc19ccdae8bdb2d4771bddb43a42257df?ref=master\n- https://atomgit.com/src-openeuler/xorg-x11-server/commit/57174d7cc19ccdae8bdb2d4771bddb43a42257df?ref=openEuler-22.03-LTS-SP4\n#### 现象\n- 任意修改URL中ref参数的值，页面可访问且对应分支名称显示了ref值的内容，实际该commit并非对应ref值中所填的分支下的commit\n- commit详情页分支名称点击无法跳转"
+  }
+ ]
+}

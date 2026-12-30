@@ -1,0 +1,22 @@
+{
+ "number": 1878,
+ "issue_updated_at": "2026-12-23 11:40",
+ "comment_count": 2,
+ "body": "## 新增 OpenAPI 反馈\n\n请提供您对 OpenAPI 的建议或功能请求\n\n### 功能名称\n\n流水线执行详情\n\n### 功能描述\n\n提供OpenAPI能力，可以查询流水线执行结果详情。包含但不限于：执行时间、执行人、流水线执行结果、Job清单、job执行结果、执行日志等\n\n### 使用场景\n\n使用场景：\n当流水线代码检查类任务执行失败后，产业需要通过查询流水线运行结果中，check类任务的执行详情，自定判断改任务是否影响本次PR合入。如果不影响PR质量，则自定义给PR打pass标签。\n\n### 优先级\n\n高\n\n已跟李坤对齐，531前提供。",
+ "priority": "高",
+ "internal_record": "https://zouwu.gitcode.com/requirements/requirement/detail/4203",
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-05-22 13:22",
+   "body": "![image.png](https://raw.gitcode.com/user-images/assets/3941451/c32f3073-5e8a-4086-bef6-ccdcd0d9f089/image.png 'image.png')"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-05-21 16:01",
+   "body": "GitCode计划支持以下接口，具体接口能力将尽量对齐GitHub，请用户确认是否能够覆盖你们当前的使用场景\n| 类型 | GitCode计划接口名称 | GitHub 端点名称 | 用途说明 | 完成时间 | GitHub 案例 |\n|------|-------------------|----------------|----------|----------|--------------|\n| Workflow Runs（工作流运行） | 获取仓库工作流运行列表 | List workflow runs for a repository | 列出仓库中的所有工作流运行记录 | 5月31日 | https://docs.github.com/en/rest/actions/workflow-runs#list-workflow-runs-for-a-repository |\n| Workflow Runs（工作流运行） | 获取工作流运行详情 | Get a workflow run | 获取指定工作流运行的详细信息（含执行人、时间、结果） | 5月31日 | https://docs.github.com/en/rest/actions/workflow-runs#get-a-workflow-run |\n| Workflow Jobs（工作流作业） | 获取job详情 | Get a job for a workflow run | 获取工作流中指定作业的详细信息（含执行结果） | 5月31日 | https://docs.github.com/en/rest/actions/workflow-jobs#get-a-job-for-a-workflow-run |\n| Workflow Jobs（工作流作业） | 下载作业日志 | Download job logs for a workflow run | 下载指定作业的日志文件 | 5月31日 | https://docs.github.com/en/rest/actions/workflow-jobs#download-job-logs-for-a-workflow-run |\n| Workflow Jobs（工作流作业） | 获取工作流运行的jobs列表 | List jobs for a workflow run | 列出工作流运行中的所有作业 | 5月31日 | https://docs.github.com/en/rest/actions/workflow-jobs#list-jobs-for-a-workflow-run |\n\n内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/4203"
+  }
+ ]
+}

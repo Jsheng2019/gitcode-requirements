@@ -1,0 +1,16 @@
+{
+ "number": 1874,
+ "issue_updated_at": "2026-12-23 11:41",
+ "comment_count": 1,
+ "body": "### 描述\n\nhttps://gitcode.com/cann/ge/pull/2908/check\nllt -> UT_Test_ge_common任务的日志，下载失败\n![图片.png](https://raw.gitcode.com/user-images/assets/3941451/18736214-e543-4e92-b37a-295d31d7e4c7/图片.png '图片.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "yuzhewang",
+   "is_author": false,
+   "created_at": "2026-05-25 09:50",
+   "body": "下载路径：\nhttps://raw.gitcode.com/{项目path}/pipeline/{pipeline_id}/{pipeline_run_id}/build-log/{record_id}/download-log\n示例：\nhttps://raw.gitcode.com/cann/ge/pipeline/24a7e27bfa544c43bd467b7e5ad83531/6f10678b8229456eaa7a40e622d1e5d5/build-log/55f01b94-c640-44d5-8b97-7d73630a9752/download-log?region=&log_level=&compress=\n\n认证信息：\n在请求头Authorization中传访问令牌，或者在query参数authorization中传访问令牌\n\n对照当前提供的log接口入参为图上三个，region为cn-north-4![企业微信截图_f72726a3-0299-4537-b5de-66f4939ed8cd.png](https://raw.gitcode.com/user-images/assets/3941451/17a8a4d0-c38b-488b-a3e7-509f22d23d80/企业微信截图_f72726a3-0299-4537-b5de-66f4939ed8cd.png '企业微信截图_f72726a3-0299-4537-b5de-66f4939ed8cd.png')"
+  }
+ ]
+}

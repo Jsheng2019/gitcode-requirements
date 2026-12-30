@@ -1,0 +1,22 @@
+{
+ "number": 1803,
+ "issue_updated_at": "2026-12-23 11:43",
+ "comment_count": 2,
+ "body": "### 描述\n\n1. 需要支持初赛代码合入\n2. 需要支持决赛代码合入\n3. 做一个可配置的选项，管理员可以自行选择是否进行初赛代码的合入",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-08-17 10:29",
+   "body": "0520已完成"
+  },
+  {
+   "author": "little-blue",
+   "is_author": false,
+   "created_at": "2026-04-29 18:00",
+   "body": "与嘉伟沟通确认结论如下：\n1、做一个可配置的选项，管理员可以自行选择是否进行某个赛程阶段代码PR合入\n2、在不同的赛程配置不同的PR流程\n"
+  }
+ ]
+}

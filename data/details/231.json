@@ -1,0 +1,100 @@
+{
+ "number": 231,
+ "issue_updated_at": "2026-12-23 18:57",
+ "comment_count": 15,
+ "body": "### 当前支持仓库级别获取某个Issue、获取某个Issue所有的评论\n- 获取仓库的某个Issue、获取仓库某个Issue所有的评论\n- 这2个接口的repo地址是必填\n\n### 需求是：需要组织级别支持不带仓库进行查询\n1、参考gitee接口：[获取企业的某个Issue](https://gitee.com/api/v5/swagger#/getV5EnterprisesEnterpriseIssuesNumber)\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/027a6dc2-56a3-426e-be26-93618efef71b/image.png 'image.png')\n\n2、参考gitee接口：[获取企业某个Issue所有评论](https://gitee.com/api/v5/swagger#/getV5EnterprisesEnterpriseIssuesNumberComments)\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/5e471305-bbba-4fc1-978a-5b5d759a3105/image.png 'image.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2024-12-24 19:12",
+   "body": "已验收"
+  },
+  {
+   "author": "cjtest",
+   "is_author": false,
+   "created_at": "2024-12-24 16:22",
+   "body": "验收通过\n以上两个接口均已验证开启中的issue和已关闭的issue，均验收通过，可获取真实的数据"
+  },
+  {
+   "author": "duxin",
+   "is_author": false,
+   "created_at": "2024-12-24 10:52",
+   "body": "获取企业某个Issue所有评论\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/aa627c18-22b3-4a87-a025-cae5972f1ffd/image.png 'image.png')"
+  },
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2024-12-20 21:49",
+   "body": "获取企业的某个issue，接口已上线\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/c7f74a9f-ded6-4654-b5e8-de16714b22de/image.png 'image.png')"
+  },
+  {
+   "author": "gitcode-xxm",
+   "is_author": false,
+   "created_at": "2024-12-15 15:49",
+   "body": "[@fenglonghui](https://gitcode.com/fenglonghui)  接口文档需要更新， `path` 的入参中少了全局的 issue.id 字段 `number`\n\n<https://docs.gitcode.com/docs/openapi/repos/issues/#19-%E8%8E%B7%E5%8F%96%E4%BC%81%E4%B8%9A%E6%9F%90%E4%B8%AAissue%E6%89%80%E6%9C%89%E8%AF%84%E8%AE%BA>"
+  },
+  {
+   "author": "Ella3",
+   "is_author": false,
+   "created_at": "2024-12-11 18:01",
+   "body": "需要与冯超确认：\n1.需要传入的参数：1.issue唯一的id，2,组织的path，3.access_token\n2.返回体与项目下issue详情的返回体一致\n3.鉴权与项目下的issue保持一致"
+  },
+  {
+   "author": "fenglonghui",
+   "is_author": false,
+   "created_at": "2024-12-10 17:05",
+   "body": "缺少组织级别获取某个Issue 这个需要底座新开接口"
+  },
+  {
+   "author": "shangliangliang",
+   "is_author": false,
+   "created_at": "2024-12-03 19:20",
+   "body": "已有接口：\nget /api/v4/project/{project_id}/issues/{issue_iid}/notes，\n\n新增传参by_issue_id(传true则查询issue id，而不是issue_iid)\n\n\n\n新增接口：\nget /api/v4/groups/{group_id}/issues/{issue_id}/notes\n传参有：\norder by\nsort（枚举值asc，desc）\nsince\npage\nper_page"
+  },
+  {
+   "author": "dengmengmian",
+   "is_author": false,
+   "created_at": "2024-11-21 16:15",
+   "body": "https://gitee.com/api/v5/swagger#/getV5EnterprisesEnterpriseIssuesNumberComments"
+  },
+  {
+   "author": "ShaoqiangLiu",
+   "is_author": false,
+   "created_at": "2024-11-21 16:14",
+   "body": "结论：底座开通新接口：获取某个Issue所有的评论的接口\n新需求，属于低优先级接口"
+  },
+  {
+   "author": "dengmengmian",
+   "is_author": false,
+   "created_at": "2024-11-21 11:34",
+   "body": "获取组织某个 issue 评"
+  },
+  {
+   "author": "ShaoqiangLiu",
+   "is_author": false,
+   "created_at": "2024-11-19 14:56",
+   "body": "前者有接口，通过返回体id可以拿到全局唯一值\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/c313e0b3-d637-44cd-9a51-3e72b40500da/image.png 'image.png')"
+  },
+  {
+   "author": "ShaoqiangLiu",
+   "is_author": false,
+   "created_at": "2024-11-19 14:56",
+   "body": "遗留问题：获取某个Issue所有的评论的接口 确认是否已经有；返回字段缺少仓库信息path等。"
+  },
+  {
+   "author": "gitcode-xxm",
+   "is_author": false,
+   "created_at": "2024-11-18 23:10",
+   "body": "这个是 GitCode 和 Gitee 的产品差异， Gitee 的 issue.id 是全局唯一的 id，GitCode 的 issue.iid 是项目内 issue 的自增 id，非全局唯一 id，需要通过全局唯一的 id 才能够查询到具体的某一个 issue，建议携带 repo 信息来获取指定项目下 iid 的 issue\n"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2024-11-11 17:52",
+   "body": "同https://gitcode.com/gitcode-dev/euler-api-list/issues/172"
+  }
+ ]
+}

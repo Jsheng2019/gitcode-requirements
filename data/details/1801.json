@@ -1,0 +1,70 @@
+{
+ "number": 1801,
+ "issue_updated_at": "2026-12-23 11:43",
+ "comment_count": 10,
+ "body": "### 描述\n\n![图片.png](https://raw.gitcode.com/user-images/assets/3941451/39acd669-8c62-46ed-8706-70907e1dfaa4/图片.png '图片.png')\n\n建议：\n１　点击　下载日志　后，要有反馈，要有进度条．\n２　修复下载错误的问题",
+ "priority": null,
+ "internal_record": "https://zouwu.gitcode.com/requirements/requirement/detail/4111",
+ "comments": [
+  {
+   "author": "stevenaw0",
+   "is_author": true,
+   "created_at": "2026-05-14 17:10",
+   "body": "赞，下载按钮在转圈圈，我知道他正在下载，而不是出了问题。\n\n实测 https://gitcode.com/cann/ge/pull/2388/check ge_common的llt日志，用例50+s下载下来，下载的文件2.4M。\n"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-05-14 15:38",
+   "body": "已上线待验收"
+  },
+  {
+   "author": "stevenaw0",
+   "is_author": true,
+   "created_at": "2026-05-12 16:35",
+   "body": "ok"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-05-12 14:15",
+   "body": "将优化为：在发起请求到请求成功这段等待的时间内，下载按钮禁用且下载图标转菊花\n内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/4111"
+  },
+  {
+   "author": "stevenaw0",
+   "is_author": true,
+   "created_at": "2026-05-09 15:17",
+   "body": "另外，25s超时了，不知道实际等待多久才能开始下载。\n是否可以做到 点击后立即下载？从开始下载到下载完成的时间快慢取决用用户网络，但是从 点击 到 开始下载，中间等待的太久了。"
+  },
+  {
+   "author": "stevenaw0",
+   "is_author": true,
+   "created_at": "2026-05-09 15:08",
+   "body": "[@lvyiming01](https://gitcode.com/lvyiming01)  25s没有任何提示，用户不知道是“正在工作”还是“有问题了”，点击后应该增加一个提示。"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-05-09 14:09",
+   "body": "报错问题已解决，原因为日志过大，超时时间过短，目前放长了超时时间"
+  },
+  {
+   "author": "yuzhewang",
+   "is_author": false,
+   "created_at": "2026-05-06 15:22",
+   "body": "https://gitcode.com/cann/ge/pull/2388/check\n复现的流水线日志：\nLLT\nUT_Test_ge_common\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/4ed98d70-d214-4538-8fcd-3dace0ffceb2/image.png 'image.png')"
+  },
+  {
+   "author": "stevenaw0",
+   "is_author": true,
+   "created_at": "2026-04-30 09:14",
+   "body": "只有pr，不知道trace id是什么。\n\n另外，没有显示下载的进度条，没有任何提示。\n\n有多人遇到了\n\n"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-04-29 21:02",
+   "body": "疑似内部网络问题，这个是必现的吗？能否提供trace id\n\n目前这个日志的下载是直接浏览器流式下载的，进度条相当于是浏览器自带的如图\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/966c2945-1ed0-4c57-af96-fc18c70fea87/image.png 'image.png')"
+  }
+ ]
+}

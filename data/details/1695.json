@@ -1,0 +1,28 @@
+{
+ "number": 1695,
+ "issue_updated_at": "2026-12-23 11:48",
+ "comment_count": 3,
+ "body": "### 描述\n\n当前验证码都是变形后的汉字\n用户希望国外IP 登录AtomGit的时候，验证码能够友好支持一下老外\n\nFrom: wangwenkuang",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-04-08 14:27",
+   "body": "目前更换了验证码厂家，可适当减少外国人登陆困难问题"
+  },
+  {
+   "author": "yao-xiaobai",
+   "is_author": true,
+   "created_at": "2026-03-06 15:11",
+   "body": "用户强烈需要支持"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-03-04 09:54",
+   "body": "经测试，暂时无法支持"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "number": 1837,
+ "issue_updated_at": "2026-12-26 10:03",
+ "comment_count": 2,
+ "body": "### 描述\n\n讨论页面\nhttps://gitcode.com/cann/ge/discussions/create/8ff3b8024f4d491daf8588b256c2ed04\n问题１：　标题栏无法在无法直接输入空格，比如我想输入AI AGENT，在输入完AI后，无法继续输入空格\n![图片.png](https://raw.gitcode.com/user-images/assets/3941451/62a9b232-2bad-44b8-8fe5-6f967223f66f/图片.png '图片.png')\n\n问题２：标题栏长度限制太短，\n比如ｉｓｓｕｅ标题完整为＂gitcode-pipeline触发流水线，间隔60ｓ查询状态，自动下载日志，解决编译报错，push后重新触发CI＂在讨论页面，只能到push，后面会被截断\n\n问题３：讨论页面　文章限制字数太少，至少要和ｉｓｓｕｅ的字数限制一致．如果　做到不限制更好．",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "haimbb000",
+   "is_author": false,
+   "created_at": "2026-12-26 10:03",
+   "body": "讨论标题已支持空格，标题和正文长度限制也已与 Issue 对齐，本单标记为已完成。如仍遇到输入或截断问题，欢迎留言。"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-05-19 20:45",
+   "body": "已上线，当前已支持空格，标题与文章字数与issue对齐，待验收\nhttps://zouwu.gitcode.com/requirements/requirement/detail/4135"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "number": 240,
+ "issue_updated_at": "2026-12-23 18:56",
+ "comment_count": 3,
+ "body": "## OpenAPI 错误反馈\n\n请填写以下信息，以帮助我们了解问题\n\n### OpenAPI URL 地址\n\nv5\n\n### 请求方法\n\nGET\n\n### 需求方来源\n\n计算 OSDT\n\n### 错误描述\n\n获取某个Pull Request的操作日志，该接口的入参sort无效\n\n### 重现步骤\n\n请求入参如图：\n![image.png](https://cdn-img.gitcode.com/fb/ee/fb5ee71e3981e018b929627298bcd276ba7803f9c032c44e5c83be1f4e0c622b.png 'image.png')\n\n### 预期行为\n\n按照入参sort的desc和asc进行排序\n\n### 实际行为\n\n入参入参sort的desc和asc，两种情况返回的日志排序一致，没有变化\n\n### 环境\n\nJmeter5.6.3",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2024-11-22 11:50",
+   "body": "已验证![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/893e2f77-9dad-4164-a8a1-d61e06d80135/image.png 'image.png')"
+  },
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2024-11-21 17:42",
+   "body": "验证OK\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/3fbad5a8-431c-41f5-b2c0-9d59ec0d109e/image.png 'image.png')\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/1e0899d7-b9b8-4d50-b5c6-9a0c01f5c707/image.png 'image.png')"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2024-11-12 10:04",
+   "body": "目前底座不支持，需要底座支持"
+  }
+ ]
+}

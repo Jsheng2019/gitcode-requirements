@@ -1,0 +1,58 @@
+{
+ "number": 925,
+ "issue_updated_at": "2026-12-23 14:55",
+ "comment_count": 8,
+ "body": "## 新增 OpenAPI 反馈\n\n请提供您对 OpenAPI 的建议或功能请求\n\n### 功能名称\n\n提供查询一个PR已添加的评审人员接口\n\n### 功能描述\n\n1. 如下图所示，需要查询一个PR已经添加的评审人员列表\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/1d8700ca-0c93-4e44-9e3a-a292faff43db/image.png 'image.png')\n\n### 使用场景\n\n用户需要在vscode插件集成部分功能，查看一个PR的添加的评审人信息\n\n### 优先级\n\n高",
+ "priority": "高",
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "ShaoqiangLiu",
+   "is_author": false,
+   "created_at": "2025-09-01 14:49",
+   "body": "![image.png](https://raw.gitcode.com/user-images/assets/3941451/b658bb84-65f1-45c4-86f2-9b2bf3015be7/image.png 'image.png')"
+  },
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2025-08-28 20:55",
+   "body": "需求已上线\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/5e0ae551-307f-49ac-8594-78fe35c06f07/image.png 'image.png')"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-07-24 14:44",
+   "body": "同issue 926中提及的接口"
+  },
+  {
+   "author": "weixin_52602662",
+   "is_author": true,
+   "created_at": "2025-07-24 13:56",
+   "body": ">是不是需要查询PR详情页的门禁设置信息？包括：CODEOWNERS人员、审查人员、测试人员、评审人员。\n\n是这个意思，查询PR详情页已经设置的审查人员、测试人员、评审人员\n[@Hly2700w](https://gitcode.com/Hly2700w) "
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-07-24 11:54",
+   "body": "是不是需要查询PR详情页的门禁设置信息？包括：CODEOWNERS人员、审查人员、测试人员、评审人员。"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2025-07-23 09:42",
+   "body": ">目前缺失，是否在单个详情中返回\n\n需要底座"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2025-07-22 16:41",
+   "body": "[@Hly2700w](https://gitcode.com/Hly2700w) "
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2025-07-22 16:39",
+   "body": "目前缺失，是否在单个详情中返回"
+  }
+ ]
+}

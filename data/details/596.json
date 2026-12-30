@@ -1,0 +1,22 @@
+{
+ "number": 596,
+ "issue_updated_at": "2026-12-23 16:04",
+ "comment_count": 2,
+ "body": "### 描述\n\n请求：\ncurl -L 'https://api.gitcode.com/api/v5/repos/openUBMC/nginx/forks?access_token=HcEM7xFhdDiiuVY2z9fUBxH8' \\\n-H 'Accept: application/json'\n\n返回：\n[]\n\n页面上该仓库fork数为3\n![image.png](https://cdn-img.gitcode.com/bf/ea/6b13f44e33a93de1aa2ed13254157dd5426ceaba9bba590886f02983a1c68b43.png 'image.png')\nfructrl仓库也有同样的问题",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2025-03-04 18:04",
+   "body": "这三个仓库都是私仓。非问题"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2025-03-04 18:00",
+   "body": "[@gitcode-xxm](https://gitcode.com/gitcode-xxm) "
+  }
+ ]
+}

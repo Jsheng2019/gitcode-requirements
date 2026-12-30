@@ -1,0 +1,16 @@
+{
+ "number": 1214,
+ "issue_updated_at": "2026-12-23 13:48",
+ "comment_count": 1,
+ "body": "### 描述\n\n#### Gitcode渲染乱码如下图：\n![1759030221548.png](https://raw.gitcode.com/user-images/assets/3941451/e86d4711-e2e4-40ab-b86a-3a44fa1127dd/1759030221548.png '1759030221548.png')\n\n#### Gitee渲染效果：\n![1759030242192.png](https://raw.gitcode.com/user-images/assets/3941451/34b2c22a-e0c8-451c-bf1e-c808dd1567dd/1759030242192.png '1759030242192.png')\n\nGitcode 链接： https://gitcode.com/Ascend/MindSpeed-RL/blob/master/docs/algorithms/grpo.md\nGitee 链接： https://gitee.com/ascend/MindSpeed-RL/blob/master/docs/algorithms/grpo.md\n\nFrom： 何前伟",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2025-10-09 16:30",
+   "body": "语法问题，需修改源码，正确语法参考如下：\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/f2f006e6-c61a-4b03-8b15-2af2579de3c7/image.png 'image.png')\n"
+  }
+ ]
+}

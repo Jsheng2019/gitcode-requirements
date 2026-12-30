@@ -1,0 +1,16 @@
+{
+ "number": 816,
+ "issue_updated_at": "2026-12-23 15:53",
+ "comment_count": 1,
+ "body": "### 描述\n\nturing_project1用户是图灵CI平台用于黄蓝同步能力实现的机机集成用户，原gitee上机机集成用户的api令牌设置了永不过期。\n建议：机机集成用户支持永不过期",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "ShaoqiangLiu",
+   "is_author": false,
+   "created_at": "2025-06-26 10:47",
+   "body": "永不过期token存在安全风险，暂不支持。"
+  }
+ ]
+}

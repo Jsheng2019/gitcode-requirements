@@ -1,0 +1,28 @@
+{
+ "number": 1892,
+ "issue_updated_at": "2026-12-23 11:38",
+ "comment_count": 3,
+ "body": "### 描述\n\n操作：\n１　触发流水线，\n![图片.png](https://raw.gitcode.com/user-images/assets/3941451/2e2e76b9-cf74-429b-82af-0495a0318015/图片.png '图片.png')\n\n２　agent通过ａｐｉ查询不到流水线记录，于是使用重试ａｐｉ重新触发流水线［已知问题：https://gitcode.com/gitcode-dev/euler-api-list/issues/1891］\n![图片.png](https://raw.gitcode.com/user-images/assets/3941451/bcbe6213-3af4-4f02-933a-ee11af1671f6/图片.png '图片.png')\n\n３　ｃｈｅｃｋ页面　显示失败，第一个失败任务的错误日志是gitcode_label@0.0.1 插件版本不存在，此时流水线实际还是在运行．\n![图片.png](https://raw.gitcode.com/user-images/assets/3941451/70a12e78-b37c-4a99-a625-3c75d3c9c04f/图片.png '图片.png')\n\n![图片.png](https://raw.gitcode.com/user-images/assets/3941451/49b9a0d8-533b-4bd8-8443-419b9b3446b0/图片.png '图片.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "weixin_37646636",
+   "is_author": false,
+   "created_at": "2026-06-12 10:36",
+   "body": "![image.png](https://raw.gitcode.com/user-images/assets/3941451/417a8023-a397-4bb1-b9c3-1fe52adc3f51/image.png 'image.png')"
+  },
+  {
+   "author": "weixin_37646636",
+   "is_author": false,
+   "created_at": "2026-06-11 14:54",
+   "body": "![image.png](https://raw.gitcode.com/user-images/assets/3941451/09570d00-4ada-482c-beda-500c93da67eb/image.png 'image.png')"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-05-29 09:16",
+   "body": "已联系麻诗民，通过内部welink群沟通解决"
+  }
+ ]
+}

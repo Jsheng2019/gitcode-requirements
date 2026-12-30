@@ -1,0 +1,34 @@
+{
+ "number": 2084,
+ "issue_updated_at": "2026-12-23 10:24",
+ "comment_count": 4,
+ "body": "## 新增 OpenAPI 反馈\n\n请提供您对 OpenAPI 的建议或功能请求\n\n### 功能名称\n\n支持三方工具流水线（argo流水线）结果查看能力\n\n### 功能描述\n\n目标系统gitcode action，诉求gitcode支持三方工具流水线（argo流水线）结果查看能力\n\n### 使用场景\n\n### 优先级\n\n高",
+ "priority": "高",
+ "internal_record": "https://zouwu.gitcode.com/requirements/requirement/detail/4323",
+ "comments": [
+  {
+   "author": "gcw_FqkcQUIP",
+   "is_author": true,
+   "created_at": "2026-10-26 22:04",
+   "body": ">### 请用户确认\n>支持外部状态检查门禁：能够由用户自定义一个门禁（可以是外部第三方流水线），然后通过webhook识别外部流水线运行状态，**平台只接收外部门禁(可以是流水线)的最终运行结果展示** 但不支持将外部第三方工具流水线的job详情结果等展示，做到：\n>- 外部检查结果未通过时，PR禁止合入：可以覆盖外部流水线未通过时拦截PR的场景（**其核心在于能够像门禁一样拦截PR合入，且能够展示最终状态**）\n>\n>> 内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/4323\n>\n>----\n>\n>- [ ] 如果以上功能描述能够支撑用户使用场景，则为规划中的需求点（但周期较长）；\n>- [ ] 如果不是，则无法支持（无法像当前AtomGit平台的Action能力一样对三方流水线支持展示完整的流水线信息），建议通过WebHook+OpenAPI通过PR评论的方式展示三方工具流水线（argo流水线）结果查看能力。\n\n[@Hly2700w](https://gitcode.com/Hly2700w) \n\n你好，内部记录的链接好像有问题，无法打开"
+  },
+  {
+   "author": "gcw_FqkcQUIP",
+   "is_author": true,
+   "created_at": "2026-10-13 16:53",
+   "body": ">### 请用户确认\n>支持外部状态检查门禁：能够由用户自定义一个门禁（可以是外部第三方流水线），然后通过webhook识别外部流水线运行状态，**平台只接收外部门禁(可以是流水线)的最终运行结果展示** 但不支持将外部第三方工具流水线的job详情结果等展示，做到：\n>- 外部检查结果未通过时，PR禁止合入：可以覆盖外部流水线未通过时拦截PR的场景（**其核心在于能够像门禁一样拦截PR合入，且能够展示最终状态**）\n>\n>> 内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/4323\n>\n>----\n>\n>- [ ] 如果以上功能描述能够支撑用户使用场景，则为规划中的需求点（但周期较长）；\n>- [ ] 如果不是，则无法支持（无法像当前AtomGit平台的Action能力一样对三方流水线支持展示完整的流水线信息），建议通过WebHook+OpenAPI通过PR评论的方式展示三方工具流水线（argo流水线）结果查看能力。\n\n[@Hly2700w](https://gitcode.com/Hly2700w) \n\n以上功能描述和我们的场景比较符合，想问一下规划的实现时间是什么时候"
+  },
+  {
+   "author": "gcw_FqkcQUIP",
+   "is_author": true,
+   "created_at": "2026-09-17 20:57",
+   "body": "可以的，主要目标就是GitHub的CheckRun，可以参考以下GitHub文档：\nhttps://docs.github.com/en/rest/checks/runs?apiVersion=2026-03-10\nhttps://docs.github.com/en/rest/commits/statuses?apiVersion=2026-03-10\n请问外部状态检查门禁的能力什么时候可以上线"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-09-11 18:58",
+   "body": "\n### 请用户确认\n支持外部状态检查门禁：能够由用户自定义一个门禁（可以是外部第三方流水线），然后通过webhook识别外部流水线运行状态，**平台只接收外部门禁(可以是流水线)的最终运行结果展示** 但不支持将外部第三方工具流水线的job详情结果等展示，做到：\n- 外部检查结果未通过时，PR禁止合入：可以覆盖外部流水线未通过时拦截PR的场景（**其核心在于能够像门禁一样拦截PR合入，且能够展示最终状态**）\n\n> 内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/4323\n\n----\n\n- [ ] 如果以上功能描述能够支撑用户使用场景，则为规划中的需求点（但周期较长）；\n- [ ] 如果不是，则无法支持（无法像当前AtomGit平台的Action能力一样对三方流水线支持展示完整的流水线信息），建议通过WebHook+OpenAPI通过PR评论的方式展示三方工具流水线（argo流水线）结果查看能力。\n\n"
+  }
+ ]
+}

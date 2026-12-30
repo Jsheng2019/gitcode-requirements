@@ -1,0 +1,22 @@
+{
+ "number": 2015,
+ "issue_updated_at": "2026-12-23 10:28",
+ "comment_count": 2,
+ "body": "### 描述\n\nai review有时候只提示发现问题，但没有详细信息说明哪里有问题，唯一是什么，\n参考pr： https://atomgit.com/openeuler/xiaoO/pull/290\n评论链接： https://atomgit.com/openeuler/xiaoO/pull/290?ref=&did=5fb55ea4f609e1eb32c2506935293467eed8d924#tid-182347680\n\nFrom: xujing",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-09-03 15:26",
+   "body": "已优化上线，待验收"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-08-03 09:06",
+   "body": "原因是连接超时导致未返回完整信息。正在进行优化"
+  }
+ ]
+}

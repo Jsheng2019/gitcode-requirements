@@ -1,0 +1,22 @@
+{
+ "number": 1835,
+ "issue_updated_at": "2026-12-23 11:42",
+ "comment_count": 2,
+ "body": "### 描述\n\n故意构造了一个覆盖率不足的ｐｒ\nhttps://gitcode.com/cann/ge/pull/2714/check\n\n覆盖率任务失败\n![图片.png](https://raw.gitcode.com/user-images/assets/3941451/f5b6e7dc-54b4-4a72-bb3f-e3af0a76a9d3/图片.png '图片.png')\n\n但是下载了全量日志后，无法知道具体哪一行没有覆盖到．\n\n不确定是不是需要下载这两个其中一个就可以，需要提供进一步下载文件的链接．\n![图片.png](https://raw.gitcode.com/user-images/assets/3941451/9be03593-fe1b-4426-8da8-34689f656fe6/图片.png '图片.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "stevenaw0",
+   "is_author": true,
+   "created_at": "2026-05-12 16:24",
+   "body": "在测试覆盖率的任务中，将覆盖率报告链接放到日志中\necho -e '\\n\\e[1;32m[INFO] 20260512-095649 覆盖率报告链接:https://ascend-ci.obs.cn-north-4.myhuaweicloud.com/ge/package/2714/ut_cov_graphengine.tar.gz\\e[0m'\n\nagent可以直接下载压缩包，再从中找到源码哪一行未覆盖。"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-05-12 11:09",
+   "body": "已会议沟通，可通过现有方式满足"
+  }
+ ]
+}

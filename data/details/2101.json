@@ -1,0 +1,22 @@
+{
+ "number": 2101,
+ "issue_updated_at": "2026-12-02 17:20",
+ "comment_count": 2,
+ "body": "背景：\nCANN社区当前通过SIG来管理评审权限，与gitcode的评审权限无法结合起来\n\n诉求：\n支持组织级的codeowners机制，兼容适配CANN社区的SIG，实现PR中直接可以提示需要评审的责任人\n\n### 描述",
+ "priority": null,
+ "internal_record": "https://zouwu.gitcode.com/requirements/requirement/detail/2453",
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-12-02 17:19",
+   "body": "组织team功能已上线，详情如下\nTeam的创建与成员管理\n创建Team\n入口：组织设置 → Teams → 新建 Team\n权限：仅组织管理员/维护者可创建 Team，支持新建Team的查看、创建、更新、删除权限点，支持组织自定义角色分配权限点。\n字段：Team 名称（必填）、描述（可选）\nSlug 生成规则：参考原文档中的英文/中文 slug 逻辑（与需求一致），用于 @组织/team-slug 引用\n\n\n成员管理\n添加成员：只能从当前组织已有成员中选择（不支持邀请组织外人员直接加入 Team，需先加入组织）\nGitHub邀请外部成员加入Team时，也是自动先加入组织再成为Team成员。\n移除成员：从 Team 中移除后，该成员失去该 Team 授予的所有仓库权限\n自动解绑：当成员被移出组织时，系统自动将其从该组织下的所有 Team 中移除\n\nTeam的仓库权限管理\n为Team授权仓库\n在 Team 详情页 → “仓库” 标签页 → “添加仓库”\n选择组织下的某个仓库，并授予权限等级（与仓库角色一致：浏览、参与、开发、维护、管理员、自定义角色）\n权限生效范围：Team 内所有成员自动获得该仓库的对应权限\n仓库成员列表的展示\n仓库 → 项目成员 页面，分两个区域：\n直接成员：单独加入该仓库的用户\n团队成员：通过 Team 获得权限的团队列表（展示 Team 名称、权限等级、成员数量）\n点击 Team 可展开查看该 Team 下的具体成员\n权限取并集逻辑（核心）\n用户在某个仓库的最终权限 = 个人直接权限 并上 所有所属 Team 对该仓库权限（取最高等级）\n以下基于企业版的新权限模型增加Team权限体系的示意参考图，仅供参考：\n\n@Team功能与通知\n评论区@Team\n输入 @ 触发浮层，支持搜索 Team 名称或 slug\n选中后插入 @{组织名}/{team-slug}\n通知发送：Team 内所有成员收到一条“被 @”的通知（与个人 @ 类似）\n\nCODEOWNERS 中引用 Team\n语法：* @org/team-slug\n审查通过规则：\n当 PR 变更命中该规则时，系统会将该 Team 作为一个整体审查者。只要 Team 中任意一名成员对该 PR 进行了“通过”评审（Approve），即视为该 Team 审查通过，不再要求其他成员。\n举例：Team A 有 5 人，CODEOWNERS 要求 Team A 审查。张三 approve 后，Team A 的审查条件即满足。\n注意：只代表该Team在CODEOWNERS审查通过，不代表这个PR审查门禁通过（包含关系）\n与个人审查的关系\n若同时要求“个人审查”和“Team 审查”，两者均需满足才能合并\n若 Team 中某成员同时也是 PR 作者，系统自动将其从该 Team 的审查人中排除，满足「作者不能自提自审逻辑」\n若 Team 中某成员同时也是 PR 审查人，则只要该成员点击通过，则Team通过且该审查人也通过（一次性处理）\n移除组织时的联动\n当用户被移出组织时，异步任务扫描该组织下所有 Team，将该用户从成员列表中删除\n同时，该用户在该组织下所有仓库的权限（无论是直接授予还是通过 Team 授予）立即失效"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-09-11 17:13",
+   "body": "### 评估结论\n\n本需求依赖对标GitHub的Team能力，可以在codeowners文件中配置对应的Team团队，从而将评审权限与Team成员的分配结合起来。\n> 内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/2453\n\n暂不支持将codeowners能力上调到组织级别，理由如下：\n1. CODEOWNERS 的本质是「仓库内路径规则」，脱离仓库无意义\n  CODEOWNERS 的匹配模型是 **「文件路径模式 → 负责人」，它绑定的是仓库内的目录结构** ,  不同仓库的路径结构完全不同（A 仓库有 docs/，B 仓库没有；A 用 src/，B 用 lib/）。组织级配置无法表达「每个仓库各自的路由由谁负责」——组织级文件只有一个，无法为每个仓库定义不同的路径映射：\n  ```\n  *.ts        @org/前端团队     ← 针对该仓库的 ts 文件\n  docs/**     @org/文档团队     ← 针对该仓库的 docs 目录\n  ```\n\n\n参考GitHub的官方文档：https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners"
+  }
+ ]
+}

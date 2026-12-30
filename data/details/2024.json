@@ -1,0 +1,28 @@
+{
+ "number": 2024,
+ "issue_updated_at": "2026-12-23 10:28",
+ "comment_count": 3,
+ "body": "预期：permissions: 中有hook权限。现象：校验失败\n\n- 链接：\n- 优先级：P3\n- 类型：功能\n- 状态：\n- 影响：业务影响小，CI自动化的场景\n\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/07cf1660-2b4e-4e28-8460-d29ab995fda0/image.png 'image.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-07-31 14:12",
+   "body": "## 修改点 1：删除 permissions 的 hook 配置相关内容\n\n### 记录时间\n\n2026-07-31\n\n### 修改原因\n\nGitCode 不支持 `permissions` 下的 `hook` 配置，需要将 v6 帮助文档中所有涉及 `permissions.hook` 的内容删除。\n\n> 注意：仅删除 hook 相关的描述，不改动其他无关权限（project / pr / issue / note / repository）。\n\n### 涉及文件及位置（共 2 个文件、6 处）\n\n#### 1. `07-安全与权限/02-Token权限与最小授权.md`（4 处）\n\n| 行号 | 类型 | 内容 | 处理方式 |\n|:----:|:----:|------|:--------:|\n| 33 | YAML 示例 | `hook: none              # Webhook 无权限` | 删除该行 |\n| 45 | 权限对照表 | `\\| **hook** \\| 读取 Webhook \\| 管理 Webhook \\| 无权限 \\| Webhook 管理 \\|` | 删除该行 |\n| 60 | YAML 示例 | `hook: none               # 不操作 Webhook` | 删除该行 |\n| 81 | YAML 示例 | `hook: none` | 删除该行 |\n\n#### 2. `04-编写流水线/01-工作流文件位置与基本结构.md`（2 处）\n\n| 行号 | 类型 | 内容 | 处理方式 |\n|:----:|:----:|------|:--------:|\n| 228 | YAML 示例 | `hook: none` | 删除该行 |\n| 238 | 权限项表 | `\\| \\`hook\\` \\| Webhook 权限 \\| read / write / none \\|` | 删除该行 |\n\n### 删除原则\n\n- 只删除 `hook` 相关行，其他权限（project / pr / issue / note / repository）保持不变\n- YAML 示例中删除 `hook:` 行时，注意保持缩进和代码块结构完整\n- 权限对照表中删除 hook 行后，保持表格结构正确\n\n### 状态\n\n⏳ 待执行\n"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-07-31 14:02",
+   "body": ">需与repo确认，是否支持hook权限设置。\n\n[@xx_hao](https://gitcode.com/xx_hao) \n\n结合本单中用户提及的「影响：业务影响无，暂不涉及」、GitHub实际支持情况（未支持）、会议评估结论等因素\n\n综合评估：将移除帮助文档中hook权限设置相关内容。\n> 涉及文件：01-工作流文件位置与基本结构.md、02-Token权限与最小授权.md"
+  },
+  {
+   "author": "xx_hao",
+   "is_author": false,
+   "created_at": "2026-07-31 10:34",
+   "body": "需与repo确认，是否支持hook权限设置。"
+  }
+ ]
+}

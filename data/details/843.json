@@ -1,0 +1,22 @@
+{
+ "number": 843,
+ "issue_updated_at": "2026-12-23 15:01",
+ "comment_count": 2,
+ "body": "### 描述\n\n![a8e524abe429a7465a206e353f608db.png](https://cdn-img.gitcode.com/bf/bd/4b5166fb2d115bbcc9ef8d5ad2ee53ec1ee03f231f0d39953578d96a767df4d1.png 'a8e524abe429a7465a206e353f608db.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2025-07-03 22:40",
+   "body": "已上线修复\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/6e1b7842-6f55-4ab6-9e60-0b2942270fb9/image.png 'image.png')"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-06-27 14:15",
+   "body": "https://zouwu.gitcode.com/requirements/requirement/detail/1133"
+  }
+ ]
+}

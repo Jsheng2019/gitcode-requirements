@@ -1,0 +1,34 @@
+{
+ "number": 1199,
+ "issue_updated_at": "2026-12-23 13:49",
+ "comment_count": 4,
+ "body": "### 描述\n\n仓库已经设置成 **使用 PR 创建者生成 Merge Commit**\n![1758763406950.png](https://raw.gitcode.com/user-images/assets/3941451/1d3d284f-5b02-4599-a1e7-506703dcbbc0/1758763406950.png '1758763406950.png')\n\n案例链接： https://gitcode.com/Ascend/mstt\n\n项目根页面人仍旧显示合入人而不是提交者\n![1758763468768.png](https://raw.gitcode.com/user-images/assets/3941451/356e8d26-7e0a-4d43-a0c1-59e24763fd02/1758763468768.png '1758763468768.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-05-27 11:51",
+   "body": "![image.png](https://raw.gitcode.com/user-images/assets/3941451/8fe9abba-7c86-43d8-abe2-5918986ff9ca/image.png 'image.png')"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-10-20 18:51",
+   "body": "内部单：https://zouwu.gitcode.com/requirements/requirement/detail/2543"
+  },
+  {
+   "author": "yao-xiaobai",
+   "is_author": true,
+   "created_at": "2025-09-25 16:12",
+   "body": ">![image.png](https://raw.gitcode.com/user-images/assets/3941451/78a8ef51-3e58-41a2-8545-82826819b7c9/image.png 'image.png')\n>这个设置是决定这个merge节点的作者是谁，选了pr作者那这个节点的作者就是pr作者，选了合入者那节点的作者就是合入者，不管选谁这个节点的提交者都是合入者\n>\n>![image.png](https://raw.gitcode.com/user-images/assets/3941451/5c73bf12-f369-453e-94f9-973e2658b54c/image.png 'image.png')\n>这里我们的展示策略是提交者而不是作者，所以是展示策略问题\n\n这个策略能调整下嘛：\n    我们更希望展示代码提交者的id而不是合入人的id， 提交者的id更能代表代码贡献的人"
+  },
+  {
+   "author": "yuzhewang",
+   "is_author": false,
+   "created_at": "2025-09-25 16:05",
+   "body": "![image.png](https://raw.gitcode.com/user-images/assets/3941451/78a8ef51-3e58-41a2-8545-82826819b7c9/image.png 'image.png')\n这个设置是决定这个merge节点的作者是谁，选了pr作者那这个节点的作者就是pr作者，选了合入者那节点的作者就是合入者，不管选谁这个节点的提交者都是合入者\n\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/5c73bf12-f369-453e-94f9-973e2658b54c/image.png 'image.png')\n这里我们的展示策略是提交者而不是作者，所以是展示策略问题"
+  }
+ ]
+}

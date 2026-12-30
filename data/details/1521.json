@@ -1,0 +1,16 @@
+{
+ "number": 1521,
+ "issue_updated_at": "2026-12-23 12:43",
+ "comment_count": 1,
+ "body": "### 描述\n\nwill_niutao账号数据不全",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": true,
+   "created_at": "2025-12-25 14:26",
+   "body": "用户换绑了账号，需要重刷数据，已修复"
+  }
+ ]
+}

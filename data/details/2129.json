@@ -1,0 +1,16 @@
+{
+ "number": 2129,
+ "issue_updated_at": "2026-12-23 10:22",
+ "comment_count": 1,
+ "body": "### 描述\n\n能否新增功能统计各个仓自定义skill检测出的问题数量明细这些",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "maocongcong",
+   "is_author": true,
+   "created_at": "2026-11-03 17:58",
+   "body": "类似有平台运营看板能力"
+  }
+ ]
+}

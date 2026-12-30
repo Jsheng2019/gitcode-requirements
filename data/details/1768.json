@@ -1,0 +1,34 @@
+{
+ "number": 1768,
+ "issue_updated_at": "2026-12-26 10:55",
+ "comment_count": 4,
+ "body": "### 描述\n\nhttps://gitcode.com/cann/cmake/tags\n\n获取tag内的压缩文件，会报错，文件格式损坏",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "haimbb000",
+   "is_author": false,
+   "created_at": "2026-12-26 10:55",
+   "body": "平台已说明 wget 下载归档包时的身份校验要求，并给出了授权下载方式，本单按该方案收尾。如按上述方式下载后仍无法解压，欢迎补充仓库、Tag 和报错信息，我会协调复查。"
+  },
+  {
+   "author": "yuzhewang",
+   "is_author": false,
+   "created_at": "2026-04-14 13:59",
+   "body": "因为当前校验了用户身份，所以需要传个token，可以在链接后面拼一个访问令牌，比如：\nwget -O master-001.zip \"https://raw.gitcode.com/cann/cmake/archive/refs/heads/master-001.zip?access_token=xxxx\""
+  },
+  {
+   "author": "songchangxia",
+   "is_author": true,
+   "created_at": "2026-04-13 21:17",
+   "body": ">描述中的链接经测试，压缩包下载后可以正常使用，请确认是否仍有问题\n\n[@lvyiming01](https://gitcode.com/lvyiming01) \n\n通过wget的方式，下载到ubuntu的机器，tar或者zip命令都无法解压"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-04-13 13:49",
+   "body": "描述中的链接经测试，压缩包下载后可以正常使用，请确认是否仍有问题"
+  }
+ ]
+}

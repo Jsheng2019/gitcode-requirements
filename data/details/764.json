@@ -1,0 +1,46 @@
+{
+ "number": 764,
+ "issue_updated_at": "2026-12-23 15:56",
+ "comment_count": 6,
+ "body": "需要对已有的issue进行复制，再修改",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "yao-xiaobai",
+   "is_author": true,
+   "created_at": "2025-05-23 14:20",
+   "body": "已确认描述符合需求内容"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-05-23 09:36",
+   "body": "已收录需求，待串讲，https://zouwu.gitcode.com/requirements/requirement/detail/929"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-05-22 20:53",
+   "body": "初步规划需求大致如下，如无问题，我们先基于此方向进行落库\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/88c61d11-e89b-40b6-8bc3-ba62d1a16266/image.png 'image.png')"
+  },
+  {
+   "author": "opengauss_bot",
+   "is_author": false,
+   "created_at": "2025-05-21 11:31",
+   "body": ">请用户确认需求预期是否如下：\n>1. 支持issue详情的复制，包括：issue标题、issue描述 和 issue详情页中 的配置信息。\n>\t配置信息特指：issue类型、负责人、issue状态、优先级、label、可见性\n>    不包含：看板、里程碑、关联PR、分支、参与者\n>2. 点击复制issue后，实际是打开新建issue的新窗口，将当前issue创建副本，并处于编辑状态待保存。\n>\n>---\n>\n>对于开源社区平台而言，我们建议用户一个issue对应一个问题，不建议针对同问题创建多个issue单。\n>- 如需复制issue内容，可以编辑issue内容复制粘贴。\n>- 如需将issue贴到其他issue内，可以复制issue链接粘贴。\n>\n>\n>例如当前GitHub平台也未支持对issue详情内容的复制，麻烦用户再确认此需求具体的使用场景，以及需求预期。\n\n我们希望 关联的看板信息也能复制过来，其他需求同描述一致"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-05-20 14:49",
+   "body": "请用户确认需求预期是否如下：\n1. 支持issue详情的复制，包括：issue标题、issue描述 和 issue详情页中 的配置信息。\n\t配置信息特指：issue类型、负责人、issue状态、优先级、label、可见性\n    不包含：看板、里程碑、关联PR、分支、参与者\n2. 点击复制issue后，实际是打开新建issue的新窗口，将当前issue创建副本，并处于编辑状态待保存。\n\n---\n\n对于开源社区平台而言，我们建议用户一个issue对应一个问题，不建议针对同问题创建多个issue单。\n- 如需复制issue内容，可以编辑issue内容复制粘贴。\n- 如需将issue贴到其他issue内，可以复制issue链接粘贴。\n\n\n例如当前GitHub平台也未支持对issue详情内容的复制，麻烦用户再确认此需求具体的使用场景，以及需求预期。"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-05-20 10:56",
+   "body": "[@yao-xiaobai](https://gitcode.com/yao-xiaobai) 麻烦描述一下用户场景出发点"
+  }
+ ]
+}

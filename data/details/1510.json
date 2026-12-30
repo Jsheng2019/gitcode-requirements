@@ -1,0 +1,22 @@
+{
+ "number": 1510,
+ "issue_updated_at": "2026-12-23 12:44",
+ "comment_count": 2,
+ "body": "## Gitee 企业版\n\nGitee 企业版 Issue 管理中，筛选条件：Issue类型和里程碑，Issue类型筛选值：缺陷、内核缺陷；里程碑筛选值：openEuler-24.03-LTS-SP3-alpha、openEuler-24.03-LTS-SP3-round1到round9，共10个\n![1df6b94c031c812a2c131069e779390.png](https://raw.gitcode.com/user-images/assets/3941451/b14f4ae7-d167-4d1d-88a7-a93c9ee33d2d/1df6b94c031c812a2c131069e779390.png '1df6b94c031c812a2c131069e779390.png')\n共322个\n\n### AtomGit\n同样的筛选条件，筛出来只有 293 条\n![1766547904011.png](https://raw.gitcode.com/user-images/assets/3941451/e0e6024a-3c49-465e-b643-eb257da368a2/1766547904011.png '1766547904011.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": true,
+   "created_at": "2025-12-26 15:31",
+   "body": "已修复"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-12-24 11:32",
+   "body": "[@dengmengmian](https://gitcode.com/dengmengmian) 排查中"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "number": 1207,
+ "issue_updated_at": "2026-12-23 13:49",
+ "comment_count": 1,
+ "body": "### 描述\n\n在这个PR下评论  /check-pr ( 时间戳： 2025-09-26 11:02:04   账号 yao-xiaobai）\nhttps://gitcode.com/Ascend/MindIE-LLM/pull/8665\n没有触发webhook （webhook为组织webhook： https://hook-delivery-ascend.osinfra.cn/gitcode-hook）\n\n提出人: fuyong",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-10-21 14:15",
+   "body": "已提底座\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/dc82b383-b8f3-47dd-a746-9cef3231eef2/image.png 'image.png')"
+  }
+ ]
+}

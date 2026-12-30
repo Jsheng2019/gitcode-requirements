@@ -1,0 +1,16 @@
+{
+ "number": 1519,
+ "issue_updated_at": "2026-12-23 12:43",
+ "comment_count": 1,
+ "body": "### 描述\n\nhttps://gitcode.com/src-openeuler/squid/issues/72\nhttps://atomgit.com/openeuler/globalization/ 仓库下面一堆",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": true,
+   "created_at": "2025-12-25 14:20",
+   "body": "已修复处理完成"
+  }
+ ]
+}

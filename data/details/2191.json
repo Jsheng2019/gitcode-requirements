@@ -1,0 +1,16 @@
+{
+ "number": 2191,
+ "issue_updated_at": "2026-12-25 09:49",
+ "comment_count": 1,
+ "body": "### 描述\n\n#### 功能名称\n增加官方服务状态感知页面\n\n#### 功能描述\ngitcode网站有时会出现页面打不开，无法访问的情况，希望参考https://www.githubstatus.com，提供一个官方服务状态页面，用于查看gitcode各项服务是否正常，便于用户排查是自己的问题还是平台的问题",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-12-24 10:43",
+   "body": "短期内暂无此规划，后续视实际情况再予支持。\n\n目前如遇服务异常，建议可快速通过微信群或页面客服渠道反馈情况排查"
+  }
+ ]
+}

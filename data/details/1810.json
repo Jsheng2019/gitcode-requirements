@@ -1,0 +1,16 @@
+{
+ "number": 1810,
+ "issue_updated_at": "2026-12-23 11:43",
+ "comment_count": 1,
+ "body": "### 描述\n\n无法区分commiter的检视意见和AI的检视意见，无法有针对性的做门禁评审",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-04-30 09:58",
+   "body": "优化方案：\n- 已调整：已经将gitcode-bot账号更换官方LOGO头像，提升AI检视意见账号的评论辨识度\n- 可自行调整：参考欧拉社区的做法，将gitcode-bot账号设置为企业成员，并配置企业别名，别名可以任意取名，如下图所示，提升辨识度\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/7dafda83-fd4b-48c2-816d-b9bc0c68da20/image.png 'image.png')"
+  }
+ ]
+}

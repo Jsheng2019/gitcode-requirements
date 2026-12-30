@@ -1,0 +1,22 @@
+{
+ "number": 309,
+ "issue_updated_at": "2026-12-23 18:54",
+ "comment_count": 2,
+ "body": "### 描述\n\n1、创建一个仓库的WebHooks，该接口也有同样的问题\n{\"error_code\":1000,\"error_code_name\":\"PARAMETER_ERROR\",\"error_message\":\"参数错误\",\"trace_id\":\"e2bbbc58619346eb9bb3e9a42f40abd7\"}\n2、更新Issue某条评论，该接口也有同样的问题\n{\"error_code\":1000,\"error_code_name\":\"PARAMETER_ERROR\",\"error_message\":\"参数错误\",\"trace_id\":\"03017038177a42909a385ed2d7f12dd7\"}",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2024-11-22 10:44",
+   "body": "已验证![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/85c4c79c-f98a-4441-8c8f-646419710694/image.png 'image.png')"
+  },
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2024-11-20 20:15",
+   "body": "创建一个仓库的WebHooks接口header传了content-type=application/json，接口调用正常，可以创建webhook成功，需要确认是传了什么类型的参数\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/65762652-b43f-48b4-a42e-e880968e6038/image.png 'image.png')\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/add6bb1f-df1d-490c-9492-d8f16c21cb4f/image.png 'image.png')\n\n更新Issue某条评论接口header传了content-type=application/json，接口调用正常，需要确认是传了什么类型的参数\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/f7ca7c71-73f9-4053-8486-8291aa1b16df/image.png 'image.png')\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/e6c0c33f-4c81-41f8-91b1-4d3ccf40b921/image.png 'image.png')"
+  }
+ ]
+}

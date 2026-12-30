@@ -1,0 +1,22 @@
+{
+ "number": 1482,
+ "issue_updated_at": "2026-12-23 12:45",
+ "comment_count": 2,
+ "body": "### 描述\n\n当前在两个组织下查看PR/ISSUE,最多只能看500页，每.调到最大50条，也只能看到25K，这个只占总数的六分之一不到，openEuler开源6年也就说只能看到近一年的贡献数据",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-03-24 14:48",
+   "body": "评估暂时无法支持\n风险：涉及数据安全和性能问题\n"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": true,
+   "created_at": "2025-12-24 11:34",
+   "body": "已定位问题，放开可能会有性能问题，待评估后优化"
+  }
+ ]
+}

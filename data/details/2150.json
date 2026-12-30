@@ -1,0 +1,22 @@
+{
+ "number": 2150,
+ "issue_updated_at": "2026-12-17 11:17",
+ "comment_count": 2,
+ "body": "### 描述\n\n已经和嘉栋 沟通过：\n报错日志：\n{\n  \"error_code\": 400,\n  \"error_code_name\": \"BAD_REQUEST\",\n  \"error_message\": \"该组织下角色不存在\",\n  \"trace_id\": \"911c6a8046706b8858c87c6076a6b243\"\n}\n\n{\n  \"error_code\": 400,\n  \"error_code_name\": \"BAD_REQUEST\",\n  \"error_message\": \"该组织下角色不存在\",\n  \"trace_id\": \"4e787d6b952e831553be3c7c53986941\"\n}\n\n![e1d14478-830a-43fa-a71f-a587a965a61d.png](https://raw.atomgit.com/user-images/assets/3941451/622e5ece-7e4b-4ffe-81dc-984e745359c0/e1d14478-830a-43fa-a71f-a587a965a61d.png 'e1d14478-830a-43fa-a71f-a587a965a61d.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-11-20 13:56",
+   "body": "已修复上线，待验收"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-11-03 18:06",
+   "body": "已知bug，待底座修复\nhttps://atomgit.com/gitcode-union/gitcode_question_record/issues/1126"
+  }
+ ]
+}

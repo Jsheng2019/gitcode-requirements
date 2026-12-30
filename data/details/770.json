@@ -1,0 +1,40 @@
+{
+ "number": 770,
+ "issue_updated_at": "2026-12-23 15:56",
+ "comment_count": 5,
+ "body": "### 描述\n\n1、部分PR gitcode评论比gitee多很多，是很多重复的评论，例如：https://gitcode.com/opengauss/Plugin/pull/93\n2、部分PR的评论(涉及diff的)没有同步全，有漏掉的情况，例如：https://gitcode.com/opengauss/openGauss-server/pull/1511  （该PR已解决）\n3、gitee注销用户的评论未同步",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-05-23 14:05",
+   "body": "opengauss历史数据已处理"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-05-23 10:05",
+   "body": "https://gitcode.com/opengauss/docs/pull/6896\nhttps://gitcode.com/opengauss/openGauss-tools-datachecker/pull/10 \nhttps://gitcode.com/opengauss/openGauss-tools-datachecker/pull/8\nhttps://gitcode.com/opengauss/openGauss-server/pull/1401\nhttps://gitcode.com/opengauss/openGauss-tools-datachecker-performance/pull/2\nhttps://gitcode.com/opengauss/openGauss-tools-datachecker-performance/pull/47\nhttps://gitcode.com/opengauss/Plugin/pull/195\nhttps://gitcode.com/opengauss/Plugin/pull/824\nhttps://gitcode.com/opengauss/Plugin/pull/146\nhttps://gitcode.com/opengauss/blog/pull/582\nhttps://gitcode.com/opengauss/blog/pull/646\nhttps://gitcode.com/opengauss/easyVisualization/pull/2\n![wecom-temp-171683-7e1f8f746ec214fc232c3557987fe04d.jpg](https://raw.gitcode.com/user-images/assets/3941451/abbd9f3f-9ef2-4c35-8992-667593ba5887/wecom-temp-171683-7e1f8f746ec214fc232c3557987fe04d.jpg 'wecom-temp-171683-7e1f8f746ec214fc232c3557987fe04d.jpg')"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-05-22 10:29",
+   "body": "数据待操作"
+  },
+  {
+   "author": "ShaoqiangLiu",
+   "is_author": false,
+   "created_at": "2025-05-22 09:34",
+   "body": "底座已上线0521@yuanyuanzhu "
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-05-20 17:57",
+   "body": "![image.png](https://raw.gitcode.com/user-images/assets/3941451/c610d668-b3b7-45e0-a28a-ff96f1434879/image.png 'image.png')"
+  }
+ ]
+}

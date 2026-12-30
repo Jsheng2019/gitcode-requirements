@@ -1,0 +1,70 @@
+{
+ "number": 217,
+ "issue_updated_at": "2026-12-23 18:57",
+ "comment_count": 10,
+ "body": "## OpenAPI 错误反馈\n\n参考API文档，assignee是评审者\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/bd4f615b-d8a9-4185-b886-eeac3832ddf7/image.png 'image.png')\n\n### OpenAPI URL 地址\n\nv5\n\n### 请求方法\n\nGET\n\n### 需求方来源\n\n计算 OSDT\n\n### 错误描述\n\n请求入参加上assignee=wxl6666，没有查询到对应的pr\n![image.png](https://cdn-img.gitcode.com/bf/aa/b63f513683605730579aa1476f9462862405bb380a366ed6ca107bc988dddbc4.png 'image.png')\n\n### 重现步骤\n\n### 预期行为\n\n实际上是有审查人为wxl6666的pr\n![image.png](https://cdn-img.gitcode.com/cf/dc/1cf22d6662caceef0369664b52086fa944b1568cf3a1e747d2b5693334dc7e7f.png 'image.png')\n\n### 实际行为\n\n没有查到assignee=wxl6666的PR\n\n### 环境\n\nJmeter5.6.3",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2024-11-26 16:22",
+   "body": "已验证\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/a7ad1b5d-2008-4115-af43-98b0e97cd013/image.png 'image.png')"
+  },
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2024-11-22 11:25",
+   "body": "assignee参数已生效，每次都能返回assignees字段信息\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/1fb2f734-63a8-41be-84a9-4c896273843c/image.png 'image.png')"
+  },
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2024-11-21 17:54",
+   "body": "接口有时不返回assignees字段信息\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/b6e4d390-9dbf-444f-bde1-c74aa36f06a4/image.png 'image.png')"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2024-11-08 17:12",
+   "body": " [@gitcode-xxm](https://gitcode.com/gitcode-xxm) assignee，审查人员用户名，对应底座参数为 approval_approver_id, 这个参数暂时无效，等底座修改"
+  },
+  {
+   "author": "gitcode-xxm",
+   "is_author": false,
+   "created_at": "2024-11-06 15:26",
+   "body": " [@dengmengmian](https://gitcode.com/dengmengmian) ，这个接口请参考下述内容进行调整：\n \n 1. 调整 `assignee`，审查人员用户名，对应底座参数为 `approval_approver_id`\n 1. 增加 `reviewer` query 参数，评审人员用户名，对应底座参数为 `approval_reviewer_id`\n"
+  },
+  {
+   "author": "weixin_37646636",
+   "is_author": false,
+   "created_at": "2024-11-06 15:05",
+   "body": "# 和 冯超 确认结果如下\n\n| 入参字段             | 效果                     | 对应页面                 | 欧拉使用情况确认 |\n| -------------------- | ------------------------ | ------------------------ | ---------------- |\n| author_id            | 根据创建者的用户ID筛选MR | 对应界面上 PR 作者       | 使用             |\n| approval_reviewer_id | 根据评审人的用户ID筛选MR | 对应界面上 PR 的评审人员 | 使用             |\n| approval_approver_id | 根据审查人的用户ID筛选MR | 对应界面上 PR 的审查人员 | 使用             |\n| assignees_id         | 根据负责人的用户ID筛选MR | 对应界面上 合并人        | 不需要           |\n\n\n-----\n\n# 目前如下错误\n[https://docs.gitcode.com/docs/openapi/repos/pulls/#1-获取pull-request列表](https://docs.gitcode.com/docs/openapi/repos/pulls/#1-获取pull-request列表)\n\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/85e2b1a2-6a4b-4b73-ae47-b32333cbe145/image.png 'image.png')\n\n\n"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2024-11-06 14:40",
+   "body": " [@gitcode-xxm](https://gitcode.com/gitcode-xxm) 这3个参数满足\n \n 现在该接口的assignee查询的是页面上的评审人"
+  },
+  {
+   "author": "gitcode-xxm",
+   "is_author": false,
+   "created_at": "2024-11-06 14:20",
+   "body": " [@IggyLiu](https://gitcode.com/IggyLiu)   [@weixin_37646636](https://gitcode.com/weixin_37646636)   麻烦帮忙确认一下，我刚看了一下 Gitee 的 PR 接口 <https://gitee.com/api/v5/swagger#/getV5ReposOwnerRepoPulls>，支持的是通过 PR 评审人、 PR 测试人员进行筛选的，请底座评估一下是否支持？\n \n ![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/2c6bbd70-317b-413b-93fc-e67ebf815445/image.png 'image.png')\n \n \n 参考了地址的接口文档，目前应该是支持下述 3 类筛选，还缺少测试人员筛选\n \n ![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/72cbfae6-0e08-4d6c-bd83-29371461ea7f/image.png 'image.png')\n \n - `author_id` ： 根据创建者的用户ID筛选MR，对应界面上 PR 作者\n - `approval_reviewer_id` ： 根据评审人的用户ID筛选MR，对应界面上 PR 的~~审查人员~~ 评审人员\n - `assignees_id` ：根据负责人的用户ID筛选MR，对应界面上 合并人\n\n\n请  [@wxltrulli](https://gitcode.com/wxltrulli)  确认一下上述  3 个筛选参数，是否满足现在的场景，看是否需要追加测试人员筛选？"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2024-11-06 11:10",
+   "body": ">上述截图中的 `wxl6666` 是审查人员，并非 pr  的 `assignee`，目前 GitCode  PR 的 `assignee` 是指配置的`合并人`\n\n设置一个pr的合并人为“wxl6666”，也查不到对应的PR\n\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/d17739ac-70a7-4bfa-bbad-eb5e6f1d87b1/image.png 'image.png')\n\n\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/e4d7be49-3308-46c1-b8d2-63dfcfdae34e/image.png 'image.png')\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/376a8df5-5cab-4915-b662-c3e6208428da/image.png 'image.png')"
+  },
+  {
+   "author": "gitcode-xxm",
+   "is_author": false,
+   "created_at": "2024-11-05 21:22",
+   "body": "上述截图中的 `wxl6666` 是审查人员，并非 pr  的 `assignee`，目前 GitCode  PR 的 `assignee` 是指配置的`合并人`"
+  }
+ ]
+}

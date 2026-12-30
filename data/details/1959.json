@@ -1,0 +1,22 @@
+{
+ "number": 1959,
+ "issue_updated_at": "2026-12-23 10:30",
+ "comment_count": 2,
+ "body": "用户希望支持自定义SKILL, 可以配置到组织全局或者指定仓库\n\nFrom： songchangxia",
+ "priority": null,
+ "internal_record": "https://zouwu.gitcode.com/requirements/requirement/detail/4274",
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-09-11 14:41",
+   "body": "已上线，待验收![image.png](https://raw.gitcode.com/user-images/assets/3941451/3fbefd5b-48d0-4f27-9b4a-f28179bbf212/image.png 'image.png')"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-06-25 15:47",
+   "body": "\n内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/4274"
+  }
+ ]
+}

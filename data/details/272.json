@@ -1,0 +1,94 @@
+{
+ "number": 272,
+ "issue_updated_at": "2026-12-23 18:55",
+ "comment_count": 14,
+ "body": "### 描述\n\n（中优先级）缺少接口：上传附件\n\n参考issue：https://gitcode.com/gitcode-dev/euler-api-list/issues/2",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "ibforu",
+   "is_author": false,
+   "created_at": "2024-11-28 14:38",
+   "body": "附件限制为20M时，验收完毕"
+  },
+  {
+   "author": "ibforu",
+   "is_author": false,
+   "created_at": "2024-11-28 14:25",
+   "body": " [@gitcode-xxm](https://gitcode.com/gitcode-xxm)  \n openEuler 在 Gitee 企业版中，附件上传的限制大小为 100 M，看是否能提升到 100M"
+  },
+  {
+   "author": "FDH666",
+   "is_author": false,
+   "created_at": "2024-11-28 12:03",
+   "body": "验收通过\n不支持的文件类型，上传失败\n![image.png](https://raw.gitcode.com/gitcode-union/gitcode_question_record/attachment/uploads/ee610ef0-6ffd-435a-8bac-e523aadddc79/image.png 'image.png')\n支持的类型且文件大小小于等于20M，成功\n![image.png](https://raw.gitcode.com/gitcode-union/gitcode_question_record/attachment/uploads/fbbe974a-3672-477d-9009-0bd83fe04c95/image.png 'image.png')\n重复上传同一文件，上次成功\n![image.png](https://raw.gitcode.com/gitcode-union/gitcode_question_record/attachment/uploads/b8c1d4eb-a426-4526-b306-5cf1f4fda6bf/image.png 'image.png')\n上传文件大小超过20M，上传失败，提示文件超过最大大小限制\n![image.png](https://raw.gitcode.com/gitcode-union/gitcode_question_record/attachment/uploads/ae699ff3-497c-49e6-990f-a8d207c90761/image.png 'image.png')"
+  },
+  {
+   "author": "aron1",
+   "is_author": false,
+   "created_at": "2024-11-27 09:57",
+   "body": "已支持最大20MB附件上传：\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/ca03a78e-df03-42ec-8efb-52bc02840c86/image.png 'image.png')"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2024-11-27 09:38",
+   "body": "open-api层面限制的是20M"
+  },
+  {
+   "author": "ShaoqiangLiu",
+   "is_author": false,
+   "created_at": "2024-11-26 14:37",
+   "body": "接口支持上传文件的最大容量12M，受APIG限制，可放开到20MB"
+  },
+  {
+   "author": "ShaoqiangLiu",
+   "is_author": false,
+   "created_at": "2024-11-22 12:01",
+   "body": "前端页面和接口的上传大小不一致\n若不能一致，需体现在API文档中\nPS：API文档的url也是错误的"
+  },
+  {
+   "author": "ibforu",
+   "is_author": false,
+   "created_at": "2024-11-22 11:50",
+   "body": ">页面上上传 tmp1.txt\n><a href=\"https://gitcode.com/user-attachments/files/3941451/bb7abd2b79ae4ae7b8d11a438687e8e0.txt\" target=\"_blank\">bb7abd2b79ae4ae7b8d11a438687e8e0.txt</a>\n\n### 使用接口上传同一个文件，出错\n [@gitcode-xxm](https://gitcode.com/gitcode-xxm) \n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/401d6746-021a-4ea9-a257-850d704d08f3/image.png 'image.png')"
+  },
+  {
+   "author": "ibforu",
+   "is_author": false,
+   "created_at": "2024-11-22 11:49",
+   "body": "页面上上传 tmp1.txt\n<a href=\"https://gitcode.com/user-attachments/files/3941451/bb7abd2b79ae4ae7b8d11a438687e8e0.txt\" target=\"_blank\">bb7abd2b79ae4ae7b8d11a438687e8e0.txt</a>"
+  },
+  {
+   "author": "aron1",
+   "is_author": false,
+   "created_at": "2024-11-19 18:07",
+   "body": "已上线:\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/747ff896-4514-44a6-842e-81f5f8c3ec2d/image.png 'image.png')"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2024-11-19 14:39",
+   "body": "新增文件类型限制gif,jpeg,jpg,mov,mp4,png,svg,webm,cpuprofile,csv,dmp,docx,fodg,fodp,fods,fodt,gz,json,jsonc,log,md,odf,odg,odp,ods,odt,patch,pdf,pptx,tgz,txt,xls,xlsx,zip,cj"
+  },
+  {
+   "author": "gitcode-xxm",
+   "is_author": false,
+   "created_at": "2024-11-18 22:53",
+   "body": "![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/ac00a640-7f18-485d-8b80-eea2b540254c/image.png 'image.png')\n\n [@dengmengmian](https://gitcode.com/dengmengmian)    [@qq_45425475](https://gitcode.com/qq_45425475)  你们对一下目前网页上附件支持的 `file_type`，保持统一"
+  },
+  {
+   "author": "ibforu",
+   "is_author": false,
+   "created_at": "2024-11-15 15:29",
+   "body": " [@aron1](https://gitcode.com/aron1)   [@gitcode-xxm](https://gitcode.com/gitcode-xxm)   \n ### 现在上传文件对其文件类型没做检查（shell等可执行文件也可以上传），为了安全性建议做文件类型校验\n ### 同一个文件多次上传，现在返回的 full_path 不一样，是否每次都会存储一份？\n ### 上传文件大小上限是多少？现在 1.3 M 的文件上传不上去\n ![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/85b2f158-4313-43df-8281-d0245a925003/image.png 'image.png')\n "
+  },
+  {
+   "author": "aron1",
+   "is_author": false,
+   "created_at": "2024-11-14 17:21",
+   "body": "已上线，待验收：\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/78ca57e1-0662-4f63-9e70-7e9bbd920f0f/image.png 'image.png')"
+  }
+ ]
+}

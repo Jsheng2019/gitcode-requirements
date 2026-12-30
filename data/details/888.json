@@ -1,0 +1,28 @@
+{
+ "number": 888,
+ "issue_updated_at": "2026-12-23 14:58",
+ "comment_count": 3,
+ "body": "## 当前 GitCode 不支持 Golang 包管理\n- 使用命令获取包\n`go get gitcode.com/ibforu/go-lib@v1.0.0`\n`go: gitcode.com/ibforu/go-lib@v1.0.0: unrecognized import path \"gitcode.com/ibforu/go-lib\": parse https://gitcode.com/ibforu/go-lib?go-get=1: no go-import meta tags ()`\n\n## 同时想确认下 Python 包管理是否有同样的问题",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "likun",
+   "is_author": false,
+   "created_at": "2025-07-18 10:07",
+   "body": "pyhon pip 可以使用git协议\n\n```\npython3 -m venv venv\n\nsource venv/bin/activate\n\npip install git+https://gitcode.com/zhangzhanqi/fastapix.git\n\n```"
+  },
+  {
+   "author": "likun",
+   "is_author": false,
+   "created_at": "2025-07-17 20:35",
+   "body": "![image.png](https://raw.gitcode.com/user-images/assets/3941451/a83daf22-60ef-4259-bfcd-1e547d6ddc25/image.png 'image.png')"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-07-16 16:03",
+   "body": "顺利的话，周四上线"
+  }
+ ]
+}

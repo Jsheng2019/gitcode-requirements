@@ -1,0 +1,22 @@
+{
+ "number": 1902,
+ "issue_updated_at": "2026-12-23 11:37",
+ "comment_count": 2,
+ "body": "### 描述\n\n如图：\n\n![1780299292364.png](https://raw.gitcode.com/user-images/assets/3941451/c50c0186-601e-4bd5-89e3-92343ac06074/1780299292364.png '1780299292364.png')\n\nhttps://gitcode.com/src-openeuler/ImageMagick/issues/234",
+ "priority": null,
+ "internal_record": "https://zouwu.gitcode.com/requirements/requirement/detail/4382",
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-06-12 11:20",
+   "body": "已上线，待验收"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-06-11 15:11",
+   "body": "场景遗漏问题\n内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/4382"
+  }
+ ]
+}

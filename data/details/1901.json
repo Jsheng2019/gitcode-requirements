@@ -1,0 +1,28 @@
+{
+ "number": 1901,
+ "issue_updated_at": "2026-12-23 11:37",
+ "comment_count": 3,
+ "body": "### 描述\n\n#### 希望 POST /api/v1/issue/**  这个接口在waf层限速提高到 20次每分钟每个账户\n\n![ffa9a56e3912095528d80177494c57f.png](https://raw.gitcode.com/user-images/assets/3941451/4f839d6b-89db-4e3b-8fb7-260a0cb04403/ffa9a56e3912095528d80177494c57f.png 'ffa9a56e3912095528d80177494c57f.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-06-12 11:25",
+   "body": "已提高至20每分钟"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2026-06-01 15:00",
+   "body": "waf拦截 [@lvyiming01](https://gitcode.com/lvyiming01)  需要运维调整\npost /api/v1/issue这个规则"
+  },
+  {
+   "author": "yao-xiaobai",
+   "is_author": true,
+   "created_at": "2026-06-01 14:58",
+   "body": "[@xiaogang_o](https://gitcode.com/xiaogang_o) "
+  }
+ ]
+}

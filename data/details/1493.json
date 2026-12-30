@@ -1,0 +1,16 @@
+{
+ "number": 1493,
+ "issue_updated_at": "2026-12-23 12:44",
+ "comment_count": 1,
+ "body": "### 描述\n\n存在用户名被运营组织占用，欧拉提供用户名单，主动筛选是否还有被占用情况。若有，需要主动释放，处理账号。",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": true,
+   "created_at": "2025-12-23 14:28",
+   "body": "已对比账号，所有被运营组织账号占用的已全部释放"
+  }
+ ]
+}

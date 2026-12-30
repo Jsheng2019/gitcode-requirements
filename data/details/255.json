@@ -1,0 +1,46 @@
+{
+ "number": 255,
+ "issue_updated_at": "2026-12-23 18:56",
+ "comment_count": 6,
+ "body": "# 需要提供 仓库标签 功能\n1、添加仓库标签  https://gitee.com/api/v5/swagger#/postV5ReposOwnerRepoProjectLabels\n2、删除仓库标签   https://gitee.com/api/v5/swagger#/deleteV5ReposOwnerRepoProjectLabels\n3、获取仓库所有标签  https://gitee.com/api/v5/swagger#/getV5ReposOwnerRepoProjectLabels\n4、替换所有仓库标签 https://gitee.com/api/v5/swagger#/putV5ReposOwnerRepoProjectLabels",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "gitcode-xxm",
+   "is_author": false,
+   "created_at": "2024-12-01 21:16",
+   "body": "新需求参考： https://gitcode.com/gitcode-dev/Enterprise/issues/3"
+  },
+  {
+   "author": "ShaoqiangLiu",
+   "is_author": false,
+   "created_at": "2024-11-27 15:03",
+   "body": "内部对齐邮件结论：\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/60d4f372-9375-4284-ae43-c277215c6305/image.png 'image.png')"
+  },
+  {
+   "author": "gitcode-xxm",
+   "is_author": false,
+   "created_at": "2024-11-19 17:13",
+   "body": " [@wxltrulli](https://gitcode.com/wxltrulli)  目前我们还不支持项目的 Topic 设置，后续放开的时候再提供哈\n "
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": false,
+   "created_at": "2024-11-19 17:05",
+   "body": " [@xiaogang](https://gitcode.com/xiaogang) \n这个issue是指仓库的标签，不是任务(issue)的标签，是仓库首页给仓库本身打的标签\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/751adfdc-d706-4691-becd-5717a7afa95d/image.png 'image.png')"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2024-11-18 11:07",
+   "body": "4暂未提供， [@gitcode-xxm](https://gitcode.com/gitcode-xxm) "
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2024-11-18 11:07",
+   "body": "1，https://docs.gitcode.com/docs/openapi/repos/labels/#3-%e5%88%9b%e5%bb%ba%e4%bb%93%e5%ba%93%e4%bb%bb%e5%8a%a1%e6%a0%87%e7%ad%be\n2，https://docs.gitcode.com/docs/openapi/repos/labels/#4-%e5%88%a0%e9%99%a4%e4%b8%80%e4%b8%aa%e4%bb%93%e5%ba%93%e4%bb%bb%e5%8a%a1%e6%a0%87%e7%ad%be，\n3，https://docs.gitcode.com/docs/openapi/repos/labels/#2-%e8%8e%b7%e5%8f%96%e4%bb%93%e5%ba%93%e6%89%80%e6%9c%89%e4%bb%bb%e5%8a%a1%e6%a0%87%e7%ad%be"
+  }
+ ]
+}

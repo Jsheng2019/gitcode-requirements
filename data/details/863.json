@@ -1,0 +1,40 @@
+{
+ "number": 863,
+ "issue_updated_at": "2026-12-23 14:59",
+ "comment_count": 5,
+ "body": "### 描述\n\n## 当前仓库wiki页面没有目录树\n- 目录树需要点击链接，进到另一个页面才能看到\n- 如果用户不点击链接，就不知道wiki里有哪些文档\n- 而且切换文件也很不方便",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2025-07-25 20:16",
+   "body": "功能已上线\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/84950d62-c7c4-427e-a564-61ddae423e8d/image.png 'image.png')"
+  },
+  {
+   "author": "ibforu",
+   "is_author": true,
+   "created_at": "2025-07-14 16:11",
+   "body": "ok"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-07-14 16:11",
+   "body": "内部需求单 https://zouwu.gitcode.com/requirements/requirement/detail/1261"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-07-04 10:24",
+   "body": "[@ibforu](https://gitcode.com/ibforu) 麻烦确认一下"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-07-02 19:56",
+   "body": "优化方向（概要）\n1. 支持文件树目录结构（双节点）\n\t- 文件节点：作为一级节点，展示所有wiki文件名。（满足本issue内的诉求）\n    - 内容节点：作为次级节点，展示文件下markdown的目录结构。（兼容现有设计）\n2. 支持目录搜索。\n3. 优化wiki页面布局和滚动方式。\n4. 解决部分wiki相关的已知bug。\n\n关键产品原型图如下：\n![项目详情页 - Wiki-无sidebar-页面目录展开.png](https://raw.gitcode.com/user-images/assets/3941451/129a5fed-779a-40c2-927a-ddcec2ddc4e9/项目详情页_-_Wiki-无sidebar-页面目录展开.png '项目详情页 - Wiki-无sidebar-页面目录展开.png')"
+  }
+ ]
+}

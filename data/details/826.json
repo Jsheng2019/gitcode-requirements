@@ -1,0 +1,28 @@
+{
+ "number": 826,
+ "issue_updated_at": "2026-12-23 15:52",
+ "comment_count": 3,
+ "body": "### 描述\n接口：https://web-api.gitcode.com/issuepr/api/v1/projects/openUBMC-test%2Fyubo-test/merge_requests/13/discussions?page=1&per_page=20&type=user&end_id=&end_system_id=&sort=desc\n\n![image.png](https://cdn-img.gitcode.com/ad/db/a40d3db8d246c86d7f9cd01806e0e6eb28df541e8ea4a104a53162d466fc0efd.png 'image.png')\n\nF5刷新后，重新渲染，三条评论都展示正常了\n接口返回的和刷新之前的结果都是一样的\n![image.png](https://cdn-img.gitcode.com/eb/da/e47b5d90a6c770bfed015085e07db976a590b32d825cf9cff9fa3576bfcc5432.png 'image.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-06-16 10:11",
+   "body": "![image.png](https://raw.gitcode.com/user-images/assets/3941451/98ec6c7d-5c71-4e1e-9e50-fe28d6fe895e/image.png 'image.png')已验证"
+  },
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2025-06-13 18:45",
+   "body": "已修复上线\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/960dd8e4-2e79-4fe6-8766-4d9a229e03c1/image.png 'image.png')"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-06-13 18:02",
+   "body": "https://zouwu.gitcode.com/requirements/bug/detail/1242"
+  }
+ ]
+}

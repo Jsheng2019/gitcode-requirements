@@ -1,0 +1,16 @@
+{
+ "number": 1843,
+ "issue_updated_at": "2026-12-23 11:41",
+ "comment_count": 1,
+ "body": "### 描述\n\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/a408984f-dadc-4387-8c36-9853db510e0d/image.png 'image.png')\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/adde86ef-9faf-4150-be49-b76191a81842/image.png 'image.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-05-19 21:14",
+   "body": "暂无法支持该功能，上次沟通是先支持CodeQL插件以解决此问题（https://github.com/github/codeql-action）\n\n相关单：https://gitcode.com/gitcode-dev/euler-api-list/issues/1791"
+  }
+ ]
+}

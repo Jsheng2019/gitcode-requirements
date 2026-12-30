@@ -1,0 +1,16 @@
+{
+ "number": 2037,
+ "issue_updated_at": "2026-12-23 10:27",
+ "comment_count": 1,
+ "body": "预期：声明 repository write 后 TOKEN 可推送代码。现象：声明 repository write 后 TOKEN 不可推送代码\n\n- 链接：https://gitcode.com/ComputingActionTest/foundational-tests/actions/runs/3891a055808d4f5d8989b96fbeb5240c/job/01cb1986b9114777a52acaf09f531feb\n- 优先级：P0\n- 类型：功能\n- 状态：\n- 影响：业务影响大，手动触发不支持配置写入权限，会造成一些有push权限的workflow无法手动重试",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "xx_hao",
+   "is_author": false,
+   "created_at": "2026-07-31 10:08",
+   "body": "Repo方案分析中 --李飞、刘少强"
+  }
+ ]
+}

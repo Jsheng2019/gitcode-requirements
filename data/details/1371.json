@@ -1,0 +1,16 @@
+{
+ "number": 1371,
+ "issue_updated_at": "2026-12-23 12:50",
+ "comment_count": 1,
+ "body": "### 描述\n\n背景描述：CANN开源社区平台需要针对CANN社区代码仓提供门禁构建总览页面，该页面支持用户看到各种开源社区定义的门禁状态，当前门禁拦截和通过是通过PR的标签来控制的，因此我们需要知道每个PR门禁（标签）更新点及其更新人\n问题描述：当前对接gitcode的jenkins插件不支持接收标签更新原因事件，gitcode的webhooks可以正常发送数据，但是jenkins无法接收到该信息\n需求：希望jenkins的gitcode插件可以支持监听gitcode pr标签更新导致的PR事件",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-01-13 15:13",
+   "body": "[@xiaogang_o](https://gitcode.com/xiaogang_o) 请看下"
+  }
+ ]
+}

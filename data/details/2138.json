@@ -1,0 +1,22 @@
+{
+ "number": 2138,
+ "issue_updated_at": "2026-12-23 10:21",
+ "comment_count": 2,
+ "body": "### 描述\n\n 数据集界面上，加一个知情同意书，类似于这个\n ![a58e9cc23afe2da1e15c617821ccc932.png](https://raw.gitcode.com/user-images/assets/3941451/1a537e40-0995-43e2-ad86-9f7bbbc1001b/a58e9cc23afe2da1e15c617821ccc932.png 'a58e9cc23afe2da1e15c617821ccc932.png')\n\n From: songchangxia",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-10-28 16:12",
+   "body": "10月28日进展：本需求已上升优先级，并确认需求采纳，具体上线时间尚未排期，持续跟进中"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-10-15 16:25",
+   "body": "依赖底座：《模型/数据集申请下载权限能力支持（AI社区权限校验）》\n本需求于26.08.17被退回无法排入管道，加强沟通中，将再次推动排期 —— AI社区产品线能力 @李慧"
+  }
+ ]
+}

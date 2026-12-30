@@ -1,0 +1,16 @@
+{
+ "number": 1244,
+ "issue_updated_at": "2026-12-23 13:47",
+ "comment_count": 1,
+ "body": "### Issue的评论事件，需要加字段负责人的具体信息：username，name，id，email。当前只有id（PR的评论事件会有审查人的相关信息的）",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-10-21 14:15",
+   "body": "已提底座\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/c0a7520c-48ce-42b2-9aa0-17bf0efc1857/image.png 'image.png')"
+  }
+ ]
+}

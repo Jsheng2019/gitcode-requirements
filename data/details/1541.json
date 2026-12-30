@@ -1,0 +1,22 @@
+{
+ "number": 1541,
+ "issue_updated_at": "2026-12-23 12:43",
+ "comment_count": 2,
+ "body": "## 时间 2025-12-28 14:30到15点\n\n## [获取仓库的所有成员](https://docs.atomgit.com/docs/apis/get-api-v-5-repos-owner-repo-collaborators)\n```\n{\n    \"error_code\": 502,\n    \"error_code_name\": \"UN_KNOW\",\n    \"error_message\": \"<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>openresty</center>\\r\\n</body>\\r\\n</html>\\r\\n\",\n    \"trace_id\": \"35301bfb88209ca078c2a07433f1520d\"\n}\n```\n\n## [获取单个Pull Request](https://docs.atomgit.com/docs/apis/get-api-v-5-repos-owner-repo-pulls-number)\n- `71f02505e9fe3f2d4a749648d5a343f7`\n\n## [提交pull request 评论](https://docs.atomgit.com/docs/apis/post-api-v-5-repos-owner-repo-pulls-number-comments)\n- `ef4ddbe8db50dd7fd1d98221d3d6b791`\n\n## 还有其他接口",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-01-13 15:23",
+   "body": "已添加后端接口请求服务的亚健康监控和电话告警。"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2025-12-29 09:50",
+   "body": "一、问题根因：\n1、用户账号（昇腾同步服务，机器人账号）调用量增加，引起后端接口请求服务处理线程数满，服务节点处于亚健康状态。\n\n二、造成影响：\n1、导致用户调用OpenAPI概率性超时，不影响用户页面使用功能。\n\n三、解决措施:\n1、添加后端接口请求服务的亚健康监控和电话告警。\n2、添加后端接口请求服务API及用户级别的限流策略。"
+  }
+ ]
+}

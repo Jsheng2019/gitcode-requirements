@@ -1,0 +1,52 @@
+{
+ "number": 832,
+ "issue_updated_at": "2026-12-23 15:52",
+ "comment_count": 7,
+ "body": "需求来源：钟君\n\ntotal_count没有直接返回，想要获取该数据就只能分页穷举，增加了过多的接口请求次数\n\n### 需求接口\npr：获取Pull Request列表、组织Pull Request列表\nissue：获取仓库所有issues、获取某个企业的所有Issue\ncomment：获取某个Issue的所有评论、获取仓库所有Issue评论、获取某个Pull Request的所有评论\nrepo：列出授权用户所有仓库\n\n参考gitee：![image.png](https://cdn-img.gitcode.com/cc/cf/27492cc344cfe4e492eac5dfc127648f89c80dcf161d7f3a99cc23b65d478bfe.png 'image.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-06-20 09:15",
+   "body": "已验证![image.png](https://raw.gitcode.com/user-images/assets/3941451/597cfa9b-db89-4284-a7cc-68d40db36aae/image.png 'image.png')"
+  },
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2025-06-19 19:59",
+   "body": "已修复上线\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/699000d7-b6e2-4881-a422-543491c723db/image.png 'image.png')"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2025-06-19 15:22",
+   "body": ">这部分接口响应头里面除了“获取某个企业的所有Issues”，其他接口的响应头都有total_count\n>[@xiaogang_o](https://gitcode.com/xiaogang_o)\n\n缺失的今天修复"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-06-19 10:40",
+   "body": "这部分接口响应头里面除了“获取某个企业的所有Issues”，其他接口的响应头都有total_count\n[@xiaogang_o](https://gitcode.com/xiaogang_o) "
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2025-06-19 09:50",
+   "body": "[@wxltrulli](https://gitcode.com/wxltrulli) "
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2025-06-19 09:47",
+   "body": "数量统一放在响应头中，目前在响应头里面有这个总数量![image.png](https://raw.gitcode.com/user-images/assets/3941451/11396ee2-f729-4184-873a-dc95c3027a33/image.png 'image.png')"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-06-18 17:12",
+   "body": "~~还有pr、issue、comment的具体接口待补充~~\n已补充"
+  }
+ ]
+}

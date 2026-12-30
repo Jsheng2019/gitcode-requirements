@@ -1,0 +1,16 @@
+{
+ "number": 1777,
+ "issue_updated_at": "2026-12-23 11:45",
+ "comment_count": 1,
+ "body": "### 描述\n\ngitcode上issue不太方便，通知机制都是通过小鲁班在定时收集，并进行通知，蓝区也拉了飞书机器人，把issue直接发到群里，看到对应内容并跟踪。\n诉求：\ngitcode的issue能够做到用户提交了issue后，能够及时知会到内部响应责任人，对于用户提交的问题，能够及时有一个反馈，让外部开发者感受更好。",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-04-21 10:01",
+   "body": "Q：gitcode的issue能够做到用户提交了issue后，能够及时知会到内部响应责任人\n答复：\n- gitcode平台本身：会向负责人发送通知或邮件（前提是个人设置/偏好设置开启了通知/邮件功能）。\n\t- gitcode平台认为的负责人就是issue右侧指派的负责人，如果社区另有其他负责人或者需要在群里@负责人，可以通过webhook实现。\n    ![image.png](https://raw.gitcode.com/user-images/assets/3941451/5004c102-3e3e-4296-9060-1dc5ea3f309e/image.png 'image.png')\n- 如果社区想通知到内部认为的负责人，那么：gitcode在用户提交了issue后，会有对应的webhook事件发出，社区可以通过\"X-GitCode-Event\": \"Issue Hook\"识别到issue消息，并且解析负责人字段进行指派，做到内部飞书机器人发送到群里的动作，需要联系社区管理员自行配置，平台提供相应集成能力。"
+  }
+ ]
+}

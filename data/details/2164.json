@@ -1,0 +1,16 @@
+{
+ "number": 2164,
+ "issue_updated_at": "2026-11-25 14:49",
+ "comment_count": 1,
+ "body": "### 描述\n\nAI代码检视当前无法支持用户自定义配置国外模型，这块后续有计划支持吗",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-11-25 11:18",
+   "body": "当前无适配国外模型的计划，若需适配，可提供需要适配的模型和key"
+  }
+ ]
+}

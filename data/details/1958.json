@@ -1,0 +1,22 @@
+{
+ "number": 1958,
+ "issue_updated_at": "2026-12-23 10:30",
+ "comment_count": 2,
+ "body": "### 描述\n\n通知邮件的subject请带上仓库名，便于快速根据标题浏览或使用规则过滤。之前gitee带有，现在gitcode只有个“GitCode的@通知”这种无意义的标题\n\n链接： https://gitcode.com/openeuler/infrastructure/issues/410",
+ "priority": null,
+ "internal_record": "https://zouwu.gitcode.com/requirements/requirement/detail/3431",
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-07-10 09:21",
+   "body": "已上线，待验收"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-06-30 19:06",
+   "body": "内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/3431"
+  }
+ ]
+}

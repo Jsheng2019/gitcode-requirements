@@ -1,0 +1,28 @@
+{
+ "number": 1806,
+ "issue_updated_at": "2026-12-23 11:43",
+ "comment_count": 3,
+ "body": "### 描述\n\n问题PR/全量CI失败用例，希望GitCode提供AI Agent的自动化分析能力，能够给出分析、定位、修复意见，建立AI自动化回退PR机制，而非直接人工审视分析和回退操作",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-06-22 12:03",
+   "body": "当前最新版本的AI Code Review能力中，能够通过AI Agent的自动化分析能力，给出分析、定位、修复意见。\n\n但不支持「自动化回退PR机制」PR的revert动作属于高风险行为，万一AI识别错误导致某个已合入的PR被错误的revert，这对开源社区来说将是极大的事故。所以这项功能暂时不支持。\n\n总结：AI可以给出分析定位建议，但是是否回退依旧需要人工操作。\n> 如果您说的「回退」不是指已合入的PR revert，而是是指未合入的PR进行某些动作的话，可以具体描述或拉会联系，此处用「回退」一词可能不太恰当，并且，对于已提交的跨仓PR，这个PR就算是未合入状态，也没法对这个PR进行打回给fork仓的动作，针对这种情况，只能是「关闭PR」"
+  },
+  {
+   "author": "maocongcong",
+   "is_author": false,
+   "created_at": "2026-06-01 15:47",
+   "body": ">可以通过AI Code Review能力的 `/ai review` 命令，能够对PR进行：分析、定位、修复意见。\n>> 详见：https://gitcode.com/gitcode-dev/euler-api-list/discussions/6\n>\n>自动化回退机制暂不支持，对于已合并的PR如果交由AI判断回退的话，可能会带来误操作，其风险太大，暂不支持\n\n[@Hly2700w](https://gitcode.com/Hly2700w) \n\n用户希望提供cicd流水线失败后，能够通过AI Agent的自动化分析能力，给出分析、定位、修复意见，建立AI自动化回退PR机制，而非直接人工审视分析和回退操作。这个有后续的排期计划吗？"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-04-29 21:09",
+   "body": "可以通过AI Code Review能力的 `/ai review` 命令，能够对PR进行：分析、定位、修复意见。\n> 详见：https://gitcode.com/gitcode-dev/euler-api-list/discussions/6\n\n自动化回退机制暂不支持，对于已合并的PR如果交由AI判断回退的话，可能会带来误操作，其风险太大，暂不支持"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "number": 1636,
+ "issue_updated_at": "2026-12-26 09:06",
+ "comment_count": 2,
+ "body": "## OpenAPI 错误反馈\n\n请填写以下信息，以帮助我们了解问题\n\n### OpenAPI URL 地址\n\nxz\n\n### 请求方法\n\nGET\n\n### 需求方来源\n\n其它\n\n### 错误描述\n\n### 重现步骤\n\n### 预期行为\n\n### 实际行为\n\n### 环境",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-04-23 15:52",
+   "body": "已上线，待验收。\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/5542da36-51fb-4b17-a371-ebf31afdb42f/image.png 'image.png')"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-02-03 20:33",
+   "body": "依赖底座已提需：https://zouwu.gitcode.com/requirements/requirement/detail/3453"
+  }
+ ]
+}

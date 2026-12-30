@@ -1,0 +1,16 @@
+{
+ "number": 1052,
+ "issue_updated_at": "2026-12-23 14:48",
+ "comment_count": 1,
+ "body": "### 描述\n\n链接： https://gitcode.com/Ascend/ascend-deployer/blob/dev/README.rst\n用户希望渲染根目录 rst文件，当前gitcode渲染的是二级子目录的md文件",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-08-26 17:45",
+   "body": "已定位问题，内部录单：https://zouwu.gitcode.com/requirements/requirement/detail/1320"
+  }
+ ]
+}

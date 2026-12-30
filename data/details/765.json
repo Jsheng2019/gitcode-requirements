@@ -1,0 +1,34 @@
+{
+ "number": 765,
+ "issue_updated_at": "2026-12-23 15:56",
+ "comment_count": 4,
+ "body": "### 描述\n\n当前看板API无法解决业务场景：获取某个看板关联的所有issue、PR",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-05-30 09:32",
+   "body": "已验证"
+  },
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2025-05-28 18:23",
+   "body": "接口已上线，接口文档地址：https://docs.gitcode.com/docs/apis/get-api-v-5-org-owner-kanban-kanban-id-item-list\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/d0b0ec05-b23a-46c2-a135-265eed03f2b8/image.png 'image.png')"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-05-27 13:45",
+   "body": "预计本周三上线"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-05-20 11:00",
+   "body": "待排期"
+  }
+ ]
+}

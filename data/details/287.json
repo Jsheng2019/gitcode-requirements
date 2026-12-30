@@ -1,0 +1,46 @@
+{
+ "number": 287,
+ "issue_updated_at": "2026-12-23 18:54",
+ "comment_count": 6,
+ "body": "### 描述\n\n与[issue191](https://gitcode.com/gitcode-dev/euler-api-list/issues/191)有类似问题\n当请求设置了 Content-Type 为 application/json 是，会返回 500：\n{\"error_code\":500,\"error_code_name\":\"FAIL\",\"error_message\":\"系统错误\",\"trace_id\":\"c682e6b758b34344bae6b4abad86f9d3\"}\n当不设置 Content-Type 时，响应正常",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2024-11-21 10:30",
+   "body": "![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/db461d70-755c-4121-b9b6-11083d63a626/image.png 'image.png')\n已验证"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2024-11-20 10:00",
+   "body": " [@ibforu](https://gitcode.com/ibforu) 验证并无问题"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2024-11-20 09:59",
+   "body": "![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/24242c9f-1b02-4994-aa7f-dd691f8a0e6f/image.png 'image.png')"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2024-11-20 09:55",
+   "body": "![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/ce96912f-1f28-415a-ac47-b161ba13563f/image.png 'image.png')"
+  },
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2024-11-18 16:20",
+   "body": "验证OK\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/33e5291a-cc98-4183-8efe-c25380260a9f/image.png 'image.png')\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/5fd2c0b7-deb1-4eb9-a7e6-a0a66031d647/image.png 'image.png')"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2024-11-18 10:15",
+   "body": "修复，今天发版\n"
+  }
+ ]
+}

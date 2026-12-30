@@ -1,0 +1,16 @@
+{
+ "number": 2050,
+ "issue_updated_at": "2026-12-23 10:26",
+ "comment_count": 1,
+ "body": "预期：concurrency.max=5 限制最多 5 条并发，超出排队。现象：①未写 enable:true → 20 条全并行 71s 跑完；②补 enable:true → T+10s 仍 11 条同时 RUNNING，max=5 不生效。结论：文档承诺但平台未实现——即使 enable:true 也不限流\n\n- 链接：https://gitcode.com/ComputingActionTest/gitcode-test-6/actions/runs/1200c089b44b41a6903b6a1c401cfd39（首条运行记录，后续批次输入关键词 concurrency-max5-test）\n- 优先级：P2\n- 类型：功能\n- 状态：\n- 影响：业务影响中，不影响当前任务执行，但限流机制失效，会导致资源被抢占\n\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/d892d5b8-c8d5-4294-bf05-33f90457e77f/image.png 'image.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-08-14 15:38",
+   "body": "已与李洋行确认，已验证可关闭issue"
+  }
+ ]
+}

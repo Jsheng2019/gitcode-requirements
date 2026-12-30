@@ -1,0 +1,28 @@
+{
+ "number": 1838,
+ "issue_updated_at": "2026-12-23 11:42",
+ "comment_count": 3,
+ "body": "## OpenAPI 错误反馈\n\n请填写以下信息，以帮助我们了解问题\n\n### OpenAPI URL 地址\n\nhttps://api.gitcode.com/api/v5/repos/cann/ge/pulls/2716/files\n\n### 请求方法\n\nGET\n\n### 需求方来源\n\n计算 OSDT\n\n### 错误描述\n\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/fa05418e-88a6-4709-b7f4-191638f68b98/image.png 'image.png')\n创建出来的PR页面访问有问题，接口也报错\n\n### 重现步骤\n\n### 预期行为\n\n### 实际行为\n\n### 环境",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-06-12 14:08",
+   "body": "已上线，待验收"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2026-05-13 14:48",
+   "body": "页面也报错![image.png](https://raw.gitcode.com/user-images/assets/3941451/cc341983-8f33-424c-a9ae-fa9fbd6eb379/image.png 'image.png')"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2026-05-13 14:47",
+   "body": "关联底座：https://gitcode.com/gitcode-union/gitcode_question_record/issues/1020\n\n\n"
+  }
+ ]
+}

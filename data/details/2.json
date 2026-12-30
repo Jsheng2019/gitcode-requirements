@@ -1,0 +1,28 @@
+{
+ "number": 2,
+ "issue_updated_at": "2026-12-23 22:02",
+ "comment_count": 3,
+ "body": "企业接口-【上传附件】接口，同样在 Gitee 的 v5、v8 接口文档中未找到对应的接口\n\n原始需求接口文档：\n\n# 上传附件\n\nURI: `https://api.gitee.com/enterprises/{enterpriseId}/attach_files/upload`\n\nMETHOD: `POST`",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "gitcode-xxm",
+   "is_author": true,
+   "created_at": "2024-12-01 20:26",
+   "body": "接口文档： <https://docs.gitcode.com/docs/openapi/repos/#24-%e4%b8%8a%e4%bc%a0%e6%96%87%e4%bb%b6>"
+  },
+  {
+   "author": "gitcode-xxm",
+   "is_author": true,
+   "created_at": "2024-09-09 11:20",
+   "body": "底座研发： 詹世栩"
+  },
+  {
+   "author": "weixin_37646636",
+   "is_author": false,
+   "created_at": "2024-08-09 15:15",
+   "body": "# 入参\n\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/79e2f8d7-f40e-4c7f-8f0f-ab56b781e2df/image.png 'image.png')\n\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/31ff0f03-0f69-4c67-9e0e-f0a778cf6501/image.png 'image.png')\n\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/1b6021d8-155b-4f09-aa85-57d042cf8e2e/image.png 'image.png')\n\n\n# 返回体：\n\n{\n    \"id\": 1862889,\n    \"name\": \"repo.txt\",\n    \"size\": 8667,\n    \"file_type\": \"iframe\",\n    \"preview_url\": \"https://gitee.com/gitee_preview_handle/1862889/attach_files?id=1862889\",\n    \"creator\": {\n        \"id\": 14409140,\n        \"username\": \"ibforu\",\n        \"name\": \"ibforu\",\n        \"remark\": \"冯超\",\n        \"pinyin\": \"\",\n        \"avatar_url\": \"https://foruda.gitee.com/avatar/1716877790985135531/14409140_ibforu_admin_1716877790.png\",\n        \"is_enterprise_member\": true,\n        \"is_history_member\": false,\n        \"outsourced\": false\n    },\n    \"created_at\": \"2024-08-09T14:49:00+08:00\",\n    \"updated_at\": \"2024-08-09T14:49:00+08:00\",\n    \"can_delete\": true,\n    \"cli_download_url\": null\n}"
+  }
+ ]
+}

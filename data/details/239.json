@@ -1,0 +1,28 @@
+{
+ "number": 239,
+ "issue_updated_at": "2026-12-23 18:56",
+ "comment_count": 3,
+ "body": "## OpenAPI 错误反馈\n\n请填写以下信息，以帮助我们了解问题\n\n### OpenAPI URL 地址\n\nv5\n\n### 请求方法\n\nGET\n\n### 需求方来源\n\n计算 OSDT\n\n### 错误描述\n\n获取项目所有分支，该接口入参sort传name或者加上direction=desc，接口报错\n\n### 重现步骤\n\n![image.png](https://cdn-img.gitcode.com/dc/ab/dca7034b7901f7ccbb0985fbd4004bbfa7cd8202cf524d8f8d0b2b8c76abab93.png 'image.png')\n\n### 预期行为\n\n不报错，准确查回对应的分支\n\n### 实际行为\n\n接口报错如图：\n![image.png](https://cdn-img.gitcode.com/af/ec/0a7f9e5c1c1ece4c862e6f1961bcc1731cf5164989815a174520e641489fae06.png 'image.png')\n1、&sort=name，\"trace_id\":\"886a1151e6d34b28983c635469039257\"}\n2、&sort=name&direction=desc，\"trace_id\":\"90e36dc695ae49df9682238d4ce607ab\"}\n\n### 环境\n\nJmeter5.6.3",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "weixin_37646636",
+   "is_author": false,
+   "created_at": "2024-11-13 16:12",
+   "body": "# 用户验收通过\n\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/968a52d8-0242-4103-99db-7249343d6f8d/image.png 'image.png')\n"
+  },
+  {
+   "author": "ibforu",
+   "is_author": false,
+   "created_at": "2024-11-13 15:01",
+   "body": "验收完毕"
+  },
+  {
+   "author": "aron1",
+   "is_author": false,
+   "created_at": "2024-11-12 15:59",
+   "body": "已上线，待验收：\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/9d96bbad-d0df-4426-a651-94350b33f1be/image.png 'image.png')"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "number": 1496,
+ "issue_updated_at": "2026-12-23 12:44",
+ "comment_count": 1,
+ "body": "### 描述\n\ncommit丢失问题",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": true,
+   "created_at": "2025-12-23 16:29",
+   "body": "已全量修复完成"
+  }
+ ]
+}

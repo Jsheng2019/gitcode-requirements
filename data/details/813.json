@@ -1,0 +1,52 @@
+{
+ "number": 813,
+ "issue_updated_at": "2026-12-23 15:53",
+ "comment_count": 7,
+ "body": "搞成可配置项\n1、issue优先级设置必填\n2、issue优先级可以去掉'无优先级'\n3、可根据issue类型来配置\n\n### 描述\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/718ea1b8-29b2-4684-970c-0b756fb6c603/image.png 'image.png')\n\n变![企业微信截图_8d24c5b8-b994-4d13-a748-6c169c333047.png](https://raw.gitcode.com/user-images/assets/3941451/98a489e7-6d7f-4844-a09c-9ab71414b3d2/企业微信截图_8d24c5b8-b994-4d13-a748-6c169c333047.png '企业微信截图_8d24c5b8-b994-4d13-a748-6c169c333047.png'",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2025-06-26 21:54",
+   "body": "功能已上线\n![企业微信截图_17509459537172.png](https://raw.gitcode.com/user-images/assets/3941451/65a66b79-64aa-4c65-bf57-fc4c907165ed/企业微信截图_17509459537172.png '企业微信截图_17509459537172.png')\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/a1559273-41ab-4f36-85fb-4623c971aa77/image.png 'image.png')\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/f1382351-4e0e-4068-b342-4daaf3f436fb/image.png 'image.png')"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-06-23 11:47",
+   "body": "开发中，预估0626版本上线"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-06-20 14:02",
+   "body": "https://zouwu.gitcode.com/requirements/requirement/detail/1014"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-06-18 09:30",
+   "body": "满足需求"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-06-17 21:40",
+   "body": "issue优先级本身就是必填项的，根据类型来配的默认优先级，不会存在优先级为空的情况。\n与issue类型绑定后，不同类型下的优先级默认值是不一样的，所以不用额外设置必填了，这样也与issue状态的设置交互相统一。"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-06-17 19:03",
+   "body": "缺少对第一个需求点：\n1，issue优先级设置必填\n这个功能的设计"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-06-17 18:49",
+   "body": "初步设计方案，当前设计能够根据issue类型来配置issue优先级，且优先级叫法完全自定义，可以自行去掉“无优先级”，请用户确认@wxltrulli \n\n- issue优先级支持自定义配置，调整issue优先级配置的位置，置于issue类型配置下方，如产品原型图1。\n- issue优先级支持新增和删除，用户未进行配置改动前，默认展示5个优先级：严重、主要、次要、不重要，并默认填充对应描述文案，文案见产品原型图1。\n- issue优先级与issue类型相绑定，不同issue类型可以配置不同的issue优先级，本需求的功能首次上线时，用户的每个issue类型下都挂5个默认的issue优先级（初始化配置）。\n- issue优先级设置列表支持拖拽排序，靠前的优先级为该类型下的默认优先级，如产品原型图2。\n- issue优先级支持编辑、删除，仅能编辑优先级名称和描述，弹窗与编辑issue状态的弹窗一致（仅“状态”字样改为“优先级”字样）。\n- issue优先级被issue类型绑定后，在该优先级下方展示对应类型的标签（效果等同于issue状态列表的类型标签）\n- issue类型中增加“优先级设置”操作按钮，点击进入优先级设置页，如产品原型图2。\n- 除初始化配置外，后续新增的issue类型，默认不设置优先级，需要用户手动通过“优先级设置”按钮进入设置页面进行配置，没有设置任何优先级的issue类型禁止被打开，用户开启时弹出拦截toast：“类型名称[xxxx]未设置优先级，不允许打开”，此toast提示的优先级排在状态流程设置之后。\n\n\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/e42295a3-249c-465f-bc1b-340becac4bb7/image.png 'image.png')\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/1634c663-3c17-41ee-bc95-49e3ee101fcf/image.png 'image.png')"
+  }
+ ]
+}

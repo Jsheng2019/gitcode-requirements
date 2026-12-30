@@ -1,0 +1,34 @@
+{
+ "number": 2113,
+ "issue_updated_at": "2026-12-30 15:25",
+ "comment_count": 4,
+ "body": "### 描述\n\n检视意见希望能拒绝\nFrom songchangxia",
+ "priority": null,
+ "internal_record": "https://zouwu.gitcode.com/requirements/requirement/detail/5137",
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-11-02 11:27",
+   "body": ">## 评估后沟通结论记录\n>本需求分为两部分执行\n>### 第一步\n>先支持获取PR评论接口返回resolved_by信息，CANN根据解决人信息与约定的emoji表情的标签人做比对，通过这个接口：https://docs.gitcode.com/docs/apis/get-api-v-5-repos-owner-repo-pulls-comment-comment-id-user-reactions 获取对应的表情和评论的人，与检视意见的「解决人」对比一下，如果解决人标记了这个表情，就认为是乱提的\n>内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/5137\n>\n>### 第二步\n>按在「已解决」中增加一个新的「不采纳」标记，但周期可能较长，其相关的筛选能力依赖底座\n>#### 强调\n>第二步评估暂不支持，待第一步落实后根据实际效果再另行分析排期，如需提高优先级，请另行上升告知\n>内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/5136\n\n第一步已上线，待验收"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-09-21 17:05",
+   "body": "## 评估后沟通结论记录\n本需求分为两部分执行\n### 第一步\n先支持获取PR评论接口返回resolved_by信息，CANN根据解决人信息与约定的emoji表情的标签人做比对，通过这个接口：https://docs.gitcode.com/docs/apis/get-api-v-5-repos-owner-repo-pulls-comment-comment-id-user-reactions 获取对应的表情和评论的人，与检视意见的「解决人」对比一下，如果解决人标记了这个表情，就认为是乱提的\n内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/5137\n\n### 第二步\n按在「已解决」中增加一个新的「不采纳」标记，但周期可能较长，其相关的筛选能力依赖底座\n#### 强调\n第二步评估暂不支持，待第一步落实后根据实际效果再另行分析排期，如需提高优先级，请另行上升告知\n内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/5136"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-09-21 13:29",
+   "body": "已沟通对齐确认以下关键点\n- 核心场景：CANN社区内部需要统计「有效的」检视意见，用于计算检视意见有效率\n- 当前问题：当前无法区分某条检视意见是否是「有效的」，且事实情况存在越来越多的AI生成的乱提的无效检视意见，目前人工辨识后，无法对此类检视意见给予标记\n- 标记无效的检视意见，也需要算作「已解决」的一部分，不能影响“全部解决才能合并”的这个PR门禁\n- 明确权限与「解决」权限保持一致\n\n已对齐用户场景和问题，内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/5136"
+  },
+  {
+   "author": "songchangxia",
+   "is_author": false,
+   "created_at": "2026-09-21 11:00",
+   "body": "1、当前检视意见只有解决和未解决的状态，没办法区分检视意见的质量，针对部分AI的检视意见，没办法做继续的调优\n2、可以通过openapi的方式获取到检视意见是否被接纳\n3、可拒绝的权限与 可点击解决的权限一致\n4、拒绝后，如果提出检视意见的人员不同意，可以重新提意见，如果无意见，算解决，不阻塞PR合入"
+  }
+ ]
+}

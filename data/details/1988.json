@@ -1,0 +1,28 @@
+{
+ "number": 1988,
+ "issue_updated_at": "2026-12-23 10:29",
+ "comment_count": 3,
+ "body": "### 描述\n\n原始issue: https://gitcode.com/cann/infrastructure/issues/174\n\n目前的方案：commiter和maintainer可以通过仓库成员管理，需要增加自己关闭提出的评审意见的能力",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "songchangxia",
+   "is_author": true,
+   "created_at": "2026-07-14 19:15",
+   "body": "/close"
+  },
+  {
+   "author": "songchangxia",
+   "is_author": true,
+   "created_at": "2026-07-14 19:15",
+   "body": "好的，我们定制一下角色内容"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-07-09 11:31",
+   "body": "检视意见支持提出人自己关闭的能力。\n当前有两种情况可以解决检视意见\n1、拥有评论解决权限\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/92e66fe4-3128-45f6-8310-2475901cb284/image.png 'image.png')\n2、检视意见提出人者本人"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "number": 2052,
+ "issue_updated_at": "2026-12-23 10:26",
+ "comment_count": 7,
+ "body": "### 描述\n\n社区PR有一个PR检视状态的评论对用户很重要，但是PR的评论变多后，这条评论就会被折叠，导致社区用户需要打开折叠去找这条评论，体验不好。\n诉求：希望这条评论不要被折叠。\nhttps://gitcode.com/cann/hcomm/pull/4284\n![3.png](https://raw.gitcode.com/user-images/assets/3941451/639f3efc-97ca-4609-8d1e-54e691cd1fd5/3.png '3.png')",
+ "priority": null,
+ "internal_record": "https://zouwu.gitcode.com/requirements/requirement/detail/4814",
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-09-12 10:21",
+   "body": "暂时无法区分日志和评论，会导致性能问题，暂时维持原状"
+  },
+  {
+   "author": "Coopermassaki",
+   "is_author": true,
+   "created_at": "2026-08-29 10:13",
+   "body": "[@lvyiming01](https://gitcode.com/lvyiming01) https://gitcode.com/cann/ops-nn/pull/9089，看一下这个PR呢，前面的评论都被折叠了。平台这边是不是没有区分 评论和操作日志呢。\n\n![2.png](https://raw.gitcode.com/user-images/assets/3941451/aa7f8b09-0707-44eb-beef-a4adeef3f95e/2.png '2.png')"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-08-21 10:34",
+   "body": "已上线，前五条评论不折叠"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-08-07 10:24",
+   "body": "如果是能够稳定出现在前x条评论不被折叠的话，那是可以的\n内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/4814"
+  },
+  {
+   "author": "Coopermassaki",
+   "is_author": true,
+   "created_at": "2026-08-04 14:47",
+   "body": "[@Hly2700w](https://gitcode.com/Hly2700w) [@lvyiming01](https://gitcode.com/lvyiming01) \n用户希望这条评论能够被很方便明显的看见，不需要再点击折叠这个操作去找，我理解搜索评论本质还是要用户手动操作输入搜索一下才能找到这个评论，相对来说还是不够方便。\n能不能PR的前三条评论或者前五条评论不折叠（这条评论基本稳定出现在第三条，前两条是平台的AI评论）；或者PR评论的接口增加一个参数 是否折叠评论，这样评论这个时就传不折叠，平台根据这个判断是否折叠评论"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-08-03 20:33",
+   "body": "「希望这条评论不要被折叠」如果能够支持「搜索评论」应该就能解决你们的核心场景了对吗？\n如果是，那么这个能力已经在开发中了"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-08-03 14:55",
+   "body": "正在对标GitHub支持的评论区汇总的功能，当前已支持区分评审意见和项目讨论、按照时间排序。\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/f12aaa53-2e4d-4fcb-9f98-3a4cbd20911a/image.png 'image.png')\n正在完善中，后续将支持\n1、关键词搜索（评论内容和用户模糊查询）\n2、维度过滤（当前pr所有评论人列表并筛选）"
+  }
+ ]
+}

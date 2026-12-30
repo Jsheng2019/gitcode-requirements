@@ -1,0 +1,28 @@
+{
+ "number": 60,
+ "issue_updated_at": "2026-12-23 22:00",
+ "comment_count": 3,
+ "body": "## 新增 OpenAPI 反馈\n\n请提供您对 OpenAPI 的建议或功能请求\n\n### 功能名称\n\n获取仓库单个WebHook\n\n### 功能描述\n\nURI: `https://gitee.com/api/v5/repos/{owner}/{repo}/hooks/{id}`\n\nMETHOD: `GET`\n\n### 使用场景\n\n### 优先级\n\n高",
+ "priority": "高",
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "gitcode-xxm",
+   "is_author": true,
+   "created_at": "2024-10-08 23:41",
+   "body": "接口文档地址： <https://docs.gitcode.com/docs/openapi/repos/#32-%e8%8e%b7%e5%8f%96%e4%bb%93%e5%ba%93%e5%8d%95%e4%b8%aawebhook>"
+  },
+  {
+   "author": "dengmengmian",
+   "is_author": false,
+   "created_at": "2024-09-19 14:30",
+   "body": "![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/3b13056c-468f-470c-ade4-0e72d8535ead/image.png 'image.png')"
+  },
+  {
+   "author": "dengmengmian",
+   "is_author": false,
+   "created_at": "2024-09-10 10:55",
+   "body": "缺失出参：result. result_code"
+  }
+ ]
+}

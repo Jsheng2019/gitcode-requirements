@@ -1,0 +1,28 @@
+{
+ "number": 1288,
+ "issue_updated_at": "2026-12-23 13:45",
+ "comment_count": 3,
+ "body": "### 描述\n\n- 组织挂了企业后，这个组织的维护者就没有组织设置了\n- 独立组织维护者，加入企业后成为企业成员自定义角色，选全模式继承，该组织下的项目成员中显示维护者，但生效的是自定义角色权限\n- 一个人员 A 成为企业成员自定义角色，选从企业自动继承(仅继承模式)，仓库 B 有成员A，但A看不到仓库B\n  - A 必须加入到组织成员中才能看到仓库 B",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "ibforu",
+   "is_author": true,
+   "created_at": "2026-03-24 11:47",
+   "body": "转 1705 "
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-01-12 11:36",
+   "body": "已提bug至底座，待处理\nhttps://gitcode.com/gitcode-union/gitcode_question_record/issues/899"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2025-10-30 18:50",
+   "body": "第一个、第二个问题已复现，处理中，第三个问题未复现"
+  }
+ ]
+}

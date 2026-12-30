@@ -1,0 +1,22 @@
+{
+ "number": 2143,
+ "issue_updated_at": "2026-12-23 10:21",
+ "comment_count": 2,
+ "body": "### 描述\n\npr代码检视未触发\nPR链接：https://gitcode.com/openeuler/umdk/pull/3806/discuss",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-10-23 17:32",
+   "body": "问题1、\n当前代码检视流量比较大，触发接口限流了，已经进行扩容了，短期应该不会有问题\n\n问题2、\n未勾选开启，已沟通"
+  },
+  {
+   "author": "maocongcong",
+   "is_author": true,
+   "created_at": "2026-10-23 17:15",
+   "body": "https://gitcode.com/Ascend/taco\nhttps://gitcode.com/Ascend/torchtitan-ascend\n这几个仓也没有触发"
+  }
+ ]
+}

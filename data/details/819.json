@@ -1,0 +1,58 @@
+{
+ "number": 819,
+ "issue_updated_at": "2026-12-23 15:53",
+ "comment_count": 8,
+ "body": "### 描述\n\n`-- 步骤pre 1：删除表（如果存在）\nDROP TABLE IF EXISTS test_table;\n\n-- 步骤pre 2：创建测试表\nCREATE TABLE test_table (id1 INT, id2 INT, id3 INT);\n\n-- 步骤pre 3：删除函数（如果存在）\nDROP FUNCTION IF EXISTS test_function;\n\n-- 步骤pre 4：创建触发器函数\nCREATE FUNCTION test_function() RETURNS TRIGGER AS\n$$\nBEGIN\n    -- 更新 id2 列\n    UPDATE test_table SET id2 = 5 WHERE id1 = NEW.id1;\n    RETURN NEW;\nEND\n$$ LANGUAGE PLPGSQL;/\n\n-- 步骤pre 5：删除触发器（如果存在）\nDROP TRIGGER IF EXISTS test_trigger ON test_table;\n\n-- 步骤pre 6：创建触发器\nCREATE TRIGGER test_trigger\nBEFORE INSERT ON test_table\nEXECUTE PROCEDURE test_function();/\n\n-- 步骤pre 7：禁用触发器\nALTER TABLE test_table DISABLE TRIGGER test_trigger;\n\n-- 步骤test 1：启用触发器\nALTER TABLE test_table ENABLE TRIGGER test_trigger;\n\n-- 步骤test 2：插入数据并验证触发器功能\nINSERT INTO test_table (id1, id2, id3) VALUES (1, 10, 100);\n\n-- 验证触发器是否生效\nSELECT * FROM test_table;\n\n-- 步骤post 1：删除触发器\nDROP TRIGGER test_trigger ON test_table;\n\n-- 步骤post 2：删除函数\nDROP FUNCTION test_function;\n\n-- 步骤post 3：删除表\nDROP TABLE test_table;\n`",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-06-20 16:36",
+   "body": "遇到用户验证有缓存，需要强制刷新一下"
+  },
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2025-06-19 20:38",
+   "body": "已修复上线\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/351709b5-52fd-4a41-93f0-92f3c87b321c/image.png 'image.png')"
+  },
+  {
+   "author": "gitcode-xxm",
+   "is_author": false,
+   "created_at": "2025-06-11 15:08",
+   "body": "需要找 DevUI 求助优化，优化内容如下：\n\n支持识别选中内容，包含\\n，就变成代码块格式 \\```，单行则还是使用行内代码的格式 \\`\n\n\n```markdown\n支持识别选中内容，包含\\n，就变成代码块格式 \\```，单行则还是使用行内代码的格式 \\`\n```"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-06-11 14:53",
+   "body": "`xxx`"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-06-11 14:36",
+   "body": "用户使用场景：选中代码块之后，点击![image.png](https://raw.gitcode.com/user-images/assets/3941451/05810f9d-e949-43e8-b90a-e0d4a928acf7/image.png 'image.png')行内代码修改格式，但是只带出一个引号，\n\n`# 代码块\na= 1\nb= 3 `\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/995d8b77-59ee-4030-a5cb-35c213de85dd/image.png 'image.png')\n\n参考github是自动带出3个引号:\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/8154ebc4-f4e9-4cac-bdf2-e2f73fe8f571/image.png 'image.png')\n"
+  },
+  {
+   "author": "harryhuang",
+   "is_author": false,
+   "created_at": "2025-06-11 14:01",
+   "body": "示例中语法错误，需要同github一样，使用三个及以上的反引号，并且需要成对出现\n\n```\n-- 步骤pre 1：删除表（如果存在）\nDROP TABLE IF EXISTS test_table;\n\n-- 步骤pre 2：创建测试表\nCREATE TABLE test_table (id1 INT, id2 INT, id3 INT);\n\n-- 步骤pre 3：删除函数（如果存在）\nDROP FUNCTION IF EXISTS test_function;\n\n-- 步骤pre 4：创建触发器函数\nCREATE FUNCTION test_function() RETURNS TRIGGER AS\n$$\nBEGIN\n    -- 更新 id2 列\n    UPDATE test_table SET id2 = 5 WHERE id1 = NEW.id1;\n    RETURN NEW;\nEND\n$$ LANGUAGE PLPGSQL;/\n\n-- 步骤pre 5：删除触发器（如果存在）\nDROP TRIGGER IF EXISTS test_trigger ON test_table;\n\n-- 步骤pre 6：创建触发器\nCREATE TRIGGER test_trigger\nBEFORE INSERT ON test_table\nEXECUTE PROCEDURE test_function();/\n\n-- 步骤pre 7：禁用触发器\nALTER TABLE test_table DISABLE TRIGGER test_trigger;\n\n-- 步骤test 1：启用触发器\nALTER TABLE test_table ENABLE TRIGGER test_trigger;\n\n-- 步骤test 2：插入数据并验证触发器功能\nINSERT INTO test_table (id1, id2, id3) VALUES (1, 10, 100);\n\n-- 验证触发器是否生效\nSELECT * FROM test_table;\n\n-- 步骤post 1：删除触发器\nDROP TRIGGER test_trigger ON test_table;\n\n-- 步骤post 2：删除函数\nDROP FUNCTION test_function;\n\n-- 步骤post 3：删除表\nDROP TABLE test_table;\n```\n"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-06-10 10:12",
+   "body": "参考github：是没有把$$处理掉\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/2864ba80-d399-4886-8351-d73b88f2793e/image.png 'image.png')\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/41beefe8-1270-4bbf-bc87-9fcd50306f91/image.png 'image.png')"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-06-09 20:35",
+   "body": "疑似原因：从BEGIN 开始，错误把$$识别成md格式，导致后面的内容没有正确换行![image.png](https://raw.gitcode.com/user-images/assets/3941451/45bdf488-8a91-4cbc-bd32-c1e509a838f7/image.png 'image.png')"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "number": 1907,
+ "issue_updated_at": "2026-12-23 11:37",
+ "comment_count": 2,
+ "body": "### 描述\n\n社区存在大量需要下载外网资源的诉求，目前解决方案都很繁琐，希望可以提供默认的外网执行机\n自定义执行机也要支持接入外网执行机",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-10-23 11:00",
+   "body": "此需求已闭环，此单关闭\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/71edfb99-395b-49bc-bba1-ae70ceb174b0/image.png 'image.png')"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-06-11 15:45",
+   "body": "流水线正在评估，待排期，短期内无法支持"
+  }
+ ]
+}

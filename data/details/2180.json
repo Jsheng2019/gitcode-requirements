@@ -1,0 +1,16 @@
+{
+ "number": 2180,
+ "issue_updated_at": "2026-12-23 10:20",
+ "comment_count": 1,
+ "body": "### 功能名称\n\n新增action artifact组织级统一管理页面\n\n### 功能描述\n\n新增action artifact组织级统一管理页面\n\n### 使用场景\n\n页面删除artifact只能逐个进入每次执行记录中删除，提供统一管理页面，方便查看各仓库用量，方便清理用量大的仓库\n\n### 优先级\n\n中",
+ "priority": "中",
+ "internal_record": "https://zouwu.gitcode.com/requirements/requirement/detail/5617",
+ "comments": [
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-12-14 18:04",
+   "body": "artifact容量展示和删除相关能力，计划先作为企业版能力予以支持，原型如下图，请确认：\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/eace59a0-f235-49be-a4f9-1b3cf2172c3c/image.png 'image.png')\n\n内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/5617"
+  }
+ ]
+}

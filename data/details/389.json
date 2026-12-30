@@ -1,0 +1,16 @@
+{
+ "number": 389,
+ "issue_updated_at": "2026-12-23 17:03",
+ "comment_count": 1,
+ "body": "### 描述\n\n![image.png](https://cdn-img.gitcode.com/be/cc/b6481ec6c068a76ad41611d7d08d6ad3d9b5e959610c4c9a8dc644690146a177.png 'image.png')\nhttps://gitcode.com/wxlorg/123Test/overview\n期望：\n非创建者能够正常打开新建的组织下的项目",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2024-11-29 10:41",
+   "body": "经确认，审核中的项目，只有组织内的成员可以进入"
+  }
+ ]
+}

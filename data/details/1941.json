@@ -1,0 +1,28 @@
+{
+ "number": 1941,
+ "issue_updated_at": "2026-12-26 10:04",
+ "comment_count": 3,
+ "body": "### 描述\n\n## 场景\n1、开发者界面是一个二维码，对应链接 ：https://gitcode.com/cann/cann-learning-hub/discussions/26\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/866574f0-00c1-4b68-a98a-6e0f1b66b90a/image.png 'image.png')\n\n2、新用户是不耐烦、现场是网络卡的状态，扫码进入后\n- 没有快速评论按钮，懵逼状态\n- 点击右上角头像登录，或者点击任一楼层登录，手机卡顿（网络好也卡顿）\n\n## 建议\n1、如果让用户参与这个讨论的话，需要有提示的入口\n2、一些拉新场景，能否减少注册环节",
+ "priority": null,
+ "internal_record": "https://zouwu.gitcode.com/requirements/requirement/detail/4255",
+ "comments": [
+  {
+   "author": "haimbb000",
+   "is_author": true,
+   "created_at": "2026-12-26 10:04",
+   "body": "讨论区已上线快速评论入口和未登录时的回复引导，本单标记为已完成。如移动端扫码进入后仍不便评论，欢迎补充设备和操作步骤。"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-06-18 15:56",
+   "body": "已上线，待验收\n问题1:\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/e17f88f3-2234-408e-a7f3-25310854d4cb/image.png 'image.png')\n问题2:\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/8ff4507f-692d-49a5-85a2-84ec0c8a7daa/image.png 'image.png')"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-06-15 15:08",
+   "body": "## 0615沟通结论\n### 没有快速评论按钮的问题\n将同issue快速评论入口一样处理\n> 内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/4255\n\n### 所谓\"卡顿\"问题\n#### 现象\n基于「社区讨论的评论中，每个评论框下支持单独的回复入口」，当前存在以下问题：\n- 对未登录用户，回复评论框被禁用\n- 在移动端，回复评论框被禁用效果不明显\n\n导致用户在移动端误以为可以直接点击回复，但触屏点击回复框无反应，但偶尔误触点击到⬆️按钮时触发了登录逻辑，以为是页面卡顿。\n\n#### 处理办法\n将回复框不再直接禁用，与⬆️按钮走相同的登录流程\n> 内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/4408"
+  }
+ ]
+}

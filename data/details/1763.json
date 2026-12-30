@@ -1,0 +1,22 @@
+{
+ "number": 1763,
+ "issue_updated_at": "2026-12-23 11:45",
+ "comment_count": 2,
+ "body": "### 描述\n\n需支持https://docs.gitcode.com/docs/apis/get-api-v-5-repos-owner-repo-hooks 获取仓库webhook接口查看激活状态",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": true,
+   "created_at": "2026-04-17 10:34",
+   "body": "已上线，待验收"
+  },
+  {
+   "author": "yaokunli",
+   "is_author": false,
+   "created_at": "2026-04-09 16:44",
+   "body": "已录入：https://zouwu.gitcode.com/requirements/requirement/detail/3866"
+  }
+ ]
+}

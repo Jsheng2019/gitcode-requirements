@@ -1,0 +1,22 @@
+{
+ "number": 1557,
+ "issue_updated_at": "2026-12-23 12:42",
+ "comment_count": 2,
+ "body": "### 描述\n\n## commit 搜索失败\n- https://gitcode.com/openeuler/kernel/commits/OLK-6.6?message=539643475d9fa14c6e679642c1d0331e826f40ce\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/7929f86b-f2a0-4c99-b5a8-133452cc305e/image.png 'image.png')\n\n## 这个仓库使用commit创建tag时，有同样的问题",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-01-07 14:21",
+   "body": "已转给赵静阳排查"
+  },
+  {
+   "author": "yuzhewang",
+   "is_author": false,
+   "created_at": "2026-01-05 09:44",
+   "body": "搜索commits列表超时，需要底座同事排查，trace-id：9f8d319770164988b7b6225b010c7563"
+  }
+ ]
+}

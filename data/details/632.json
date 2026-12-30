@@ -1,0 +1,46 @@
+{
+ "number": 632,
+ "issue_updated_at": "2026-12-23 16:03",
+ "comment_count": 6,
+ "body": "### 描述\n\n如图：机器人发的@消息，接收人在通知里面没有收到\n![image.png](https://cdn-img.gitcode.com/ba/dd/0694b0ad474357dde19ff50936c2d0e7f306530bc146a27d7b3077464aa29a57.png 'image.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-04-11 10:51",
+   "body": "已验证，“，”前面的用户可以@成功"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-04-07 16:52",
+   "body": ">@用户的格式需要前后都有空格\n\n[@qq_45425475](https://gitcode.com/qq_45425475) 用户新需求不加空格也能@消息成功"
+  },
+  {
+   "author": "yuzhewang",
+   "is_author": false,
+   "created_at": "2025-04-01 10:54",
+   "body": "@用户的格式需要前后都有空格"
+  },
+  {
+   "author": "duxin",
+   "is_author": false,
+   "created_at": "2025-03-31 16:23",
+   "body": "通过OpenAPI发送Issue评论时，在如图相应内容位置增加空格"
+  },
+  {
+   "author": "duxin",
+   "is_author": false,
+   "created_at": "2025-03-31 16:20",
+   "body": "[@wxltrulli](https://gitcode.com/wxltrulli) \n ![企业微信截图_a4229bb1-ea7a-455c-9e8c-c02a74e79af0.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/28516721-7a8a-4b7f-95f7-2a3d24301af9/企业微信截图_a4229bb1-ea7a-455c-9e8c-c02a74e79af0.png '企业微信截图_a4229bb1-ea7a-455c-9e8c-c02a74e79af0.png')"
+  },
+  {
+   "author": "freedomwn1",
+   "is_author": false,
+   "created_at": "2025-03-31 14:58",
+   "body": "[@duxin](https://gitcode.com/duxin)  测试"
+  }
+ ]
+}

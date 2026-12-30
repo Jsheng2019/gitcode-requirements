@@ -1,0 +1,16 @@
+{
+ "number": 2152,
+ "issue_updated_at": "2026-12-23 10:20",
+ "comment_count": 1,
+ "body": "### 描述\n\n![449030dd-0bff-4714-b66a-3f2ff532d9cc.png](https://raw.atomgit.com/user-images/assets/3941451/cb806a14-fcd8-4ea8-9b58-5069dd537b88/449030dd-0bff-4714-b66a-3f2ff532d9cc.png '449030dd-0bff-4714-b66a-3f2ff532d9cc.png')\n\n1. 里程碑 \"未设置\" 和 其他的选项不可以一起勾选\n\nFrom: weixin wangkai",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-11-06 13:49",
+   "body": "依赖此需求，待底座排期\nhttps://zouwu.gitcode.com/requirements/requirement/detail/4430"
+  }
+ ]
+}

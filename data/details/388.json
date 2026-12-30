@@ -1,0 +1,28 @@
+{
+ "number": 388,
+ "issue_updated_at": "2026-12-23 17:03",
+ "comment_count": 3,
+ "body": "### 描述\n\n现象：\n组织label不能自动下发给已有的组织下的仓库\n![image.png](https://cdn-img.gitcode.com/bf/bf/b3f9b3fb1475970e0fb343a09f219a4942d8065bf3279bc55326b64ab7dee2c5.png 'image.png')\n场景：\n在组织设置里面新增label：\n![image.png](https://cdn-img.gitcode.com/ae/cb/aecb32316d53971225889d5683f99c971e88c6de1c5f93923527ff3043ff9c57.png 'image.png')\n期望：\n在组织下的所有仓库都有该label，自动同步新建的label到组织下的所有仓库",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-06-03 14:12",
+   "body": "企业标签功能已上线，满足需求"
+  },
+  {
+   "author": "gitcode-xxm",
+   "is_author": false,
+   "created_at": "2024-12-01 21:19",
+   "body": "已经提交内部需求跟踪： https://gitcode.com/gitcode-dev/Enterprise/issues/2"
+  },
+  {
+   "author": "gitcode-xxm",
+   "is_author": false,
+   "created_at": "2024-11-28 13:43",
+   "body": "是的，这个是目前 GitCode 与 Gitee 产品差一点，预计在 12月份中旬，会增加一个增强功能，允许组织将所有 Labels 下发到项目中"
+  }
+ ]
+}

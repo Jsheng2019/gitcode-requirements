@@ -1,0 +1,22 @@
+{
+ "number": 1338,
+ "issue_updated_at": "2026-12-23 13:43",
+ "comment_count": 2,
+ "body": "### 描述\n\n## 看板\n- https://gitcode.com/org/openUBMC/kanban/8?data_model=0",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2025-11-11 09:32",
+   "body": "已修复上线\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/5be778ea-966e-490e-a920-0743f786c1ef/image.png 'image.png')"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2025-11-10 14:36",
+   "body": "已定位问题，本周修复上线"
+  }
+ ]
+}

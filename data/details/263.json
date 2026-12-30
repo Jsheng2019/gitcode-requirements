@@ -1,0 +1,22 @@
+{
+ "number": 263,
+ "issue_updated_at": "2026-12-23 18:55",
+ "comment_count": 2,
+ "body": "### 描述\n\n与[issue191](https://gitcode.com/gitcode-dev/euler-api-list/issues/191)有类似问题\n当请求设置了 Content-Type 为 application/json 是，会返回 500\n当不设置 Content-Type 时，响应正常\n{\"error_code\":500,\"error_code_name\":\"FAIL\",\"error_message\":\"系统错误\",\"trace_id\":\"51966623f756432b91e25e9775743f0f\"}",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "ibforu",
+   "is_author": false,
+   "created_at": "2024-11-15 15:14",
+   "body": "验收完毕"
+  },
+  {
+   "author": "aron1",
+   "is_author": false,
+   "created_at": "2024-11-14 17:29",
+   "body": "已上线：\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/868265e7-8a4e-4440-9149-02f63b21d7ea/image.png 'image.png')"
+  }
+ ]
+}

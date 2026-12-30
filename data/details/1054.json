@@ -1,0 +1,34 @@
+{
+ "number": 1054,
+ "issue_updated_at": "2026-12-23 14:48",
+ "comment_count": 4,
+ "body": "### 描述\n\n![1756200960299.png](https://raw.gitcode.com/user-images/assets/3941451/0c2add1e-7d93-4e04-8325-c997bf2fdc9e/1756200960299.png '1756200960299.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-09-28 16:33",
+   "body": "目前产品UI设计加了这个弹窗的，存在历史设计原因不宜轻易改动，为解决用户困扰，所以在图片下方补充了提示 **“请关注浏览器下载状态”**\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/767c91f7-322f-4baa-abfc-a2a8a89d02a2/image.png 'image.png')"
+  },
+  {
+   "author": "yao-xiaobai",
+   "is_author": true,
+   "created_at": "2025-09-05 17:05",
+   "body": ">首先明确一下预期：平台上无法获悉真实的下载进度，实际下载进度要看浏览器自带的下载。\n\n可以不弹这个弹窗嘛"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-08-26 17:50",
+   "body": "首先明确一下预期：平台上无法获悉真实的下载进度，实际下载进度要看浏览器自带的下载。\n"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2025-08-26 17:39",
+   "body": "[@Hly2700w](https://gitcode.com/Hly2700w) "
+  }
+ ]
+}

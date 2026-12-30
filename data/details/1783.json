@@ -1,0 +1,34 @@
+{
+ "number": 1783,
+ "issue_updated_at": "2026-12-23 11:44",
+ "comment_count": 4,
+ "body": "### 描述\n\ngitcode网页指定仓库下搜索某段代码显示暂无结果：\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/b52c8cf3-4740-4195-88a3-9ec71b0f266d/image.png 'image.png')\n\ngithub下能搜到对应结果：\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/8489743d-bddb-473b-bfaf-a3f0e9124550/image.png 'image.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "haimbb000",
+   "is_author": false,
+   "created_at": "2026-08-21 09:27",
+   "body": "已经支持代码搜索基础能力。该需求单关闭"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-05-19 18:10",
+   "body": "代码搜索功能0515已上线"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-04-27 10:45",
+   "body": "![image.png](https://raw.gitcode.com/user-images/assets/3941451/50db6c0d-f3f3-403f-b96a-437faebe91cc/image.png 'image.png')\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/3ea5deb4-3fb3-4640-a948-f88a51f34ec4/image.png 'image.png')\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/2eac98c1-803f-47c9-b4a2-32ee5853d147/image.png 'image.png')"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-04-22 10:48",
+   "body": "[@lvyiming01](https://gitcode.com/lvyiming01) 内部调研中(曹洋)"
+  }
+ ]
+}

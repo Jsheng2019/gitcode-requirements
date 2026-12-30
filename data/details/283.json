@@ -1,0 +1,40 @@
+{
+ "number": 283,
+ "issue_updated_at": "2026-12-23 18:55",
+ "comment_count": 5,
+ "body": "### 描述\n\n（中优先级）缺少接口：搜索 Issues\n\n参开gitee接口：[搜索 Issues](https://gitee.com/api/v5/swagger#/getV5SearchIssues)",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2024-11-21 14:27",
+   "body": "已验证\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/5ccd085f-45a0-4433-ab63-abe73c5ed84f/image.png 'image.png')"
+  },
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2024-11-19 11:37",
+   "body": "repo参数传path_with_namespace验证OK\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/5fb0d931-c564-47e0-83d7-3951b79be9f2/image.png 'image.png')"
+  },
+  {
+   "author": "freedomwn1",
+   "is_author": false,
+   "created_at": "2024-11-19 11:14",
+   "body": " [@yinlin](https://gitcode.com/yinlin) repo 参数需要传path_with_namespace"
+  },
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2024-11-18 20:34",
+   "body": "repo参数未生效\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/f3302145-e3fb-4ceb-b504-a7df6e00b85a/image.png 'image.png')\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/595474d8-71e9-483f-a91f-b423b69c8dae/image.png 'image.png')\n"
+  },
+  {
+   "author": "saulcy",
+   "is_author": false,
+   "created_at": "2024-11-17 19:42",
+   "body": "https://docs.gitcode.com/docs/openapi/search/#2-%e6%90%9c%e7%b4%a2-issues"
+  }
+ ]
+}

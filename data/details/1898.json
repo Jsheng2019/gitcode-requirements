@@ -1,0 +1,40 @@
+{
+ "number": 1898,
+ "issue_updated_at": "2026-12-26 10:55",
+ "comment_count": 5,
+ "body": "## 新增 OpenAPI 反馈\n\n请提供您对 OpenAPI 的建议或功能请求\n\n### 功能名称\n\n给下载明细接口添加是否真实登录用户下载和过滤掉特定用户\n\n### 功能描述\n\n1.新增查询字段login为true时只查询登录用户的字段，默认为FALSE\n2.新增查询字段exclude_users排除掉特定用户的数据\n\n### 使用场景\n\n获取下载代码的用户明细数据，因为内部有公共账号和匿名账号，导致每次获取的数据量比较大，包含很多无用的请求，这个部分帮忙加一个筛选项过滤掉无用的用户\n\n### 优先级\n\n高",
+ "priority": "高",
+ "internal_record": "https://zouwu.gitcode.com/requirements/requirement/detail/4282",
+ "comments": [
+  {
+   "author": "haimbb000",
+   "is_author": false,
+   "created_at": "2026-12-26 10:55",
+   "body": "平台已回复下载明细接口的筛选能力上线，并说明了 exclude_users 参数的用法，本单标记为已完成。如筛选结果仍与预期不符，欢迎在原帖补充脱敏后的请求参数。"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2026-06-03 15:49",
+   "body": "exclude_users：需要排除的用户名，多个用逗号隔开"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2026-06-03 15:47",
+   "body": "已上线"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-06-01 14:42",
+   "body": ">刚刚看了一下代码 这个接口目前默认只返回登录状态下的下载数据。第一点默认值需要改为true\n\n[@qq_38132381](https://gitcode.com/qq_38132381) 请确认，默认值将改为true\n> 内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/4282\n\n"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2026-06-01 14:12",
+   "body": "刚刚看了一下代码 这个接口目前默认只返回登录状态下的下载数据。第一点默认值需要改为true"
+  }
+ ]
+}

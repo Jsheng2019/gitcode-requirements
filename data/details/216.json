@@ -1,0 +1,82 @@
+{
+ "number": 216,
+ "issue_updated_at": "2026-12-23 18:57",
+ "comment_count": 12,
+ "body": "## OpenAPI 错误反馈\n\n请填写以下信息，以帮助我们了解问题\n\n### OpenAPI URL 地址\n\nv5\n\n### 请求方法\n\nGET\n\n### 需求方来源\n\n计算 OSDT\n\n### 错误描述\n\n获取仓库某个Issue所有的评论，该接口的入参since无效\n![image.png](https://cdn-img.gitcode.com/fc/af/fca04f90088663ac62d67c85c9760645a1e991e4100d85d4f0c5a88ee9e54a29.png 'image.png')\n\n### 重现步骤\n\n构造请求如图：\n![image.png](https://cdn-img.gitcode.com/fc/ce/65f8cce0428f99cf7a70c63b54e7e4c0ebf5d3ee4dea2414a2af94bab4e17261.png 'image.png')\n\n返回结果没有按照since传入的时间进行筛选，貌似默认进行了order=desc的排序\n\n### 预期行为\n\n按照since传入的时间进行筛选，返回该时间段内的所有评论\n\n### 实际行为\n\n### 环境\n\nJmeter5.6.3",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2024-11-26 16:24",
+   "body": "已验证"
+  },
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2024-11-21 17:35",
+   "body": "since参数已生效，支持精确到时分\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/231e07e2-b951-4ba7-b779-31c7855da114/image.png 'image.png')"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2024-11-21 09:41",
+   "body": "已经上线"
+  },
+  {
+   "author": "shangliangliang",
+   "is_author": false,
+   "created_at": "2024-11-19 16:29",
+   "body": "/api/v4/projects/{project_id}/issues/{issue_iid}/discussions已支持传参since，格式举例为：2024-11-11 18::00:00\n\n/api/v4/projects/{project_id}/issues/{issue_iid}/notes已修改，也已支持since，预计今晚部署广州环境"
+  },
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2024-11-18 19:57",
+   "body": "文档已去掉since参数，该参数还未支持\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/07871b70-0004-4ed7-8bfd-623ff211e080/image.png 'image.png')\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/0f1f2ba7-aa27-4293-aa4c-803a02f00974/image.png 'image.png')"
+  },
+  {
+   "author": "dengmengmian",
+   "is_author": false,
+   "created_at": "2024-11-13 21:42",
+   "body": "已沟通，底座会支持新参数。"
+  },
+  {
+   "author": "fenglonghui",
+   "is_author": false,
+   "created_at": "2024-11-13 17:56",
+   "body": "原来底座用的接口： \n`get /api/v4/projects/{project_id}/issues/{issue_iid}/notes`"
+  },
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2024-11-13 17:11",
+   "body": "since参数还是没生效\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/afcb9cab-c669-46b4-bac1-0045f2c06bb3/image.png 'image.png')"
+  },
+  {
+   "author": "shangliangliang",
+   "is_author": false,
+   "created_at": "2024-11-11 21:28",
+   "body": "/api/v4/projects/{project_id}/issues/{issue_iid}/discussions支持传参since，格式举例为：2024-11-11 18::00:00"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2024-11-08 17:32",
+   "body": "这个接口since参数底座不支持，请跟客户确认一下，是否需要这个参数，如果需要，请底座支持一下"
+  },
+  {
+   "author": "ibforu",
+   "is_author": false,
+   "created_at": "2024-11-08 17:23",
+   "body": " [@xiaogang](https://gitcode.com/xiaogang)   \n 可以暂时去掉 since 这个参数，更新下 OpenAPI 文档  \n 后面如果需要，再转需求"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2024-11-08 17:11",
+   "body": " [@gitcode-xxm](https://gitcode.com/gitcode-xxm) 底座暂不支持该参数"
+  }
+ ]
+}

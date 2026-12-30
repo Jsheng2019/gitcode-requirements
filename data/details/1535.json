@@ -1,0 +1,28 @@
+{
+ "number": 1535,
+ "issue_updated_at": "2026-12-23 12:43",
+ "comment_count": 3,
+ "body": "### 描述\n\n## 社区仓库使用社区LFS服务，社区开发者fork仓库在不感知 LFS 开关时，修改了LFS文件，推送会报错\n- fork 仓库设置中 LFS 开关\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/5ae531c7-0a24-444e-8676-c44f04d08d11/image.png 'image.png')\n- git push 报错\n![a60bef0f75b9259668b29c3f90327c5.png](https://raw.gitcode.com/user-images/assets/3941451/4026df27-55da-497a-aa00-1b44d301b3ff/a60bef0f75b9259668b29c3f90327c5.png 'a60bef0f75b9259668b29c3f90327c5.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-01-16 09:29",
+   "body": "已上线"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-01-12 14:14",
+   "body": "内部收录：https://zouwu.gitcode.com/requirements/requirement/detail/3294\n计划先临时处理fork仓将自定义LFS存储源的设置带过来，提示信息依赖底座"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2025-12-29 10:08",
+   "body": "先优化提示信息，提示用户开启设置\n通过接口开启lfs功能长期演进"
+  }
+ ]
+}

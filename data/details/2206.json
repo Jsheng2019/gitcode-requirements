@@ -1,0 +1,28 @@
+{
+ "number": 2206,
+ "issue_updated_at": "2026-12-30 14:04",
+ "comment_count": 3,
+ "body": "### 描述\n\n#### 功能名称\n仓库新建时支持自动新建workflows流水线配置文件\n\n#### 功能描述\n昇腾产业仓库较多，部分仓库workflow文件高度归一，希望能够在仓库新建时自动创建workflows流水线配置文件，其中workflow模板、名称、内容支持自定义\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/0bf18296-366a-490d-8435-f6c4702ffac2/image.png 'image.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-12-30 14:04",
+   "body": "可使用模版仓库功能，创建一个只有 ci 文件的仓库，然后设置为模板仓库，再次创建仓库时可直接选择模版仓库创建，新项目将包含模板项目中的所有文件和一个初始化提交（Initial commit），不会包含历史提交记录。\n1、设置模板项目：在“项目设置-基础设置”中勾选“模板项目”选项，便于在后续新建项目时提供模板项目的选择。\n![image.png](https://raw.atomgit.com/user-images/assets/3941451/11e8e52c-2965-46ed-85fa-739bf874fce4/image.png 'image.png')\n2、使用模板项目：在新建项目时，选择已勾选的模板项目进行快速初始化。\n![image.png](https://raw.atomgit.com/user-images/assets/3941451/471af456-5778-47f0-a301-18221bf3c7e9/image.png 'image.png')"
+  },
+  {
+   "author": "liujinsheng7",
+   "is_author": true,
+   "created_at": "2026-12-30 11:12",
+   "body": "正式仓库中不允许push，管理员负责创建仓库，但不负责配置CI相关文件\n\n因此对于专门进行CI工作的同事来讲，希望仓库创建时就有预制好workflow文件，可直接使用"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-12-28 20:33",
+   "body": "没太get到这个点，既然新建的workflow文件需要对名称、内容都自定义，那就意味着这个会需要在仓库内去修改它，既然在仓库内修改它，那直接在仓库push新建即可。\n而「仓库workflow文件高度归一」应该考虑的是将这些「高度归一」的workflow文件放在一个特定仓库中，然后其他仓库可以通过跨仓引用workflow的方式实现可服用工作流。\n\n**所以请问是在什么场景下需要在新建页面时，就将这个配置workflow文件的动作前置过来呢？**\n\n\n这里解释一下新建页面各组件功能的设计思路：\n- README文件：帮助新用户了解开源社区的使用场景，对项目介绍通常是用README，所以可以选择默认初始化README文件\n- .gitignore和LICENSE文件：能够抽象为公共模版的文件，且具备一定程度的广泛认同性（能作为模版的），将该文件前置到新建仓库时选择创建，避免用户额外寻找这些文件再push"
+  }
+ ]
+}

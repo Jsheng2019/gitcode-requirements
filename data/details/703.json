@@ -1,0 +1,52 @@
+{
+ "number": 703,
+ "issue_updated_at": "2026-12-23 15:59",
+ "comment_count": 7,
+ "body": "### 描述\n\n[openGauss迁移问题反馈][需求]（冯超、王晓亮）看板API",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-05-14 15:06",
+   "body": "![image.png](https://raw.gitcode.com/user-images/assets/3941451/9c5e3386-6be5-4314-bc58-1af555e7a921/image.png 'image.png')\n已验证，PR、issue详情只返回了有自定义字段的信息"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2025-05-14 14:52",
+   "body": ">issue，PR详情没看到有看板的相关字段返回\n\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/1cb44299-7911-4419-82ec-0bb67e6c74ac/image.png 'image.png')\n仅返回看板有值的自定义字段@wxltrulli "
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-05-13 16:41",
+   "body": "issue，PR详情没看到有看板的相关字段返回"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-05-13 16:25",
+   "body": "![image.png](https://raw.gitcode.com/user-images/assets/3941451/4aa9199d-2d69-4f02-9980-f81552eb0a3e/image.png 'image.png')已验证\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/03cda81b-eec3-4b28-a70a-28ff8cbc6b18/image.png 'image.png')"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-05-12 09:36",
+   "body": "已上线\n获取组织看板列表的 OpenAPI（GET）\n\n\n\n获取单个看板详情的 OpenAPI（GET)\n\n\n\n看板关联 issue、pr 的 OpenAPI（POST）\n\n\n\n更新 issue、pr 关联看板的 OpenAPI（PUT)\n\n\n\n看板删除已关联 issue、pr 的 OpenAPI，支持批量（DELETE）\n\n\n\nissue、pr 详情中返回关联看板详情的数据，只返回已设置了内容的自定义字段数据（GET）"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-04-30 16:23",
+   "body": "期望5.15"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-04-30 14:19",
+   "body": "内部已录单处理https://zouwu.gitcode.com/requirements/requirement/detail/776"
+  }
+ ]
+}

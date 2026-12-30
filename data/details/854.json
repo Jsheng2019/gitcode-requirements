@@ -1,0 +1,46 @@
+{
+ "number": 854,
+ "issue_updated_at": "2026-12-23 15:00",
+ "comment_count": 6,
+ "body": "## Gitee 上有此功能，openGauss有些客户用的旧版本要做一些定制修改，需要基于tag新建分支\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/56e0b908-7d5a-49a8-b196-751c571264c1/image.png 'image.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "ibforu",
+   "is_author": true,
+   "created_at": "2025-07-15 10:29",
+   "body": "已验收"
+  },
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2025-07-14 21:21",
+   "body": "功能已上线\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/52a31c34-74a4-4dc8-97f5-169dd65736e5/image.png 'image.png')"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-07-08 16:39",
+   "body": "内部需求单\n：https://zouwu.gitcode.com/requirements/requirement/detail/1279\n\n计划本周四上线"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-07-03 20:20",
+   "body": "驺吾1279-细节优化"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-07-02 16:00",
+   "body": "目前在fork仓可以基于对源仓Tag进行创建分支，只是没有像Gitee那样可以去手动选择tag。\nGitCode目前的处理方式是，可以通过在“基于”的分支下拉框中搜索Tag名称来选择到对应tag，如下图\n后续我们会评估当前交互方式，对操作方式进行优化，另外会评估考虑非fork仓的支持\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/6a810f69-3417-4f3d-8a8a-624f54e66338/image.png 'image.png')\n"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-07-02 14:14",
+   "body": "0702沟通关键点：合作伙伴是根据Tag做版本演进的"
+  }
+ ]
+}

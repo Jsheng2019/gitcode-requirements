@@ -1,0 +1,22 @@
+{
+ "number": 745,
+ "issue_updated_at": "2026-12-23 15:57",
+ "comment_count": 2,
+ "body": "希望企业版的issue页面，打开issue的页面也采用看板打开issue的弹窗形式\n\n### 描述\n\nissue页面：\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/9d0c3e2f-154c-4c8e-9d90-14f85b4ae954/image.png 'image.png')\n\n看板的issue打开方式，弹窗：\n\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/262c0862-9638-4bfd-870b-6f2ea445e2b1/image.png 'image.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-05-23 15:01",
+   "body": "[@Hly2700w](https://gitcode.com/Hly2700w) openGauss用户使用场景：先在组织issue页面，维护issue的看板信息，后续便在看板查看管理issue"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-05-22 21:05",
+   "body": "issue列表页查看issue详情采用页面跳转的形式，与GitHub等主流平台的交互一致，符合当前大部分用户操作习惯，暂不考虑调整为看板中点击issue弹窗的形式展现。\n如此需求存在明显痛点，请再细化具体使用场景和需求提出背景，我们看能否有其他方式能够解决用户的问题。"
+  }
+ ]
+}

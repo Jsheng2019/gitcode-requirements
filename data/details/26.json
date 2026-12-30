@@ -1,0 +1,22 @@
+{
+ "number": 26,
+ "issue_updated_at": "2026-12-23 22:02",
+ "comment_count": 2,
+ "body": "## OpenAPI 错误反馈\n\n请填写以下信息，以帮助我们了解问题\n\n### OpenAPI URL 地址\n\napi/v5/repos/{owner}/{repo}/issues/comments/{id}\n\n### 请求方法\n\nGET,DELETE,PATCH\n\n### 需求方来源\n\n计算 OSDT\n\n### 错误描述\n\n|Gitee Developer API名称|Method|URL                                                               |\n|---------------------|------|------------------------------------------------------------------|\n|获取仓库Issue某条评论        |GET   |https://gitee.com/api/v5/repos/{owner}/{repo}/issues/comments/{id}|\n|更新Issue某条评论          |PATCH |https://gitee.com/api/v5/repos/{owner}/{repo}/issues/comments/{id}|\n|删除Issue某条评论          |DELETE|https://gitee.com/api/v5/repos/{owner}/{repo}/issues/comments/{id}|\n\n### 重现步骤\n\n### 预期行为\n\n### 实际行为\n\n### 环境",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "gitcode-xxm",
+   "is_author": true,
+   "created_at": "2024-09-20 14:30",
+   "body": "底座新提供了基于 `note_id` 进行操作的 OpenAPI 接口"
+  },
+  {
+   "author": "gitcode-xxm",
+   "is_author": true,
+   "created_at": "2024-08-19 21:09",
+   "body": "Gitee 的接口没有提供 issue 的  `iid` 入参，建议调整为 GitHub、GitLab 那样的接口"
+  }
+ ]
+}

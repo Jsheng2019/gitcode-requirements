@@ -2,7 +2,7 @@
 (() => {
   "use strict";
 
-  const STATUS_LABELS = { awaiting: "待回复", replied: "已回复", acceptance: "待验收", closed: "已关闭" };
+  const STATUS_LABELS = { awaiting: "待回复", replied: "已回复", acceptance: "待验收", rejected: "已拒绝", closed: "已关闭" };
   const MARK_COLORS = { blue: "蓝", orange: "橙", aqua: "青" };
   const REPO = "Jsheng2019/gitcode-requirements";
   const BRANCH = "main";
@@ -15,6 +15,7 @@
 
   const state = {
     status: "all",
+    label: "",
     query: "",
     sort: "created_at",
     dir: "desc",
@@ -24,9 +25,12 @@
     current: null,
   };
   let data = null;
+  let followedLabels = new Set();
+  const detailCache = new Map();
 
   const byId = (id) => document.getElementById(id);
   const tabsEl = byId("tabs");
+  const labelEl = byId("label");
   const rowsEl = byId("rows");
   const resultEl = byId("result");
   const noticeEl = byId("notice");
@@ -269,9 +273,28 @@
       titleButton.append(dot);
     }
     titleButton.append(el("span", "num", `#${issue.number}`), el("span", "title-text", issue.title));
-    const sub = [STATUS_LABELS[issue.status], issue.type, issue.reply_count ? `${issue.reply_count} 条回复` : null, record && record.label];
+    const sub = [STATUS_LABELS[issue.status], issue.author, issue.reply_count ? `${issue.reply_count} 条回复` : null, record && record.label];
     const titleCell = el("td", "c-title");
     titleCell.append(titleButton, el("span", "row-sub", sub.filter(Boolean).join(" · ")));
+
+    const statusCell = el("td", "c-status");
+    statusCell.append(statusBadge(issue));
+
+    const labelsCell = el("td", "c-labels");
+    const labels = issue.labels
+      .slice()
+      .sort((a, b) => Number(followedLabels.has(b.name.toLowerCase())) - Number(followedLabels.has(a.name.toLowerCase())));
+    for (const label of labels.slice(0, 2)) {
+      const chip = el("button", "label-chip", label.name);
+      chip.type = "button";
+      chip.title = `只看带有“${label.name}”标签的需求`;
+      chip.addEventListener("click", (event) => {
+        event.stopPropagation();
+        setLabelFilter(label.name);
+      });
+      labelsCell.append(chip);
+    }
+    if (labels.length > 2) labelsCell.append(el("span", "more-labels", `+${labels.length - 2}`));
 
     const markCell = el("td", "c-mark");
     if (record) {
@@ -284,15 +307,13 @@
       if (record.note) markCell.append(el("span", "mark-note", record.note));
     }
 
-    const statusCell = el("td", "c-status");
-    statusCell.append(statusBadge(issue));
     row.append(
       statusCell,
       titleCell,
-      el("td", "c-type", issue.type),
+      labelsCell,
+      el("td", "c-author", issue.author),
       el("td", "c-date", issue.created_at.slice(0, 10)),
       el("td", "c-date c-updated", issue.updated_at.slice(0, 10)),
-      el("td", "c-count", String(issue.reply_count)),
       markCell,
     );
     row.addEventListener("click", () => openSheet(issue, row));
@@ -304,11 +325,10 @@
     return [
       issue.number,
       issue.title,
-      issue.summary,
-      issue.body,
       issue.type,
       ...issue.tags,
       ...issue.labels.map((label) => label.name),
+      issue.author,
       STATUS_LABELS[issue.status],
       record ? record.label : "",
       record ? record.note : "",
@@ -323,23 +343,21 @@
     return data.issues
       .filter(
         (issue) =>
-          (state.status === "all" || issue.status === state.status) && (!query || issue.search.includes(query)),
+          (state.status === "all" || issue.status === state.status) &&
+          (!state.label || issue.labels.some((label) => label.name.toLowerCase() === state.label)) &&
+          (!query || issue.search.includes(query)),
       )
-      .sort((a, b) =>
-        state.sort === "reply_count"
-          ? factor * (a.reply_count - b.reply_count)
-          : factor * a[state.sort].localeCompare(b[state.sort]),
-      );
+      .sort((a, b) => factor * a[state.sort].localeCompare(b[state.sort]));
   }
 
   function renderRows() {
     const shown = visibleIssues();
     const query = state.query.trim();
-    const filtered = state.status !== "all" || query !== "";
+    const filtered = state.status !== "all" || state.label !== "" || query !== "";
     rowsEl.replaceChildren(...shown.map(buildRow));
     tableEl.hidden = shown.length === 0;
     noticeEl.hidden = shown.length !== 0;
-    if (!shown.length) noticeEl.textContent = query ? `没有找到与“${query}”匹配的需求` : "这个状态下暂无需求";
+    if (!shown.length) noticeEl.textContent = query ? `没有找到与“${query}”匹配的需求` : "没有符合筛选条件的需求";
     if (state.current) {
       rowsEl.querySelector(`.row[data-number="${state.current.number}"]`)?.classList.add("is-selected");
     }
@@ -370,9 +388,9 @@
   }
 
   function clearFilters() {
-    state.status = "all";
-    state.query = "";
+    Object.assign(state, { status: "all", label: "", query: "" });
     byId("search").value = "";
+    labelEl.value = "";
     syncTabs();
     renderRows();
   }
@@ -402,6 +420,39 @@
     syncTabs();
   }
 
+  // The labels the page follows come first in the list; the rest follow by how often they occur.
+  // Labels that differ only in case (CANN and cann) are one choice, named after their more common spelling.
+  function buildLabelOptions() {
+    const spellings = new Map();
+    const totals = new Map();
+    for (const issue of data.issues) {
+      for (const label of issue.labels) {
+        const key = label.name.toLowerCase();
+        spellings.set(label.name, (spellings.get(label.name) || 0) + 1);
+        totals.set(key, (totals.get(key) || 0) + 1);
+      }
+    }
+    const keys = [...totals.keys()].sort(
+      (a, b) =>
+        Number(followedLabels.has(b)) - Number(followedLabels.has(a)) ||
+        totals.get(b) - totals.get(a),
+    );
+    const shown = (key) =>
+      [...spellings.keys()]
+        .filter((name) => name.toLowerCase() === key)
+        .sort((a, b) => spellings.get(b) - spellings.get(a))[0];
+    labelEl.replaceChildren(
+      new Option("全部标签", ""),
+      ...keys.map((key) => new Option(`${shown(key)}（${totals.get(key)}）`, key)),
+    );
+  }
+
+  function setLabelFilter(name) {
+    state.label = name.toLowerCase();
+    labelEl.value = state.label;
+    renderRows();
+  }
+
   // Record sheet
 
   function fact(term, value) {
@@ -429,24 +480,32 @@
     return el("h3", "section-title", text);
   }
 
+  function followReason(issue) {
+    const matched = issue.labels.map((label) => label.name).filter((name) => followedLabels.has(name.toLowerCase()));
+    const reasons = [];
+    for (const reason of issue.followed_by) {
+      if (reason === "author") reasons.push(`提交人 ${issue.author}`);
+      if (reason === "label") reasons.push(`标签 ${matched.join("、")}`);
+      if (reason === "keyword") reasons.push(`标题含${data.follow.keywords.map((word) => `“${word}”`).join("、")}`);
+    }
+    return reasons.join("；");
+  }
+
   function buildFacts(issue) {
     const facts = el("dl", "facts");
-    facts.append(fact("提交时间", issue.created_at || ""), fact("最近更新", issue.updated_at || ""));
+    facts.append(fact("提交人", issue.author), fact("提交时间", issue.created_at || ""), fact("最近更新", issue.updated_at || ""));
     if (issue.closed_at) facts.append(fact("关闭时间", issue.closed_at));
-    facts.append(fact("优先级", issue.priority || "未填写"), fact("标签", labelChips(issue.labels)));
-    if (issue.internal_record) {
-      const link = el("a", "", "查看内部记录");
-      link.href = issue.internal_record;
-      link.target = "_blank";
-      link.rel = "noopener noreferrer";
-      facts.append(fact("内部记录", link));
-    }
+    facts.append(
+      fact("回复", issue.reply_count ? `${issue.reply_count} 条` : "暂无"),
+      fact("关注原因", followReason(issue)),
+      fact("标签", labelChips(issue.labels)),
+    );
     return facts;
   }
 
-  function buildReplies(issue) {
+  function buildReplies(comments) {
     const list = el("ol", "replies");
-    for (const comment of issue.comments) {
+    for (const comment of comments) {
       const item = el("li", "reply");
       const head = el("div", "reply-head");
       head.append(el("span", "reply-author", comment.author || "已注销用户"));
@@ -459,17 +518,39 @@
     return list;
   }
 
-  function buildSheetBody(issue) {
-    const body = el("div");
-    const statusLine = el("div", "sheet-status");
-    statusLine.append(statusBadge(issue), el("span", "sheet-kind", [issue.type, ...issue.tags].join(" · ")));
-    const title = el("h2", "sheet-title", issue.title);
-    title.id = "sheet-title";
-    const description = el("div", "md");
-    body.append(statusLine, title, buildFacts(issue), annotationSection(issue), sectionTitle(`${issue.type}描述`), description);
-    renderMarkdown(description, issue.body);
-    if (issue.comments.length) body.append(sectionTitle("回复记录"), buildReplies(issue));
-    sheetBodyEl.replaceChildren(body);
+  // The description and replies of each record are separate files, loaded when its row is opened.
+  function loadDetail(issue) {
+    if (!detailCache.has(issue.number)) {
+      const pending = fetch(`data/details/${issue.number}.json`, { cache: "no-cache" })
+        .then((response) => {
+          if (!response.ok) throw new Error(`HTTP ${response.status}`);
+          return response.json();
+        })
+        .catch((error) => {
+          detailCache.delete(issue.number);
+          throw error;
+        });
+      detailCache.set(issue.number, pending);
+    }
+    return detailCache.get(issue.number);
+  }
+
+  function renderDetail(container, detail, facts, issue) {
+    if (detail.priority) facts.append(fact("优先级", detail.priority));
+    if (detail.internal_record) {
+      const link = el("a", "", "查看内部记录");
+      link.href = detail.internal_record;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      facts.append(fact("内部记录", link));
+    }
+    if (detail.body) {
+      const description = el("div", "md");
+      container.append(sectionTitle(`${issue.type}描述`), description);
+      renderMarkdown(description, detail.body);
+    }
+    if (detail.comments.length) container.append(sectionTitle("回复记录"), buildReplies(detail.comments));
+    clampLongBlocks(container);
   }
 
   function openSheet(issue, row) {
@@ -480,10 +561,32 @@
     state.current = issue;
     byId("sheet-number").textContent = `#${issue.number}`;
     byId("sheet-link").href = issue.url;
-    buildSheetBody(issue);
+
+    const body = el("div");
+    const statusLine = el("div", "sheet-status");
+    statusLine.append(statusBadge(issue), el("span", "sheet-kind", [issue.type, ...issue.tags].join(" · ")));
+    const title = el("h2", "sheet-title", issue.title);
+    title.id = "sheet-title";
+    const facts = buildFacts(issue);
+    const details = el("div", "sheet-details");
+    const loading = el("p", "hint", "正在加载描述和回复…");
+    details.append(loading);
+    body.append(statusLine, title, facts, annotationSection(issue), details);
+    sheetBodyEl.replaceChildren(body);
     if (!sheetEl.open) sheetEl.showModal();
     sheetEl.focus({ preventScroll: true });
-    clampLongBlocks(sheetBodyEl);
+
+    loadDetail(issue).then(
+      (detail) => {
+        if (state.current !== issue) return;
+        loading.remove();
+        renderDetail(details, detail, facts, issue);
+      },
+      () => {
+        if (state.current !== issue) return;
+        loading.textContent = "描述和回复加载失败，请刷新页面重试，或到 GitCode 上查看。";
+      },
+    );
   }
 
   // Annotation editing
@@ -703,12 +806,16 @@
     repo.href = data.repo_url;
     repo.target = "_blank";
     repo.rel = "noopener noreferrer";
+    const followed = data.follow;
+    const quoted = followed.keywords.map((word) => `“${word}”`).join("、");
     byId("lede").replaceChildren(
-      document.createTextNode(`${data.author} 提交到 GitCode 仓库 `),
+      document.createTextNode("关注 "),
       repo,
-      document.createTextNode(` 的需求与问题，共 ${data.issues.length} 条。`),
+      document.createTextNode(
+        ` 中提交人为 ${followed.authors.join("、")}、带有 ${followed.labels.join("、")} 标签，或标题含 ${quoted} 的需求与问题。`,
+      ),
     );
-    byId("stamp").textContent = `数据导出于 ${data.generated_at}（北京时间）`;
+    byId("stamp").textContent = `共 ${data.issues.length} 条，数据导出于 ${data.generated_at}（北京时间）`;
   }
 
   async function main() {
@@ -721,16 +828,19 @@
       byId("lede").textContent = "需求数据未能加载。";
       return;
     }
+    followedLabels = new Set(data.follow.labels.map((name) => name.toLowerCase()));
     const refresh = () => {
       for (const issue of data.issues) issue.search = searchText(issue);
       renderRows();
     };
     renderHead();
     buildTabs();
+    buildLabelOptions();
     byId("search").addEventListener("input", (event) => {
       state.query = event.target.value;
       refresh();
     });
+    labelEl.addEventListener("change", (event) => setLabelFilter(event.target.value));
     for (const button of document.querySelectorAll(".sort")) button.addEventListener("click", () => applySort(button.dataset.key));
     byId("sheet-close").addEventListener("click", () => sheetEl.close());
     sheetEl.addEventListener("click", (event) => {

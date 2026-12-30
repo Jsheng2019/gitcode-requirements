@@ -1,0 +1,70 @@
+{
+ "number": 219,
+ "issue_updated_at": "2026-12-23 18:57",
+ "comment_count": 10,
+ "body": "## OpenAPI 错误反馈\n\n1、加上入参created_at之后，接口报错500\n\n### OpenAPI URL 地址\n\nv5\n\n### 请求方法\n\nGET\n\n### 需求方来源\n\n计算 OSDT\n\n### 错误描述\n\n获取仓库所有 issues，该接口加上入参created_at之后，接口报错500\n\n### 重现步骤\n\n请求入参如图\n![image.png](https://cdn-img.gitcode.com/ed/ad/e1da0830d391998c73aad76824e3476555bd6aeb9725baf530b8d629ee3bd836.png 'image.png')\n\n### 预期行为\n\n正确查询到指定created_at时间范围内的issue\n\n### 实际行为\n\n入参加了created_at之后，接口报500\n![image.png](https://cdn-img.gitcode.com/fc/aa/1f4558c30a2a05e357107906dd030d65ed4203b2e87320adf51ecf0e3a240e3b.png 'image.png')\n\n2、入参milestone无效\n构造入参如下\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/f903542d-f0b2-404e-bd8b-f0d0c6464feb/image.png 'image.png')\n\n查询结果为空",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2024-11-22 11:48",
+   "body": "已验证since、milestone、created_at"
+  },
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2024-11-21 17:40",
+   "body": "时间过滤已支持到时分秒，支持格式：2024-11-10T08:10:30.000+08:00（注意+号要url编码为%2B）\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/2e2606a9-24ed-49e8-b07a-f4ab4b2a5407/image.png 'image.png')"
+  },
+  {
+   "author": "zhanshixu",
+   "is_author": false,
+   "created_at": "2024-11-20 14:31",
+   "body": "建议统一这个格式：\n\n2024-11-10T08:10:30.000+08:00（注意+号要url编码为%2B）\n\nyyyy-MM-dd'T'HH:mm:ss.SSSXXX\n\nJava代码\n`\npublic class Main {\n    public static void main(String[] args) throws ParseException {\n        SimpleDateFormat simpleDateFormat = new SimpleDateFormat(\"yyyy-MM-dd'T'HH:mm:ss.SSSXXX\");\n        System.out.println(simpleDateFormat.format(new Date()));\n        System.out.println(simpleDateFormat.parse(\"2024-11-10T08:10:30.000+08:00\"));\n    }\n}\n`"
+  },
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2024-11-15 15:29",
+   "body": "预发created_at、since、milestone 已生效，但是时间过滤只支持到日期，无法精确到时分，入参格式为：YYYY-MM-DDTHH:MM:SS\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/2a2076e1-a42b-4180-a47d-cd208e5f37ca/image.png 'image.png')\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/967b4784-9be0-42d0-98df-58ad5113df53/image.png 'image.png')\n"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2024-11-15 10:25",
+   "body": "测服修复since失效问题，修复created_at失败问题，里程碑传入名称验证成功"
+  },
+  {
+   "author": "zhanshixu",
+   "is_author": false,
+   "created_at": "2024-11-08 18:19",
+   "body": "get /api/v4/projects/{project_id}/issues\n\n1、created_at——>created_after、created_before\n2、milestone——>应该传入名称\n3、since——>updated_after"
+  },
+  {
+   "author": "dengmengmian",
+   "is_author": false,
+   "created_at": "2024-11-08 18:10",
+   "body": "1. created_at 参数问题\n1. milestone 参数问题\n1. since 参数"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2024-11-08 17:32",
+   "body": "这个接口since参数底座不支持，请跟客户确认一下，是否需要这个参数，如果需要，请底座支持一下"
+  },
+  {
+   "author": "dengmengmian",
+   "is_author": false,
+   "created_at": "2024-11-08 17:26",
+   "body": "https://codearts-openapi.gitcode.net/api/v4/projects/xiaogang_test%2ftest222/reviews?noteable_type=Issue&start_date=2024-04-13 09:00:00\n\n/Users/mengmian/Library/Containers/com.tencent.WeWorkMac/Data/Documents/Profiles/D4C56325B28DFAB771EDBE498645B40B/Caches/Images/2024-11/42af9e6e5f68aef7e3532c8aaeaae77f_HD/企业微信截图_e167d3ed-553b-4852-9824-d0557632c380.png![企业微信截图_e167d3ed-553b-4852-9824-d0557632c380.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/6e48e38e-addc-43fa-8b35-c9bf072b4980/企业微信截图_e167d3ed-553b-4852-9824-d0557632c380.png '企业微信截图_e167d3ed-553b-4852-9824-d0557632c380.png')"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2024-11-07 14:19",
+   "body": "3、入参传入since，也无效"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "number": 1827,
+ "issue_updated_at": "2026-12-23 11:42",
+ "comment_count": 1,
+ "body": "### 描述\n\nCANN社区需要了解“算子开发环境开箱即用环境获取时间”，CANN社区会通过仓库中的“云开发”进入体验，需要获取环境的准备时间，用来运营评估开发者体验\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/71b949f7-8b29-445d-a2f3-f59c11bd044b/image.png 'image.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-05-11 16:45",
+   "body": "确认是确认云开发内部如图所示的从「链接」到「已打开」的时间，已协助拉齐华为云开发者空间(崔丹丹)内部沟通\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/87c3d150-17ad-463c-9279-486806b4e100/image.png 'image.png')"
+  }
+ ]
+}

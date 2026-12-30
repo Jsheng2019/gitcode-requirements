@@ -1,0 +1,52 @@
+{
+ "number": 594,
+ "issue_updated_at": "2026-12-23 16:04",
+ "comment_count": 7,
+ "body": "### 描述",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-06-27 14:38",
+   "body": "代码检视意见已上线"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-06-13 10:23",
+   "body": "预计619版本上线"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-06-05 19:42",
+   "body": "【检视意见评论的快速跳转和快速查阅】基本满足用户情况"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-06-05 19:12",
+   "body": ">>可以描述一下使用的场景么？\n>\n>[@gitcode-xxm](https://gitcode.com/gitcode-xxm) \n>流水线太多，容易把关键评论淹没掉\n\n请问关键评论通常是指普通评论还是针对代码的检视意见评论？\n因为我们已经有计划做代码检视意见评论的快速跳转了，后续能够支持到检视意见评论的快速跳转和快速查阅。\n如果你们的“关键评论”通常是针对代码而言的，那么届时应该可以解决你们的问题。\n"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-06-05 15:42",
+   "body": "待分析"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-03-04 09:24",
+   "body": ">可以描述一下使用的场景么？\n\n[@gitcode-xxm](https://gitcode.com/gitcode-xxm) \n流水线太多，容易把关键评论淹没掉"
+  },
+  {
+   "author": "gitcode-xxm",
+   "is_author": false,
+   "created_at": "2025-03-03 17:56",
+   "body": "可以描述一下使用的场景么？"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "number": 200,
+ "issue_updated_at": "2026-12-23 19:52",
+ "comment_count": 7,
+ "body": "### 描述\n\n### PR 添加评论，文字换行\n![image.png](https://cdn-img.gitcode.com/eb/fc/e431bf8cd2be80e925ad00c9863dfa89efec9fa5603e49db9b2621663f0ff76f.png 'image.png')\n\n### 提交评论后，显示的评论不换行\n![image.png](https://cdn-img.gitcode.com/ae/ea/a2023e95ea11828b34ddb8c607b7842171012885eded29394abfde115c936b65.png 'image.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "ibforu",
+   "is_author": true,
+   "created_at": "2024-11-22 15:12",
+   "body": "验收完毕"
+  },
+  {
+   "author": "ibforu",
+   "is_author": true,
+   "created_at": "2024-11-22 15:11",
+   "body": "111111\n22222\n\n33333\n\n\n444444\n\n\n\n55555555"
+  },
+  {
+   "author": "ibforu",
+   "is_author": true,
+   "created_at": "2024-11-22 15:10",
+   "body": ">1231321\n2313123"
+  },
+  {
+   "author": "gitcode-xxm",
+   "is_author": false,
+   "created_at": "2024-11-19 01:08",
+   "body": "评论换行的问题已经优化\n可以再看一下"
+  },
+  {
+   "author": "gitcode-xxm",
+   "is_author": false,
+   "created_at": "2024-11-01 17:11",
+   "body": " [@kentzhu](https://gitcode.com/kentzhu)   朱凯，这个问题，关注一下"
+  },
+  {
+   "author": "ibforu",
+   "is_author": true,
+   "created_at": "2024-11-01 15:45",
+   "body": " [@gitcode-xxm](https://gitcode.com/gitcode-xxm)    \n 标准 markdown 语法中提到了【在一行的末尾添加两个或多个空格，然后按回车键,即可创建一个换行】、同时在输入框中【空一行】都可以达到换行的效果\n \n ### 从用户体验上来讲\n - 在一行的末尾添加两个或多个空格，不应该用户来加，这很影响使用体验，这要求所有用户都要知晓 markdown 的规则，这不现实\n - 输入框中【空一行】，会造成歧义，用户原本的意图是要空一行的，但是要空两行出来，如果要加的文本内容比较多，空一行代表换行、空二行代表换行加空一行。这太影响使用了\n \n ### 现在想空一行\n - 输入框里无论空几行，显示的评论都不会空行"
+  },
+  {
+   "author": "gitcode-xxm",
+   "is_author": false,
+   "created_at": "2024-10-31 21:55",
+   "body": "目前， GitCode 支持的是 标准的 markdown 语法，一些兼容性存在问题，如果要换行的话，请参考标准的 markdown 换行语法，中间空一行，如下：\n\n\n```markdown\n这是一行文字\n\n换一行123\n\n再换一行\n```"
+  }
+ ]
+}

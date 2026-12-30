@@ -1,0 +1,52 @@
+{
+ "number": 1886,
+ "issue_updated_at": "2026-12-23 11:40",
+ "comment_count": 7,
+ "body": "### 描述\n\n部分仓命令触发AI检视还是一直失败，之前说的增加了容错机制，当模型失败时切换备用模型并没有生效\nhttps://gitcode.com/Ascend/ModelZoo-PyTorch/pull/7553\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/d545fa8b-3bef-49dc-8fc8-785243bdfce9/image.png 'image.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-06-22 14:01",
+   "body": "已正常开启，待验收"
+  },
+  {
+   "author": "maocongcong",
+   "is_author": true,
+   "created_at": "2026-06-15 20:19",
+   "body": "https://gitcode.com/Ascend/ModelZoo-PyTorch/pull/7592"
+  },
+  {
+   "author": "maocongcong",
+   "is_author": true,
+   "created_at": "2026-06-15 20:18",
+   "body": "问题目前看还在，ai review触发还是无响应：Canary-1B推理适配"
+  },
+  {
+   "author": "maocongcong",
+   "is_author": true,
+   "created_at": "2026-06-08 16:14",
+   "body": ">已上线，待验收\n\n[@lvyiming01](https://gitcode.com/lvyiming01) \n\n问题目前看还在，ai review触发还是无响应：Canary-1B推理适配"
+  },
+  {
+   "author": "maocongcong",
+   "is_author": true,
+   "created_at": "2026-06-01 10:41",
+   "body": ">已上线，待验收\n\n[@lvyiming01](https://gitcode.com/lvyiming01) \n\n问题目前看还在，ai review触发还是无响应：https://gitcode.com/Ascend/ModelZoo-PyTorch/pull/7592"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-05-29 16:37",
+   "body": "已上线，待验收"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-05-26 14:01",
+   "body": "问题原因：Ascend/ModelZoo-PyTorch 这个仓库太大，拉取超时\n解决办法：对拉取进行优化，针对大仓库做预热，提前拉取，预计周四上线"
+  }
+ ]
+}

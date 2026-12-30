@@ -1,0 +1,40 @@
+{
+ "number": 1088,
+ "issue_updated_at": "2026-12-23 13:54",
+ "comment_count": 5,
+ "body": "### 描述\n\n![1757380208808.png](https://raw.gitcode.com/user-images/assets/3941451/0a7b4e92-55b6-4d05-8182-a0f204e2883b/1757380208808.png '1757380208808.png')\n此处修改并保存报错： 服务器开了一个小差",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2025-09-25 20:37",
+   "body": "已上线修复"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2025-09-23 11:29",
+   "body": "已经定位"
+  },
+  {
+   "author": "ShaoqiangLiu",
+   "is_author": false,
+   "created_at": "2025-09-22 17:22",
+   "body": "[@xiaogang_o](https://gitcode.com/xiaogang_o) "
+  },
+  {
+   "author": "yao-xiaobai",
+   "is_author": true,
+   "created_at": "2025-09-22 17:19",
+   "body": "![1758532901434.png](https://raw.gitcode.com/user-images/assets/3941451/9245e1ce-80bd-4a2c-9d87-1d8210b3a514/1758532901434.png '1758532901434.png')\n003d911186be85a98923f2ebf58bcf36"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2025-09-09 10:18",
+   "body": "未能复现，麻烦提供一下trace-id"
+  }
+ ]
+}

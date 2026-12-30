@@ -1,0 +1,22 @@
+{
+ "number": 2028,
+ "issue_updated_at": "2026-12-23 10:28",
+ "comment_count": 2,
+ "body": "预期：系统变量 ATOMGIT_REPOSITORY_OWNER 注入 Runner。现象：ATOMGIT_REPOSITORY_OWNER为空\n\n- 链接：https://gitcode.com/ComputingActionTest/bingo/actions/runs/47d694ffa57146a982c45c64969b4736/job/0bb282d6dbca4de79868a3ca80fbd102\n- 优先级：P2\n- 类型：功能\n- 状态：\n- 影响：业务影响无，暂不涉及",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-07-31 14:12",
+   "body": "## 修改点 1：删除 ATOMGIT_REPOSITORY_OWNER 相关描述\n\n### 记录时间\n\n2026-07-31\n\n### 修改原因\n\nGitCode 当前暂不支持 `ATOMGIT_REPOSITORY_OWNER` 字段，需要先在帮助文档中移除该字段的相关描述。后续字段支持后，帮助文档再恢复内容补齐。\n\n### 涉及文件及位置（共 2 个文件、2 处）\n\n#### 1. `08-语法与配置参考/04-变量.md`（1 处）\n\n| 行号 | 类型 | 内容 | 处理方式 |\n|:----:|:----:|------|:--------:|\n| 91 | 系统变量表 | `\\| \\`ATOMGIT_REPOSITORY_OWNER\\` \\| 仓库所属组织 \\| \\`myorg\\` \\|` | 删除该行 |\n\n#### 2. `08-语法与配置参考/02-上下文.md`（1 处）\n\n| 行号 | 类型 | 内容 | 处理方式 |\n|:----:|:----:|------|:--------:|\n| 39 | 上下文属性表 | `\\| \\`atomgit.repository_owner\\` \\| string \\| 仓库所属组织/用户名 \\|` | 删除该行 |\n\n### 删除原则\n\n- 只删除 `ATOMGIT_REPOSITORY_OWNER`（系统变量）和 `atomgit.repository_owner`（上下文属性）两处\n- 其他类似字段（如 `ATOMGIT_REPOSITORY`、`atomgit.repository`）保持不变\n- 删除后保持表格结构完整\n\n### 状态\n\n⏳ 待执行"
+  },
+  {
+   "author": "xx_hao",
+   "is_author": false,
+   "created_at": "2026-07-31 10:28",
+   "body": "暂未支持，同步修正文档。后续根据用户诉求同步支持"
+  }
+ ]
+}

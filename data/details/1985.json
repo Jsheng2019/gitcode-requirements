@@ -1,0 +1,16 @@
+{
+ "number": 1985,
+ "issue_updated_at": "2026-12-23 10:29",
+ "comment_count": 1,
+ "body": "### 描述\n\n仓库管理员配置了自动AI检视和总结，但是PR创建的时候没有自动触发\n仓库：https://gitcode.com/kunpengcompute/velinux-kernel\nPR：https://gitcode.com/kunpengcompute/velinux-kernel/pull/30\nhttps://gitcode.com/kunpengcompute/anolis-cloud-kernel/pull/77",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-07-10 13:26",
+   "body": "已解决，待验收"
+  }
+ ]
+}

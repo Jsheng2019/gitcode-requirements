@@ -1,0 +1,16 @@
+{
+ "number": 1776,
+ "issue_updated_at": "2026-12-23 11:45",
+ "comment_count": 1,
+ "body": "### 描述\n\ngithub上可以直接通过@一下，直接进行代码检视，希望gitcode也能够看齐github的能力",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-04-21 10:04",
+   "body": "你说的是 @一下，进行AI代码检视的能力对吗？\n目前gitcode刚上线了AI代码检视的功能，也可以通过@一下进行代码检视，目前支持4条命令\n| 命令 | 说明 | 使用场景 |\n|------|------|---------|\n| `/ai review` | 立即对当前合并请求重新进行一次完整审查（刷新评论） | 需要重新检视、或自动检视未触发时手动触发 |\n| `/ai summary` | 仅生成合并请求摘要，不重新审查 | 快速了解变更范围，不需要完整检视 |\n| `/ai explain` | 对某段代码或评论进行解释 | 不理解 AI 的检视建议，或想了解某段代码的含义 |\n| `/ai help` | 显示所有可用命令 | 忘记命令用法时查看帮助 |\n| `@atomgit-bot` | 在评论中直接提问，AI 会回复 | 针对特定问题与 AI 对话，如\"这个函数有没有并发问题？\" |\n\n对标GitHub的Gemini Code Assist：https://github.com/marketplace/gemini-code-assist\n详见：https://gitcode.com/gitcode-dev/euler-api-list/discussions/6"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "number": 805,
+ "issue_updated_at": "2026-12-23 15:54",
+ "comment_count": 5,
+ "body": "### 描述",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2025-09-11 22:24",
+   "body": "需求已上线\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/5cdb34d6-a2b5-4581-a129-f1eac3c80e70/image.png 'image.png')\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/4bd65e9c-16d0-461e-acf4-f30a50bb4647/image.png 'image.png')\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/01660e7d-3188-4575-9e81-b1bae43fef3b/image.png 'image.png')"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-06-26 10:01",
+   "body": "https://zouwu.gitcode.com/requirements/requirement/detail/1101"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-06-25 19:22",
+   "body": "驺吾1101依赖底座"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": false,
+   "created_at": "2025-06-20 14:14",
+   "body": ">如图所示，目前因为添加角色时，可以对该角色选择成员来源，如果是选择了从企业自动继承，则会在项目下出现该企业的自定义角色（目前无论项目是独立模式还是继承模式都会存在）\n>后续计划在此处增加选项，用以区分如果项目是独立模式时，是否需要从企业继承该角色\n>上述场景应该能够满足本issue中提及的需求，请确认\n>![image.png](https://raw.gitcode.com/user-images/assets/3941451/106b8a96-2394-4764-a2a2-313990dd4a5e/image.png 'image.png')\n\n满足需求"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-06-20 13:47",
+   "body": "如图所示，目前因为添加角色时，可以对该角色选择成员来源，如果是选择了从企业自动继承，则会在项目下出现该企业的自定义角色（目前无论项目是独立模式还是继承模式都会存在）\n后续计划在此处增加选项，用以区分如果项目是独立模式时，是否需要从企业继承该角色\n上述场景应该能够满足本issue中提及的需求，请确认\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/106b8a96-2394-4764-a2a2-313990dd4a5e/image.png 'image.png')"
+  }
+ ]
+}

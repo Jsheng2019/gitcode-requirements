@@ -1,0 +1,34 @@
+{
+ "number": 1501,
+ "issue_updated_at": "2026-12-23 12:44",
+ "comment_count": 4,
+ "body": "### 描述\n\n用户具有审查人权限，但是页面显示无权限\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/304f0bb0-d8e6-458a-ba0f-cbad892aa17d/image.png 'image.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": true,
+   "created_at": "2026-05-19 10:56",
+   "body": "已上线，待验收"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-12-23 21:19",
+   "body": "内部录单：https://zouwu.gitcode.com/requirements/requirement/detail/3148"
+  },
+  {
+   "author": "yuzhewang",
+   "is_author": false,
+   "created_at": "2025-12-23 16:47",
+   "body": "https://gitcode.com/cann/asc-devkit-dev/pull/1171\n问题：\n目前判断有无权限，是前端用已配置的人是否在仓库审查人列表中，但是仓库审查人列表只会查一次，返回100条，上面无权限的人在100条之后，所以展示成了无权限\n临时解决办法：\n仓库审查人列表多查几页，最多返回500条数据\n\n后续解决办法：\n方法1.底座在PR审查人、测试人列表中返回已配置的用户是否还有审查权限\n     获取合并请求审批者列表\n    @GetMapping(\"/api/v1/internal/projects/{project_id}/merge_requests/{merge_request_iid}/approval_approvers\")\n     获取合并请求测试者列表\n    @GetMapping(\"/api/v1/internal/projects/{project_id}/merge_requests/{merge_request_iid}/approval_testers\")\n方法2.获取审查人列表支持传入用户id列表批量过滤，过滤不出来的我们就可以判断为无权限\n     获取项目内有权限作为检视人、审核人、测试人的人员列表\n    @GetMapping(\"/api/v4/projects/{project_id}/merge_requests/approval_user\")\n方法3.底座评估是否有更好的解决办法"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": true,
+   "created_at": "2025-12-23 16:23",
+   "body": "已确定处理方案，稍后补充评论"
+  }
+ ]
+}

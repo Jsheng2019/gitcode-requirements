@@ -1,0 +1,58 @@
+{
+ "number": 182,
+ "issue_updated_at": "2026-12-23 19:53",
+ "comment_count": 8,
+ "body": "### 描述\n\n使用gitee \"发送私信给指定用户\" 接口，gitcode未找到私信功能，参考如下文档：\n\n[https://gitee.com/api/v5/swagger#/postV5NotificationsMessages](https://gitee.com/api/v5/swagger#/postV5NotificationsMessages)",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "ibforu",
+   "is_author": false,
+   "created_at": "2024-11-21 20:31",
+   "body": "使用其他接口实现相似的功能"
+  },
+  {
+   "author": "ShaoqiangLiu",
+   "is_author": false,
+   "created_at": "2024-11-21 19:24",
+   "body": "解决方案：调私信的接口在GitCode调整为PR评论方式（与OH保持一致的方式）\n示例  --熊佳牧https://gitee.com/openharmony/docs/pulls/61303\n与业务沟通给出初步结果  --冯超（已沟通，可接受）\n\n沟通结论：欧拉工具适配，此问题单可关闭\n"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2024-11-06 14:15",
+   "body": "好的，我们预研下，先纳入需求池"
+  },
+  {
+   "author": "gitcode-xxm",
+   "is_author": false,
+   "created_at": "2024-11-06 11:51",
+   "body": " [@StevenStark](https://gitcode.com/StevenStark)  这个可以看一下，是否能够在 Oauth 应用里面去提供通知的能力？"
+  },
+  {
+   "author": "ibforu",
+   "is_author": false,
+   "created_at": "2024-11-06 09:15",
+   "body": ">>[@gitcode-xxm](https://gitcode.com/gitcode-xxm) \n>> openEuler 需要这个功能，是否能安排需求？\n>\n>可以介绍一下使用的场景吗？我们看看现有功能中是否有能替代的需求\n\n自研的服务中，对仓库的代码进行安全或开源代码方面的扫描，会把结果通过私信通知到仓库的维护者/开发者"
+  },
+  {
+   "author": "gitcode-xxm",
+   "is_author": false,
+   "created_at": "2024-11-01 17:13",
+   "body": ">[@gitcode-xxm](https://gitcode.com/gitcode-xxm) \n> openEuler 需要这个功能，是否能安排需求？\n\n可以介绍一下使用的场景吗？我们看看现有功能中是否有能替代的需求"
+  },
+  {
+   "author": "ibforu",
+   "is_author": false,
+   "created_at": "2024-11-01 16:34",
+   "body": " [@gitcode-xxm](https://gitcode.com/gitcode-xxm) \n openEuler 需要这个功能，是否能安排需求？"
+  },
+  {
+   "author": "gitcode-xxm",
+   "is_author": false,
+   "created_at": "2024-10-24 11:38",
+   "body": "目前 GitCode 不支持用户之间发私信，该功能暂时不提供~"
+  }
+ ]
+}

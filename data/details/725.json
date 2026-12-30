@@ -1,0 +1,22 @@
+{
+ "number": 725,
+ "issue_updated_at": "2026-12-23 15:58",
+ "comment_count": 2,
+ "body": "### 描述\n\n##  当前值 \"update_reason\": \"mr update\"\n\n##  应该为 \"update_reason\": \"update label\"",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": false,
+   "created_at": "2025-05-19 17:12",
+   "body": "![image.png](https://raw.gitcode.com/user-images/assets/3941451/ddc0975c-ed44-434c-94c8-7a4b22362514/image.png 'image.png')\n已验证\n  \"X-GitCode-Delivery\": \"5_0d2505fc-af87-4e02-b51a-cb28f7774f27\""
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-05-13 16:26",
+   "body": "已知问题，底座在516修复，详见releaseNote [Release Note] - 底座25.5.0.B015版本ChangeLog"
+  }
+ ]
+}

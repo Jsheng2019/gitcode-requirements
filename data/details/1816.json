@@ -1,0 +1,34 @@
+{
+ "number": 1816,
+ "issue_updated_at": "2026-12-23 11:42",
+ "comment_count": 4,
+ "body": "### 描述\n\nhttps://gitcode.com/cann/ge/pull/2479\n\n点击　下一条　意见按钮后\n![图片.png](https://raw.gitcode.com/user-images/assets/3941451/ffe76e71-330d-442f-95ac-9c41176dc475/图片.png '图片.png')\n\n仅仅修改了一行代码，用来测试ａｇｅｎｔ查询流水线\n![图片.png](https://raw.gitcode.com/user-images/assets/3941451/80bbdb3f-897d-4871-b379-9349fe4ce208/图片.png '图片.png')\n\n怀疑的的点：\n使用ａｐｉ提交了两个评论：\ncurl -s -o /dev/null -w \"%{http_code}\" -X POST \\\n  -H \"PRIVATE-TOKEN: $TOKEN\" \\\n  -H \"Content-Type: application/json\" \\\n  \"https://api.gitcode.com/api/v4/projects/${ENCODED_REPO}/merge_requests/${PR_NUMBER}/discussions\" \\\n  -d \"{\\\"body\\\": \\\"${COMMENT}\\\"}\")",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "stevenaw0",
+   "is_author": true,
+   "created_at": "2026-05-07 11:30",
+   "body": "改为V5接口是可以的。"
+  },
+  {
+   "author": "stevenaw0",
+   "is_author": true,
+   "created_at": "2026-05-06 14:28",
+   "body": ">调用的是v4的接口，不是平台的官方接口\n>![image.png](https://raw.gitcode.com/user-images/assets/3941451/0c726991-719d-4fb7-ab12-4d8ae6a0cdfe/image.png 'image.png')\n>提交检视意见可以使用这个接口\n>https://docs.gitcode.com/docs/apis/post-api-v-5-repos-owner-repo-pulls-number-comments\n\n[@lvyiming01](https://gitcode.com/lvyiming01) \n\n实际我是想通过api评论compile触发流水线，不想提交检视意见，也是使用你说的这个接口么\n"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-05-06 10:55",
+   "body": "调用的是v4的接口，不是平台的官方接口\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/0c726991-719d-4fb7-ab12-4d8ae6a0cdfe/image.png 'image.png')\n提交检视意见可以使用这个接口\nhttps://docs.gitcode.com/docs/apis/post-api-v-5-repos-owner-repo-pulls-number-comments"
+  },
+  {
+   "author": "haimbb000",
+   "is_author": false,
+   "created_at": "2026-04-30 17:19",
+   "body": "评审意见\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/2cdb935c-4a42-4067-ba5c-4a577cc9d73f/image.png 'image.png') "
+  }
+ ]
+}

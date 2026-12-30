@@ -1,0 +1,28 @@
+{
+ "number": 860,
+ "issue_updated_at": "2026-12-23 14:59",
+ "comment_count": 3,
+ "body": "## 账号 wxltrulli  组织 openFuyao、Ascend\n\n![f704828adcaaab902cef515023ec110.jpg](https://cdn-img.gitcode.com/de/ea/76dee13ac9033622b165a17660cddcdaefd6063ccf44c678a7b3e2afd11f6b22.jpg 'f704828adcaaab902cef515023ec110.jpg')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "FDH666",
+   "is_author": false,
+   "created_at": "2025-07-29 17:05",
+   "body": "![image.png](https://raw.gitcode.com/user-images/assets/3941451/9ae0d208-94fc-4e03-9613-537054915077/image.png 'image.png')\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/273111e6-3b00-4217-bf77-cd3cc17955a5/image.png 'image.png')\n企业移除成员  我的组织查询无该组织"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-07-02 11:17",
+   "body": "需要底座处理 [@ShaoqiangLiu](https://gitcode.com/ShaoqiangLiu) "
+  },
+  {
+   "author": "yuzhewang",
+   "is_author": false,
+   "created_at": "2025-07-01 16:33",
+   "body": "用户wxltrulli被移出openFuyao组织，但是使用wxltrulli用户身份查询/api/v4/groups/list?all_available=false依然返回了这个组织"
+  }
+ ]
+}

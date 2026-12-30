@@ -1,0 +1,28 @@
+{
+ "number": 1813,
+ "issue_updated_at": "2026-12-23 11:43",
+ "comment_count": 3,
+ "body": "### 描述\n\ngitcode主页的综合排序逻辑有问题；\n\n1、skill的综合排序，前4页，基本都是github镜像。\n\n2、CANN的skill，积极更新的反而<span style=\"color:#e60000;\">排在第四页</span>\n\n这个排序逻辑是啥\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/399a10e0-255a-44d5-b96d-761b54c8b6e2/image.png 'image.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "haimbb000",
+   "is_author": true,
+   "created_at": "2026-05-15 14:24",
+   "body": "[@lvyiming01](https://gitcode.com/lvyiming01)   一明帮忙关闭下该需求"
+  },
+  {
+   "author": "haimbb000",
+   "is_author": true,
+   "created_at": "2026-05-15 14:23",
+   "body": ">我们 check 了一下目前搜索 ES 的逻辑，对于该项目的搜索得分进行了确认，初步反馈如下：\n>\n>目前的重排逻辑：\n>\n>1.项目的star数加权\n>2.空仓降权\n>3.镜像项目加权\n>4.g-star项目加权\n>5.文本相似度\n>6.ugr项目降权\n>7.更新时间加权\n>\n>\n>原因：\n>\n>目前并没有根据g-star组织加权的逻辑，case中的项目并不是g-star项目，是ugr项目，所以被降了权重\n>\n>建议：\n>\n>可以考虑该项目去申请成为 G-Star 项目，申请地址： <https://gitcode.com/g-star/apply>\n\n[@gitcode-xxm](https://gitcode.com/gitcode-xxm) \n\nOK，我知会下相关仓库，该排序规则"
+  },
+  {
+   "author": "gitcode-xxm",
+   "is_author": false,
+   "created_at": "2026-05-08 10:12",
+   "body": "我们 check 了一下目前搜索 ES 的逻辑，对于该项目的搜索得分进行了确认，初步反馈如下：\n\n目前的重排逻辑：\n\n1.项目的star数加权\n2.空仓降权\n3.镜像项目加权\n4.g-star项目加权\n5.文本相似度\n6.ugr项目降权\n7.更新时间加权\n\n\n原因：\n\n目前并没有根据g-star组织加权的逻辑，case中的项目并不是g-star项目，是ugr项目，所以被降了权重\n\n建议：\n\n可以考虑该项目去申请成为 G-Star 项目，申请地址： <https://gitcode.com/g-star/apply>"
+  }
+ ]
+}

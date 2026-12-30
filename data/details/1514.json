@@ -1,0 +1,16 @@
+{
+ "number": 1514,
+ "issue_updated_at": "2026-12-23 12:43",
+ "comment_count": 1,
+ "body": "### 描述\n\n比如在平台上存在一个lvyiming，然后迁移生成了lvyiming1，现在想把所有这种欧拉迁移的账号的对应关系都筛选出来",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "ibforu",
+   "is_author": false,
+   "created_at": "2026-01-19 15:48",
+   "body": "## 经过 openEuler 迁移 guide 页面产生平台双账号 \n- 基于 gitee id 关联查出绑定的 atomgit id，作为基础数据 data1 范围\n- 没绑定手机号的账号\n  - 绑定 Gitee 的账号\n  - 账号ID-1在 data1 范围\n  - 昵称和data1的昵称相同\n"
+  }
+ ]
+}

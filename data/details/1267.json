@@ -1,0 +1,46 @@
+{
+ "number": 1267,
+ "issue_updated_at": "2026-12-23 13:46",
+ "comment_count": 6,
+ "body": "## 获取仓库目录Tree\n- https://docs.gitcode.com/docs/apis/get-api-v-5-repos-owner-repo-git-trees-sha\n- 添加 query 参数：file_path，可以获取子目录的下级目录",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "ibforu",
+   "is_author": true,
+   "created_at": "2025-11-08 14:13",
+   "body": "已验"
+  },
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2025-10-30 20:59",
+   "body": "需求已上线\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/ee89d54f-434e-4d75-b51d-aaa75b04277f/image.png 'image.png')"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-10-23 17:00",
+   "body": "![image.png](https://raw.gitcode.com/user-images/assets/3941451/012c555b-dac8-46f3-bc89-4ece364ea587/image.png 'image.png')"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-10-23 16:50",
+   "body": "1023沟通：仓库目录的名称是具有特殊意义的，用户在获取仓库目录树时，可以指定获取某个目录下的所有目录，可以结合recursive字段区分是获取该path下的目录还是所有子目录"
+  },
+  {
+   "author": "ibforu",
+   "is_author": true,
+   "created_at": "2025-10-23 16:31",
+   "body": "只需要下一层级目录，不需要完整的"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-10-20 19:35",
+   "body": "现在能够获取得到完整的目录树吧，即包括完整的父子树结构\n"
+  }
+ ]
+}

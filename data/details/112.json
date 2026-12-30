@@ -1,0 +1,28 @@
+{
+ "number": 112,
+ "issue_updated_at": "2026-12-23 20:58",
+ "comment_count": 3,
+ "body": "## 新增 OpenAPI 反馈\n\n请提供您对 OpenAPI 的建议或功能请求\n\n### 功能名称\n\n删除Commit评论\n\n### 功能描述\n\nURI: `https://gitee.com/api/v5/repos/{owner}/{repo}/comments/{id}`\n\nMETHOD: `DELETE`\n\n#### Parameters\n\n|Parameter   |Value    |Description                                                                      |Type |Data Type|\n|------------|---------|---------------------------------------------------------------------------------|-----|---------|\n|access_token|         |用户授权码                                                                            |query|string   |\n|owner*      |         |仓库所属空间地址(企业、组织或个人的地址path)                                                        |path |string   |\n|repo*       |         |仓库路径(path)                                                                       |path |string   |\n|id*         |         |评论的ID                                                                            |path |integer  |\n\n### 使用场景\n\n### 优先级\n\n中",
+ "priority": "中",
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "gitcode-xxm",
+   "is_author": true,
+   "created_at": "2024-12-01 20:59",
+   "body": "接口文档： https://docs.gitcode.com/docs/openapi/repos/commit/#5-%e5%88%a0%e9%99%a4commit%e8%af%84%e8%ae%ba"
+  },
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2024-11-08 10:52",
+   "body": "删除commit评论成功\n\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/b246d944-a828-439e-9bcb-2bb366c4189b/image.png 'image.png')"
+  },
+  {
+   "author": "huhe",
+   "is_author": false,
+   "created_at": "2024-10-19 11:45",
+   "body": "![cf3dcd1c47258369db918d26ed8a136.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/d7d63d69-09cf-418b-a1a6-5df879049801/cf3dcd1c47258369db918d26ed8a136.png 'cf3dcd1c47258369db918d26ed8a136.png')按文档中类型删除不了commit底下的评论\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/a2d15848-2991-4c44-9e10-40ecee6fa148/image.png 'image.png')\n"
+  }
+ ]
+}

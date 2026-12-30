@@ -1,0 +1,28 @@
+{
+ "number": 2046,
+ "issue_updated_at": "2026-12-23 10:26",
+ "comment_count": 3,
+ "body": "预期：small runner 写入 49 GB 应成功。现象：写入到约 37.9 GB 时磁盘满，job 以 exit code 1 失败\n\n- 链接：https://gitcode.com/ComputingActionTest/bingo/actions/runs/6212d04153e946af8da8802f3316961d\n- 优先级：P2\n- 类型：功能\n- 状态：\n- 影响：业务影响小，后续使用自定义机器\n\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/4706d198-2392-4b0b-a066-15482e97027a/image.png 'image.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-09-09 09:49",
+   "body": "已上线，待验收"
+  },
+  {
+   "author": "mywaaagh_admin",
+   "is_author": false,
+   "created_at": "2026-08-02 21:15",
+   "body": "官方页面没更新，预期应该 https://docs.gitcode.com/docs/help/home/org_project/pipeline/core-concepts/runner-and-environment/#%E5%AE%98%E6%96%B9%E8%B5%84%E6%BA%90%E6%B1%A0 这里会刷新\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/025b7146-11c2-4446-8c92-ce069e523385/image.png 'image.png')"
+  },
+  {
+   "author": "xx_hao",
+   "is_author": false,
+   "created_at": "2026-07-31 09:57",
+   "body": "官方文档增加对磁盘空间的解释说明，即存在系统占用空间，实际可使用空间不足等"
+  }
+ ]
+}

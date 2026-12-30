@@ -1,0 +1,28 @@
+{
+ "number": 1068,
+ "issue_updated_at": "2026-12-23 14:48",
+ "comment_count": 3,
+ "body": "### 描述\n\ngit log --oneline 命令的时候，希望能和Gitee一样，显示PR信息",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-01-13 15:47",
+   "body": "已上线"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2025-09-03 13:38",
+   "body": "已提需至底座，待排期\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/e0bf91d6-469f-46d0-8bc4-1e5ab213a868/image.png 'image.png')"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-09-01 17:11",
+   "body": "![image.png](https://raw.gitcode.com/user-images/assets/3941451/a79006f1-2455-426b-8b48-7087ea2f7831/image.png 'image.png')"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "number": 1211,
+ "issue_updated_at": "2026-12-23 13:48",
+ "comment_count": 2,
+ "body": "### 描述\n\nGitee能够渲染：\nhttps://gitee.com/ascend/cann-hccl/blob/master/docs/Ring.md\n渲染效果：\n![1758876453487.png](https://raw.gitcode.com/user-images/assets/3941451/05ac9800-c292-43a4-b4ba-798a1a2e1e8e/1758876453487.png '1758876453487.png')\n\nGitcode 渲染不出来：\nhttps://gitcode.com/cann/cann-hccl/blob/master/docs/Ring.md\n渲染效果：\n![1758876471208.png](https://raw.gitcode.com/user-images/assets/3941451/55113491-ab9f-43ab-a161-e592cf7cc4b4/1758876471208.png '1758876471208.png')\n\nFrom: zanyan",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-10-11 12:02",
+   "body": "我们在对markdown标准语法进行排查优化的时候发现，本单中提及的问题根因是 **用户所用的markdown语法不规范** 导致，正确的语法规则中，$符号中间不能存在空格，如果支持这种错误的伪代码写法可能会导致其他问题，所以GitCode侧不对此问题做调整，请用户自行规范语法格式。\n\n\n### 示例\nGitHub案例：https://github.com/Huliangyi/TEST_android123/blob/master/CANN.md\n| 操作          | 写法 | 耗时                                                         |\n| -------------| ------------- | ------------------------------------------------------------ |\n| Scatter  |<span style=\"color:#66b966;\">**正确写法**   </span>   | $(p-1)(\\alpha+\\frac np\\beta)=(p-1)\\alpha+\\frac {p-1}p n\\beta$  |\n| Gather   |<span style=\"color:#e60000;\">**错误写法**</span>      | $ (p-1)(\\alpha+\\frac np\\beta)=(p-1)\\alpha+\\frac {p-1}p n\\beta $     |\n| Broadcast   |<span style=\"color:#66b966;\">**正确写法** </span>  | $(p-1)(\\alpha+n\\beta)=(p-1)\\alpha+ (p-1)n\\beta$    |\n| Reduce   |<span style=\"color:#e60000;\">**错误写法**</span>   | $ (p-1)(\\alpha+n\\beta + n\\gamma)=(p-1)\\alpha+ (p-1)n\\beta +(p-1)n\\gamma$                                        |\n|  ReduceScatter   |<span style=\"color:#66b966;\">**正确写法**</span> |  $(p-1)(\\alpha+\\frac{n}{p}\\beta+\\frac{n}{p}\\gamma)=(p-1)\\alpha+\\frac{p-1}{p}n\\beta+\\frac{p-1}{p}n\\gamma$  |\n|  AllGather   | <span style=\"color:#e60000;\">**错误写法**</span> | $ (p-1)(\\alpha+\\frac{n}{p}\\beta)=(p-1)\\alpha+\\frac{p-1}{p}n\\beta $  |\n| AllReduce    | <span style=\"color:#66b966;\">**正确写法**</span> | 实现为ReduceScatter +  Allgather: <br> $2(p-1)\\alpha+2\\frac{p-1}{p}n\\beta+\\frac{p-1}{p}n\\gamma$ |\n\n> 这条回复较长，此处只保留开头部分，完整内容请到 GitCode 上的原 issue 查看。"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-09-26 17:32",
+   "body": "已确认需求，内部落库：https://zouwu.gitcode.com/requirements/requirement/detail/2378"
+  }
+ ]
+}

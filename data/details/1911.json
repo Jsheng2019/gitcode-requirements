@@ -1,0 +1,40 @@
+{
+ "number": 1911,
+ "issue_updated_at": "2026-12-23 11:37",
+ "comment_count": 5,
+ "body": "### 描述",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-07-10 12:39",
+   "body": "经0706会议沟通，不提供接口，只提供组织纬度数据，cann给出标准，gitcode筛选后提供给他们"
+  },
+  {
+   "author": "shentukangjun",
+   "is_author": true,
+   "created_at": "2026-06-26 15:22",
+   "body": "那我直接联系书田吗？"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-06-26 14:22",
+   "body": "[@shentukangjun](https://gitcode.com/shentukangjun) \n \n运营团队需要统计CANN社区的运营数据的话，我们可以单独提供这部分数据出来，目前建议走线下行为以社区运营周报的形式提供\n[@lvyiming01](https://gitcode.com/lvyiming01) 会帮忙联系运营同学李书田"
+  },
+  {
+   "author": "shentukangjun",
+   "is_author": true,
+   "created_at": "2026-06-17 14:20",
+   "body": "我们运营的团队在互联网分享或者引流的都是CANN首页：https://gitcode.com/cann，然后才会有用户会通过首页跳转到项目中，这样就不能真实的反应我们CANN社区的用户活跃情况，所有除了项目，希望这个首页的PV和UV也有数据可以统计"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-06-04 20:09",
+   "body": "目前只有项目的统计数据接口，等同于「项目-分析-仓库统计」中的数据，可以吗？\n> 另外：项目的UV/PV数据能否视为组织数据中的一部分？组织下逐个项目获取UV/PV累加即可，还是说还有其他场景需要？"
+  }
+ ]
+}

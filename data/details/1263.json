@@ -1,0 +1,64 @@
+{
+ "number": 1263,
+ "issue_updated_at": "2026-12-23 13:46",
+ "comment_count": 9,
+ "body": "该需求已同吕工等GitCode同事对齐，麻烦尽快排期。",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-05-07 09:52",
+   "body": "已上线，待验收。"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-04-30 14:18",
+   "body": "长时间未验收，此单暂时关闭，后续问题重新提单跟踪"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-01-09 11:10",
+   "body": "本月上线\n"
+  },
+  {
+   "author": "rusiwillbeok",
+   "is_author": true,
+   "created_at": "2025-11-25 10:21",
+   "body": "底座一般多久可以将该需求实现？"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2025-11-19 09:27",
+   "body": "经评估，此需求依赖底座，已提需至底座，具体完成时间依赖底座排期\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/95080fab-89db-4d51-b089-bbc3fd04a65c/image.png 'image.png')"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2025-11-17 16:40",
+   "body": "需求已收录，将增加字段，待排期：https://zouwu.gitcode.com/requirements/requirement/detail/2794"
+  },
+  {
+   "author": "rusiwillbeok",
+   "is_author": true,
+   "created_at": "2025-11-10 11:12",
+   "body": "提供内部接口也行。"
+  },
+  {
+   "author": "rusiwillbeok",
+   "is_author": true,
+   "created_at": "2025-11-10 11:11",
+   "body": "这个对于后端而言就是一个说明性字段，为什么不可以添加呢？我们当前对gitcode只有公共账号token，无法使用其它token（限流等问题）。"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-10-22 11:50",
+   "body": "通过仓库成员的token和非仓库成员token分别获取issue列表后比对，进而判断该issue的可见性。\n非仓库成员对issue不可见有以下几种原因：\n1. 审核不通过\n2. 用户提交的安全漏洞类型issue\n3. 用户提交issue后，主动设置可见性为私密"
+  }
+ ]
+}

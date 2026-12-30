@@ -1,0 +1,46 @@
+{
+ "number": 1819,
+ "issue_updated_at": "2026-12-23 11:42",
+ "comment_count": 6,
+ "body": "### 描述\n\n怎样通过webhook调用Open API生成评论接口实现自动触发检视能力，有具体的操作指导吗？",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "maocongcong",
+   "is_author": true,
+   "created_at": "2026-05-18 15:39",
+   "body": "自动触发功能建设中"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-05-07 14:08",
+   "body": "目前openlibing以下仓库已加入平台AI Code Review白名单，可以试一下官方的ai代码检视功能\nhttps://gitcode.com/openlibing/openlibing-ai-web\nhttps://gitcode.com/openlibing/openlibing-vulnerability\nhttps://gitcode.com/openlibing/openlibing-ops-web\nhttps://gitcode.com/openlibing/openlibing-platform-release\nhttps://gitcode.com/openlibing/openlibing-web\nhttps://gitcode.com/openlibing/openlibing-cicd\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/e9842f41-1bb9-4403-801b-c67de3703370/image.png 'image.png')"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-05-07 13:57",
+   "body": "webhook中包含pr的相关信息，接受到webhook消息后，用户可按照自己的想法调用其他接口对pr进行处理"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-05-07 13:52",
+   "body": "1、配置的url是事件发生时 GitCode 将向此处指定的 URL 发送 Post 请求，必须是公网可访问的 HTTP/HTTPS 地址\n2、配置密码还是签名秘钥由用户自行决定\nWebHook 密码是一个简单的字符串，用来为 Webhook 提供基本的身份验证。GitCode 会在发送 Webhook 请求时将该密码包含在请求头（X-GitCode-Token:密码），接收端可以通过验证这个密码来确认请求的合法性。\n签名密钥是一种更安全的验证方式，基于加密算法生成请求签名。GitCode 会使用配置的密钥对请求内容进行加密，并在请求头中附带签名（X-GitCode-Signature-256:sha256=签名）。接收端可以使用同样的密钥和算法计算签名并进行比对，从而确认请求的完整性和来源合法性。\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/67cb027d-3d85-42b2-b8e2-4d6ae7b74260/image.png 'image.png')\n3、事件类型看用户需要哪些，如果仅是获取pr评论，勾选pr事件和评论事件即可\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/f92df4ad-eac3-429f-9ec5-d9c1554da674/image.png 'image.png')"
+  },
+  {
+   "author": "maocongcong",
+   "is_author": true,
+   "created_at": "2026-05-07 10:02",
+   "body": "用户具体要怎么操作呢？\n比如配置的url是什么，webhook是配置密码还是签名秘钥（配置的值又是什么）\n事件类型勾选哪些\n配置完webhook还有没有什么额外的操作？"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-05-06 18:08",
+   "body": "暂无指导文档，可参考下面的操作\n1、配置webhook，当pr有评论时发送webhook消息，获取评论内容。\n参考文档：https://docs.gitcode.com/docs/help/home/org_project/webhook/web-hook\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/0151bef3-b770-4837-a4ec-1543f41dbafd/image.png 'image.png')\n\n2、获取pr的commit信息进行处理\n参考文档：https://docs.gitcode.com/docs/apis/get-api-v-5-repos-owner-repo-pulls-number-commits\n\n3、将处理好的信息返回pr的评论\n参考文档：https://docs.gitcode.com/docs/apis/post-api-v-5-repos-owner-repo-pulls-number-comments"
+  }
+ ]
+}

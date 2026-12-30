@@ -1,0 +1,28 @@
+{
+ "number": 1906,
+ "issue_updated_at": "2026-12-23 11:37",
+ "comment_count": 3,
+ "body": "## 新增 OpenAPI 反馈\n\n请提供您对 OpenAPI 的建议或功能请求\n\n### 功能名称\n\nworkflow配置查询\n\n### 功能描述\n\n提供gitcode流水线运行后查询对应执行记录的workflow配置接口。\n\n### 使用场景\n\n运营数据查询\n\n### 优先级\n\n高",
+ "priority": "高",
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "caoxiaolin",
+   "is_author": true,
+   "created_at": "2026-06-11 15:22",
+   "body": "感谢"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-06-08 21:07",
+   "body": "获取文件内容接口：https://docs.gitcode.com/docs/apis/get-owner-repo-raw-head-sha-name/\n> 可获取到workflow配置文件的内容，如图\n\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/7b817044-ef8f-439b-a3c6-b966727bd5ca/image.png 'image.png')"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-06-04 21:55",
+   "body": "查询对应执行记录的workflow配置？是指根据流水线运行 id查询本次运行的配置文件workflow file吗？\n\n如果是，那么这个接口返回了file_path + head_branch + head_sha，拿到这些信息后再获取这个文件的内容即workflow配置\n> 文档：https://docs.gitcode.com/docs/apis/get-api-v-8-repos-owner-repo-actions-runs-run-id\n\n例如：\n```\n{\n  \"workflow_run_id\": \"a0c18b9364754f929861a45fd371596b\",\n  \"workflow_id\": \"0879b6b01f84434b8165ecafa6167ebf\",\n  \"workflow_name\": \"test\",\n  \"file_path\": \".gitcode/workflows/test-vpn.yml\",\n  \"title\": \"new: 新建文件 yaml_format.yaml\",\n  \"status\": \"COMPLETED\",\n  \"event\": \"MR\",\n  \"run_number\": 12,\n  \"head_branch\": \"new-pipeline-patch-1\",\n  \"head_sha\": \"614736b40d1e8c2268fb70a3bde6de0d00328184\",\n  \"pull_request_id\": \"3\",\n  \"actor\": {\n    \"id\": \"6601295130ad4f002aff7ea1\",\n    \"object_id\": \"6601295130ad4f002aff7ea1\",\n    \"login\": \"yinlin\",\n    \"name\": \"yinlin-昵称\"\n  },\n  \"start_time\": 1780579824000,\n  \"end_time\": 1780579839000,\n  \"pause_time\": 0,\n  \"exist_in_default_branch\": true,\n  \"stages\": [\n    {\n      \"id\": \"cb4bfd713f554ef9982c0fd85e9d14ce\",\n      \"category\": \"\",\n      \"name\": \"阶段1\",\n      \"identifier\": \"stage1\",\n      \"run_always\": false,\n      \"fail_fast\": false,\n      \"parallel\": null,\n      \"is_select\": true,\n      \"sequence\": 0,\n      \"depends_on\": [],\n      \"condition\": null,\n      \"status\": \"COMPLETED\",\n      \"start_time\": 1780579824000,\n      \"end_time\": 1780579838000,\n      \"pause_time\": 0,\n      \"pre\": [\n        {\n          \"runtime_attribution\": null,\n          \"multi_step_editable\": 0,\n          \"official_task_version\": null,\n          \"icon_url\": null,\n          \"name\": null,\n          \"task\": \"official_devcloud_autoTrigger\",\n          \"business_type\": null,\n          \"inputs\": [],\n          \"env\": null,\n          \"sequence\": null,\n          \"identifier\": null,\n          \"endpoint_ids\": null,\n          \"id\": \"a2663b9fe7d04f1e9acd51d10d6610be\",\n          \"job_run_id\": \"41a8e5be5428493c9022754d89af19f4\",\n          \"last_dispatch_id\": \"0\",\n          \"status\": \"COMPLETED\",\n          \"message\": null,\n          \"start_time\": 17805798\n```\n\n> 这条回复较长，此处只保留开头部分，完整内容请到 GitCode 上的原 issue 查看。"
+  }
+ ]
+}

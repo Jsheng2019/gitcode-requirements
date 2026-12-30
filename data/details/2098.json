@@ -1,0 +1,28 @@
+{
+ "number": 2098,
+ "issue_updated_at": "2026-12-17 11:20",
+ "comment_count": 3,
+ "body": "### 描述\n\n1. issue列表筛选内容应该同issue实际字段一致\n2. 新建里程碑报无权限的错误",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-12-04 10:36",
+   "body": "已上线，待验收"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-10-10 10:41",
+   "body": "问题一bug转需求，预计底座十月版本修复"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-09-17 15:20",
+   "body": "问题一已提至底座\nhttps://atomgit.com/gitcode-union/gitcode_question_record/issues/1105\n\n问题二经沟通已处理"
+  }
+ ]
+}

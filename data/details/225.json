@@ -1,0 +1,28 @@
+{
+ "number": 225,
+ "issue_updated_at": "2026-12-23 18:57",
+ "comment_count": 3,
+ "body": "### 描述\n\n### 现在文档中有的API\n- 新建保护分支规则\n- 删除保护分支规则\n\n### 缺少更新保护分支规则\n- 想要更新只能删除后，再新建\n\n### 删除保护分支规则 - 文档错误\n- 文档\n![image.png](https://cdn-img.gitcode.com/de/be/15de857beff6275cdf2c5460c953c4b97580bd2a301b23e5b29474d3ceb064ac.png 'image.png')\n- 按文档使用报，404\n- 实际使用\n![image.png](https://cdn-img.gitcode.com/db/ab/58d83b471aba0c9e449067406549c57b3fe3279f1f0a45c49f3baf13b75cee1d.png 'image.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "weixin_37646636",
+   "is_author": false,
+   "created_at": "2024-11-11 15:18",
+   "body": "# 此issue文档问题已修复，新功能提新issue跟踪 [ 247](https://gitcode.com/gitcode-dev/euler-api-list/issues/247)"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2024-11-11 15:03",
+   "body": "新功能"
+  },
+  {
+   "author": "ibforu",
+   "is_author": true,
+   "created_at": "2024-11-11 14:18",
+   "body": " [@dengmengmian](https://gitcode.com/dengmengmian)   \n ### 缺少更新保护分支规则\n - 这个接口没添加吗"
+  }
+ ]
+}

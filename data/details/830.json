@@ -1,0 +1,28 @@
+{
+ "number": 830,
+ "issue_updated_at": "2026-12-23 15:52",
+ "comment_count": 3,
+ "body": "## OH 数据迁移问题反馈\n\n请提供你在 OH 数据迁移过程中遇到的问题\n\n### 功能模块\n\npr\n\n### 问题简要描述\n\n空pr 下载diff 文件显示 merge request patch download timed out 报错\n\n### 重现步骤\n\n1. 调用接口下载gitee迁移的pr\n2. 接口返回400，报错为 {\"error_code\":400,\"error_code_name\":\"UN_KNOW\",\"error_message\":\"RuntimeException occurred when downloading MR patch, message: null.The possible cause is the download times out. The time out is set to 60 seconds\",\"trace_id\":\"8f83cd623a9a47569b9f02fd97abc3f7\"}\n\n3. 到网页上下载pr diff\n同步的pr链接：https://gitcode.com/cann/acl/pull/1723\n无法下载diff的链接：https://gitcode.com/cann/acl/pull/1723.diff\n4. 无法从网页上下载pr diff，显示报错{\"code\":\"CH.00405184\",\"title\":\"merge request patch download timed out\",\"message\":\"RuntimeException occurred when downloading MR patch, message: null.The possible cause is the download times out. The time out is set to 60 seconds\",\"solution\":\"\",\"wiki\":\"\"}\n\n### 期望的结果\n\n迁移后的pr支持下载pr diff，如果是空pr，希望区分下载超时错误码\n\n### 实际的结果\n\n### 附加信息\n\n### 严重等级\n\n一般缺陷（Medium）",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "ShaoqiangLiu",
+   "is_author": false,
+   "created_at": "2025-09-01 20:21",
+   "body": "未复现，拒绝"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-06-18 09:27",
+   "body": "底座处理 [@ShaoqiangLiu](https://gitcode.com/ShaoqiangLiu) \n提示错误的问题可以优化下吗，项目id:6946213,priid:1723\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/4c7825d9-3e98-45d0-bb26-e4446ea2f8ae/image.png 'image.png')"
+  },
+  {
+   "author": "m30012272",
+   "is_author": true,
+   "created_at": "2025-06-17 16:16",
+   "body": "发现出问题的pr是空pr，该bug优先级降低"
+  }
+ ]
+}

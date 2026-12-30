@@ -1,0 +1,28 @@
+{
+ "number": 736,
+ "issue_updated_at": "2026-12-23 15:58",
+ "comment_count": 3,
+ "body": "### 描述\n\n获取仓库所有issues，接口获取的user的login错误，是用户修改之前的名字\n\n请求：GET https://api.gitcode.com/api/v5/repos/openubmc/webui/issues?access_token=xxx&page=6&per_page=1\n\n返回：\n\"user\":{\n\"html_url\":\"https://gitcode.com/gitCodeZJ\",\n\"id\":\"67a703a8358e2823fa572ced\",\n<span style=\"color:#e60000;\">\"login\":\"z30048954\",</span>\n\"name\":\"zhangjin\"\n},\n\n用户的id已修改为gitCodeZJ\n用户地址：https://gitcode.com/gitCodeZJ",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-05-16 09:21",
+   "body": "![image.png](https://raw.gitcode.com/user-images/assets/3941451/566fd45f-d92e-4c14-a96d-9b757a3665cf/image.png 'image.png')\n已验证"
+  },
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2025-05-15 20:18",
+   "body": "已上线修复\n![企业微信截图_17473114684936.png](https://raw.gitcode.com/user-images/assets/3941451/89019a41-f962-44fa-9b19-5335e9c78a72/企业微信截图_17473114684936.png '企业微信截图_17473114684936.png')"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2025-05-13 13:54",
+   "body": "515版本修复"
+  }
+ ]
+}

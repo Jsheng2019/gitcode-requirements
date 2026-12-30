@@ -1,0 +1,16 @@
+{
+ "number": 2207,
+ "issue_updated_at": "2026-12-30 14:29",
+ "comment_count": 1,
+ "body": "### 功能名称\n\n支持给一个账户配置多个角色\n\n### 功能描述\n\n组织或仓库设置的成员管理支持给一个用户配置多个角色\n\n### 使用场景\n\n现在有CIE，commiter，开发三种角色，这三种角色的权限各不相同，但每个角色中都有某几个人需要流水线执行权限，此时需要再创建三个新的角色，在原有权限的基础上增加流水线执行权限。这样角色数量成倍增长，不方便管理\n若支持一个用户配置多个角色，则可以新增一个“流水线配置”角色，原有的CIE，commiter，开发保持不变，只给某几个人需要流水线执行权限的人增加一个“流水线配置”角色\n\n### 优先级\n\n中",
+ "priority": "中",
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-12-28 20:18",
+   "body": "推荐通过「组织-Team」功能为成员做多角色权限的赋能\n帮助文档：https://docs.gitcode.com/docs/help/home/org_project/org/org-teams\n\n如有疑问或该能力仍不能支持用户场景，请继续联系我们"
+  }
+ ]
+}

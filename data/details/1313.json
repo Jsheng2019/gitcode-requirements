@@ -1,0 +1,22 @@
+{
+ "number": 1313,
+ "issue_updated_at": "2026-12-23 13:44",
+ "comment_count": 2,
+ "body": "### 描述\n\n## 获取Pull Request列表\n- https://docs.gitcode.com/docs/apis/get-api-v-5-repos-owner-repo-pulls\n- 请求结果返回的字段 mergeable 代表是否冲突\n  - 这个值状态不对",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "ibforu",
+   "is_author": true,
+   "created_at": "2025-11-08 11:44",
+   "body": "已验"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2025-11-03 10:58",
+   "body": "11/6版本修复"
+  }
+ ]
+}

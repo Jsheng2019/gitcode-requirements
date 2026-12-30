@@ -1,0 +1,40 @@
+{
+ "number": 66,
+ "issue_updated_at": "2026-12-23 22:00",
+ "comment_count": 5,
+ "body": "## 新增 OpenAPI 反馈\n\n请提供您对 OpenAPI 的建议或功能请求\n\n### 功能名称\n\n列出一个组织的所有成员\n\n### 功能描述\n\nURI: `https://gitee.com/api/v5/orgs/{org}/members`\n\nMETHOD: `GET`\n\n### 使用场景\n\n### 优先级\n\n高",
+ "priority": "高",
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "gitcode-xxm",
+   "is_author": true,
+   "created_at": "2024-10-08 23:45",
+   "body": "这个接口，移动到  org 目录下  [@dengmengmian](https://gitcode.com/dengmengmian) \n\n`https://docs.gitcode.com/docs/openapi/users/#8-%e5%88%97%e5%87%ba%e4%b8%80%e4%b8%aa%e7%bb%84%e7%bb%87%e7%9a%84%e6%89%80%e6%9c%89%e6%88%90%e5%91%98`"
+  },
+  {
+   "author": "dengmengmian",
+   "is_author": false,
+   "created_at": "2024-09-25 09:44",
+   "body": "是生产没有吗？测服正常？"
+  },
+  {
+   "author": "aron1",
+   "is_author": false,
+   "created_at": "2024-09-20 17:40",
+   "body": "![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/ed6e8bf5-3b2f-4bac-a4e8-3883d6c63e83/image.png 'image.png')"
+  },
+  {
+   "author": "gitcode-xxm",
+   "is_author": true,
+   "created_at": "2024-09-10 11:43",
+   "body": "需要 GitCode 进行适配和封装，通过用户的 `role` 信息去返回对应的权限，具体的有：\n\n1. `admin(50)`、`maintainer(40)` ： 返回  `admin`\n2. `developer(30)`、`reporter(20)`： 返回 `write`\n3. `自定义角色(15)`、`guest(10)`： 返回 `read`"
+  },
+  {
+   "author": "fenglonghui",
+   "is_author": false,
+   "created_at": "2024-09-10 11:42",
+   "body": "问题1: 需要改造接口支持入参数 all, 同时 gitcode 这边增加了维护者和测试人员也需要增加关系映射\n\n问题2: 欧拉没有给出输出所需要的必需参数，输出暂时不动"
+  }
+ ]
+}

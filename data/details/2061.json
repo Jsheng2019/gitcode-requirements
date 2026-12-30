@@ -1,0 +1,52 @@
+{
+ "number": 2061,
+ "issue_updated_at": "2026-12-26 10:04",
+ "comment_count": 7,
+ "body": "### 描述\n\ngithub，ci通过后，标签上有个绿色对号，如果ci失败，会变成红色叉号\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/e3669d7b-282f-4a6f-beed-c729ec24ee12/image.png 'image.png')",
+ "priority": null,
+ "internal_record": "https://zouwu.gitcode.com/requirements/requirement/detail/5010",
+ "comments": [
+  {
+   "author": "haimbb000",
+   "is_author": false,
+   "created_at": "2026-12-26 10:04",
+   "body": "浏览器页签已支持展示 CI 结果，本单标记为已完成。如页签状态与实际 CI 结果不一致，欢迎补充对应 PR 链接。"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-09-18 16:56",
+   "body": "已上线，待验收"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-09-11 19:53",
+   "body": "已进入开发测试中，效果如图\n![image.png](https://raw.atomgit.com/user-images/assets/3941451/faad493a-9a48-480a-9028-ac2431d66168/image.png 'image.png')\n\n内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/5010"
+  },
+  {
+   "author": "stevenaw0",
+   "is_author": true,
+   "created_at": "2026-08-18 17:15",
+   "body": "补充一个使用场景，Ascend/pytorch仓有v2.7.1-v2.12.0，master 多个分支，我需要等所有分支的ci通过后，发给commiter统一approve，因此我要频繁查看所有分支的ci情况。\n该需求落地后，我就可以不点开网页，通过标签状态就可以看出来了\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/37f78cdc-455c-4ce3-9f85-7595223f2d19/image.png 'image.png')"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-08-11 14:48",
+   "body": "您说的是浏览器顶部页签上面带这个LOGO带状态图标吗？这个我们再补齐一下\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/d0b5f131-86a6-484b-b2e4-caf6a5dea95d/image.png 'image.png')"
+  },
+  {
+   "author": "stevenaw0",
+   "is_author": true,
+   "created_at": "2026-08-07 14:55",
+   "body": "仍然没有呢\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/65211f4c-7244-4dc5-ac1f-56054205858d/image.png 'image.png')"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-08-07 14:35",
+   "body": "已支持。CI通过后，现在是会有一个绿色的图标，失败则是红色叉号\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/95b2ca13-8a9d-4c6b-af17-a323ea68e5c9/image.png 'image.png')\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/f54214ab-ac80-4297-a8ed-cad9bffff744/image.png 'image.png')"
+  }
+ ]
+}

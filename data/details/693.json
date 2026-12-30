@@ -1,0 +1,40 @@
+{
+ "number": 693,
+ "issue_updated_at": "2026-12-23 16:00",
+ "comment_count": 5,
+ "body": "## openGauss 数据迁移问题反馈\n\n### 功能模块\n\n用户\n\n### 问题简要描述\n\n迁移gitee登录后的页面，建议不展示用户名\n\n### 重现步骤\n一个用户的场景：迁移前已在gitCode注册了同gitee账号用户名手机号一样的账号，迁移过程中，登录gitee后，就会提示用户名被占用，此时界面如下图，没有绑定原有账号的操作选项，而继续使用手机号验证码点击创建账号之后，就是绑定原有账号的选项，让用户在这种场景中产生了困惑\n\n如图，建议该页面不展示用户名，直接让用户使用手机号\n![image.png](https://cdn-img.gitcode.com/ab/ba/ab1289102b2354a398410b89b99fa8f32fde8bdff04b782b6006e02ae0bf18a3.png 'image.png')\n\n### 期望的结果\n\n### 附加信息\n\n### 严重等级\n\n一般缺陷（Medium）\n\n### 参考gitee中的github三方登录\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/55905d0f-23a0-402a-9b9e-085fb9050a3a/image.png 'image.png')\n该页面没有提前展示用户名，并可以在底部点击“没有账号”切换到账号注册(可以再次点击“已有账号”切换到“登录并绑定已有账号”)，\n在注册页面即可展示github的用户名\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/4fc404e1-a892-4858-892f-aba20ba82879/image.png 'image.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-04-28 19:23",
+   "body": ">如果是已有账号要绑定第三方账号，请直接前往【个人设置】-【账号设置】中进行绑定\n>\n>![image.png](https://raw.gitcode.com/user-images/assets/3941451/9e58a3a4-9c5a-476f-816c-dbcbcd467d8c/image.png 'image.png')\n\n场景反了，迁移过程是先登录gitee账号，再绑定gitCode账号。你这个截图地方是先登录gitCode账号再绑定三方账号如gitee"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-04-28 18:33",
+   "body": "如群聊中沟通，设置密码、设置用户名，这些流程在三方登录的场景中，都是不会提供的，目的是为了让用户快速的登录使用 GitCode 的服务"
+  },
+  {
+   "author": "yao-xiaobai",
+   "is_author": false,
+   "created_at": "2025-04-28 11:19",
+   "body": "![image.png](https://raw.gitcode.com/user-images/assets/3941451/7ae44012-7f7d-4502-b6d6-08d99493d2a4/image.png 'image.png')\n\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/e688cea1-3873-4a56-87fe-36b4202e35cc/image.png 'image.png')"
+  },
+  {
+   "author": "gitcode-xxm",
+   "is_author": false,
+   "created_at": "2025-04-28 11:07",
+   "body": "如果是已有账号要绑定第三方账号，请直接前往【个人设置】-【账号设置】中进行绑定\n\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/9e58a3a4-9c5a-476f-816c-dbcbcd467d8c/image.png 'image.png')\n"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-04-28 10:36",
+   "body": "[@gitcode-xxm](https://gitcode.com/gitcode-xxm) "
+  }
+ ]
+}

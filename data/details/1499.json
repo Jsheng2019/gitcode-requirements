@@ -1,0 +1,46 @@
+{
+ "number": 1499,
+ "issue_updated_at": "2026-12-23 12:44",
+ "comment_count": 6,
+ "body": "### 描述\n\nhttps://gitcode.com/cann/driver/pull/44/diffs",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": true,
+   "created_at": "2026-11-13 09:26",
+   "body": "待底座排期《PR的检视意见显示》"
+  },
+  {
+   "author": "xuxuxuting",
+   "is_author": false,
+   "created_at": "2026-05-29 09:41",
+   "body": "RR2026051500342"
+  },
+  {
+   "author": "xuxuxuting",
+   "is_author": false,
+   "created_at": "2026-05-15 11:03",
+   "body": "补录"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": true,
+   "created_at": "2026-01-12 10:41",
+   "body": "待底座确认"
+  },
+  {
+   "author": "nevins",
+   "is_author": false,
+   "created_at": "2025-12-23 17:32",
+   "body": "2026-12-11 18:40:18 已澄清，在无改动处评论，落到 new 场景，是没问题的；\n\n---\n前端传双边行数信息，还是无法处理这个场景，存在这些问题，需要底座研判下：\n- 旧代码为删除行时，在此处添加检视意见，new_line 也只能传 -1，这种场景，底座还是无法判断检视意见插入的具体 line 行数\n- （新旧内容都有）的检视意见评论，传了 old_line 和 new_line 的场景下，line_types 为 old 时，底座把这条评论，还是放到了 new 评论里（视为新评论），这也需要看一下\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/52acaa6f-3c7b-44ea-b77a-cb7d1a26556f/image.png 'image.png')\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/240eb3d9-9872-478b-8066-753206aee7be/image.png 'image.png')"
+  },
+  {
+   "author": "yuzhewang",
+   "is_author": false,
+   "created_at": "2025-12-23 15:06",
+   "body": "更亮亮确认，底座去掉了一个优化功能（代码评论原来传单边的行数信息时，底座会尝试补充另一边的行数信息），当前前端都是只传单边的行数信息，我们前端尝试解决下该问题，补充另一边的行数信息"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "number": 2019,
+ "issue_updated_at": "2026-12-23 10:28",
+ "comment_count": 5,
+ "body": "预期：修改 tc-tests/api/** 路径的 PR 应触发独立 Job。现象：满足 paths 条件的 PR 变更没有对应 workflow 运行。\n\n- 链接：https://gitcode.com/LiYanghang00/demo/pull/26\n- 优先级：P0\n- 类型：功能\n- 状态：\n- 影响：业务影响大，open系列社区中有文档校验门禁，需要指定路径触发",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-08-28 10:07",
+   "body": "流水线需求统一由华为内部胡凌云收集处理，新问题请内部反馈"
+  },
+  {
+   "author": "mywaaagh_admin",
+   "is_author": false,
+   "created_at": "2026-08-02 21:21",
+   "body": "![image.png](https://raw.gitcode.com/user-images/assets/3941451/d7cc17f7-723a-4b46-8710-a27ea1990291/image.png 'image.png') \n\n在验收过程中，发下了另外一个问题:\n编写workflow时，on.pull_request，没有加branches筛选器通过不了校验（github可以正常触发）"
+  },
+  {
+   "author": "mywaaagh_admin",
+   "is_author": false,
+   "created_at": "2026-08-01 22:15",
+   "body": "https://gitcode.com/LiYanghang00/demo/pull/26  这是当时的PR，确实没有触发workflow"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-07-31 16:09",
+   "body": ">预期：修改 tc-tests/api/** 路径的 PR 应触发独立 Job。现象：满足 paths 条件的 PR 变更没有对应 workflow 运行。\n>\n>- 链接：https://gitcode.com/LiYanghang00/demo/pull/26\n>- 优先级：P0\n>- 类型：功能\n>- 状态：\n>- 影响：业务影响大，open系列社区中有文档校验门禁，需要指定路径触发\n\n[@LiYanghang00](https://gitcode.com/LiYanghang00) \n\n自测无问题，确认是否可复现"
+  },
+  {
+   "author": "xx_hao",
+   "is_author": false,
+   "created_at": "2026-07-31 10:44",
+   "body": "pull_request触发方式，路径条件触发未生效。  ----  Repo定位。"
+  }
+ ]
+}

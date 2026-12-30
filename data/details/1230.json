@@ -1,0 +1,22 @@
+{
+ "number": 1230,
+ "issue_updated_at": "2026-12-23 13:48",
+ "comment_count": 2,
+ "body": "## OpenAPI 错误反馈\n\n请填写以下信息，以帮助我们了解问题\n\n### OpenAPI URL 地址\n\n/api/v5/repos/:owner/:repo/pulls/:number/patch\n\n### 请求方法\n\nGET\n\n### 需求方来源\n\n其它\n\n### 错误描述\n\n出现问题的pr：https://gitcode.com/cann/pypto-dev/pull/261\n\n出问题的文件：src/interface/operation/opcode.h\n\n问题描述：\n\n下载的patch中修改的行数和修改内容和实际展示不一样\n\npatch中的diff截图\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/41daa112-6aed-4aa3-a744-b1530d13bd4f/image.png 'image.png')\n\ngitcode中的diff截图\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/b98cbf31-88b7-4e39-88de-8714175954fe/image.png 'image.png')\n\n### 重现步骤\n\n### 预期行为\n\n### 实际行为\n\n### 环境",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "ShaoqiangLiu",
+   "is_author": false,
+   "created_at": "2026-04-14 15:14",
+   "body": "![image.png](https://raw.gitcode.com/user-images/assets/3941451/37c96789-f5d4-4614-b014-a40c957b7c0a/image.png 'image.png')"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2026-04-08 17:45",
+   "body": "底座接口：    @GetMapping({\"/api/v4/projects/{project_id}/merge_requests/{merge_request_iid}/patch\"})\n"
+  }
+ ]
+}

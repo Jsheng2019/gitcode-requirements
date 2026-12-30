@@ -1,0 +1,34 @@
+{
+ "number": 1095,
+ "issue_updated_at": "2026-12-23 13:54",
+ "comment_count": 4,
+ "body": "### 描述\n\n![1757485906795.png](https://raw.gitcode.com/user-images/assets/3941451/fe4166fd-0bd9-4b62-8931-1af8d93fbf9b/1757485906795.png '1757485906795.png')\n\n用户希望保护分支列表支持搜索/过滤\n\nFrom: pengxiao",
+ "priority": null,
+ "internal_record": "https://zouwu.gitcode.com/requirements/requirement/detail/4132",
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-05-19 20:47",
+   "body": "已上线，待验收"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-10-27 15:41",
+   "body": "已提需底座《支持按规则搜索保护分支的需求》\n内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/4132"
+  },
+  {
+   "author": "yao-xiaobai",
+   "is_author": true,
+   "created_at": "2025-10-27 15:04",
+   "body": "已确认描述同需求一致"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-10-22 14:05",
+   "body": "确认一下预期结果，因为保护分支列表的分支名一列，其实并不是仅展示分支名，而是展示的通配符，即保护分支规则。\n所以，如果需要搜索保护分支列表，是不是期望通过筛选某个分支后，列表中展示匹配命中了该分支的规则集，同GitHub\n我们计划后续会对标GitHub的这项功能做优化，确认一下是否符合客户预期，是否有补充？\n内部收录：https://zouwu.gitcode.com/requirements/requirement/detail/2555\n\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/4d86082c-2690-47fe-96cb-ea031ca9dbbb/image.png 'image.png')"
+  }
+ ]
+}

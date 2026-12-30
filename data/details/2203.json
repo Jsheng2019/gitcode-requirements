@@ -1,0 +1,16 @@
+{
+ "number": 2203,
+ "issue_updated_at": "2026-12-23 11:55",
+ "comment_count": 1,
+ "body": "### 描述\n\n自定义字段支持附件形式\nFrom: liuxiansheng",
+ "priority": null,
+ "internal_record": "https://zouwu.gitcode.com/requirements/requirement/detail/5677",
+ "comments": [
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-12-23 11:55",
+   "body": "内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/5677\n效果如下，可配置任意需要上传附件的issue自定义字段，包括：日志、需求详设等\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/39ad200a-37fe-425e-9be6-5b40415dcf5e/image.png 'image.png')"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "number": 840,
+ "issue_updated_at": "2026-12-23 15:01",
+ "comment_count": 2,
+ "body": "### 描述\n\n报错日志：\n![0ebe16ccfbb9cd3861d0ca650a70c84.png](https://cdn-img.gitcode.com/ab/fe/abfec3ed91c50501314a5a89b1d1f205671706d898be9ecfe30d3620abc57733.png '0ebe16ccfbb9cd3861d0ca650a70c84.png')\n\nPR链接：[https://gitcode.com/opengauss/openGauss-server/pull/7904](https://gitcode.com/opengauss/openGauss-server/pull/7904)",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-06-25 09:21",
+   "body": "[https://gitcode.com/opengauss/openGauss-server/pull/7970](https://gitcode.com/opengauss/openGauss-server/pull/7970)\n用户关闭原PR后，重新提交PR成功合入了"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-06-23 18:16",
+   "body": "底座 赵辉处理"
+  }
+ ]
+}

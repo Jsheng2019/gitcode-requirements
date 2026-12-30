@@ -1,0 +1,22 @@
+{
+ "number": 2047,
+ "issue_updated_at": "2026-12-23 10:26",
+ "comment_count": 2,
+ "body": "预期：父workflow传入secrets参数后，workflow中正常获取。现象：父workflow传入secrets参数后，workflow中无法获取\n\n- 链接：https://gitcode.com/ComputingActionTest/mamual-case-3/actions/runs/247672fa902944279e6acccd2733b764/job/66704058e934432da726b75bd11eb413\n- 优先级：P0\n- 类型：功能\n- 状态：\n- 影响：业务影响大，入参无法在子workflow获取，无法在子workflow中进行推送代码，涉及业务门禁中 push镜像等操作",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "mywaaagh_admin",
+   "is_author": false,
+   "created_at": "2026-08-02 21:16",
+   "body": "https://test.gitcode.net/ComputingTest/bingo/actions/runs/89e3b4b88ae2417ba9b90ab3b47a8395/job/fd2aa1aa414744aaa785e3258cdb36cc\n\n实际测试还是无法获取\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/b398dac9-d0f4-4ff3-b2f5-05877b848328/image.png 'image.png')"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-07-31 20:54",
+   "body": "已上线广州测试环境，待验收"
+  }
+ ]
+}

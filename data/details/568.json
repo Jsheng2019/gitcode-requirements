@@ -1,0 +1,22 @@
+{
+ "number": 568,
+ "issue_updated_at": "2026-12-23 16:54",
+ "comment_count": 2,
+ "body": "## 在该仓库使用issue签署授权迁移协议，配置好签署流程\n- 熊佳牧\n- 演练后单独进行配置，签署实验\n\n## Issue字段：默认字段 7 个、自定义字段 37个 使用 看板 替代\n- 看板API排期\n\n## gitcode数据一致性验证\n- 保护分支、默认分支配置（自动化脚本实现）\n\n## 缺陷-工作流设置有问题\n- https://gitcode.com/openGauss/playground-course/issues/3\n- https://gitee.com/opengauss/playground-course/issues/3",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": false,
+   "created_at": "2025-05-06 15:06",
+   "body": "![image.png](https://raw.gitcode.com/user-images/assets/3941451/833efedf-e8ec-4f7c-a6e8-ff35471dbb61/image.png 'image.png')已确认"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": false,
+   "created_at": "2025-02-14 11:33",
+   "body": "获取授权用户的一个 Namespace，查询opengauss，path的值与gitee不一致，应该为全部小写\ngitcode：![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/0efe5b1b-25ba-454e-b70a-376fbdcd8740/image.png 'image.png')\n\n\ngitee： “path”:\"opengauss\"\n\n"
+  }
+ ]
+}

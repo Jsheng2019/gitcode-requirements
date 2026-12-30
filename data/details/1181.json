@@ -1,0 +1,9 @@
+{
+ "number": 1181,
+ "issue_updated_at": "2026-12-23 13:50",
+ "comment_count": 0,
+ "body": "### 描述\n\n## Gitee Jenkins 插件的功能\n- https://help.gitee.com/devops/connect/Jenkins-Plugin#%E6%BA%90%E7%A0%81%E7%AE%A1%E7%90%86%E9%85%8D%E7%BD%AE\n- 预合并，可以自动配置拉取PR的diff到当前流水线，门禁检查中包含PR提交的代码\n\n## GitCode Jenkins 插件中缺失此功能\n- 社区的门禁直接使用时，拉取的是目标分支的代码，门禁检查不包含PR提交的代码\n- 当前只能使用 git 命令行拉取PR的代码diff到门禁中去检查",
+ "priority": null,
+ "internal_record": null,
+ "comments": []
+}

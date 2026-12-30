@@ -1,0 +1,22 @@
+{
+ "number": 460,
+ "issue_updated_at": "2026-12-23 16:59",
+ "comment_count": 2,
+ "body": "![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/6cc36880-9e8f-42d8-b61f-33260b1d6bac/image.png 'image.png')\n\n------\n\ngitee 里输入如下链接可获取下面的界面\n`https://gitee.com/openeuler/docs/issues/new?issue%5Bassignee_id%5D=0&issue%5Bmilestone_id%5D=0&title=文档捉虫&description=1.%20【文档链接】%0A%20%20%20%20%0A%20%20%20%20>%20https%3A%2F%2Fdocs.openeuler.org%2Fzh%2Fdocs%2F24.09%2Fdocs%2FReleasenotes%2F%25E6%25B3%2595%25E5%25BE%258B%25E5%25A3%25B0%25E6%2598%258E.html%0A%20%20%20%20%0A%20%20%20%202.%20【\"有虫\"文档片段】%0A%20%20%20%20%0A%20%20%20%20>%20111%0A%20%20%20%20%0A%20%20%20%203.%20【存在的问题】%0A%20%20%20%20%0A%20%20%20%20%0A%20%20%20%20>%20111%0A%20%20%20%20%0A%20%20%20%204.%20【预期结果】%0A%20%20%20%20-%20请填写预期结果`\n\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/602e2086-1241-493a-a205-9829e6a12e74/image.png 'image.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "weixin_37646636",
+   "is_author": true,
+   "created_at": "2024-12-19 15:00",
+   "body": "# 已沟通可关闭\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/7183d1c7-1056-40c5-b101-877354094121/image.png 'image.png')"
+  },
+  {
+   "author": "gitcode-xxm",
+   "is_author": false,
+   "created_at": "2024-12-14 14:38",
+   "body": "目前不支持，目前是通过 issue 模版功能支持的"
+  }
+ ]
+}

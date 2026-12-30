@@ -1,0 +1,16 @@
+{
+ "number": 2144,
+ "issue_updated_at": "2026-12-23 10:20",
+ "comment_count": 1,
+ "body": "### 描述\n\nPR列表希望支持筛选标签\n当前组织PR列表基本上没有筛选能力",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-10-27 15:49",
+   "body": "只有使用了「企业label」的组织才能够支持在组织PR列表筛选label，如下图，请确认一下：\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/b3a219d4-7cb6-455d-bb1d-fa5d8f06a636/image.png 'image.png')"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "number": 879,
+ "issue_updated_at": "2026-12-23 14:58",
+ "comment_count": 1,
+ "body": "## OpenAPI 错误反馈\n\n请填写以下信息，以帮助我们了解问题\n\n### OpenAPI URL 地址\n\nv5\n\n### 请求方法\n\nGET\n\n### 需求方来源\n\n计算 OSDT\n\n### 错误描述\n\nissue锚点失效\n\n### 重现步骤\n\n1.点击锚点链接：\nissue锚点链接：https://gitcode.com/openUBMC/bingo/issues/5?ref=&did=b7ef075260d0316b06bc0c6dfbc6cc5bf93e7281#tid-100839097\n\n2.无法跳转到指定地方\n![36af68374a7f503565ea6018e4f3a4a.png](https://cdn-img.gitcode.com/cc/be/333149c78c57651532b8e06ee8dd58b8361084a1a30d8bb56e4f19fb9a5476c8.png '36af68374a7f503565ea6018e4f3a4a.png')\n\n### 预期行为\n\n跳到指定锚地位置\n\n### 实际行为\n\n没有跳到指定锚地位置\n\n### 环境\n\nwin10 google",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "ibforu",
+   "is_author": false,
+   "created_at": "2025-08-22 09:30",
+   "body": "问题已解决"
+  }
+ ]
+}

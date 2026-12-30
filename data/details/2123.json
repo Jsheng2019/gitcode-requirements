@@ -1,0 +1,16 @@
+{
+ "number": 2123,
+ "issue_updated_at": "2026-12-23 10:22",
+ "comment_count": 1,
+ "body": "**仓库**：`Ascend/pytorch`　**PR**：https://gitcode.com/Ascend/pytorch/pull/46806\n\n## 问题描述\n\nPR #46806 流水线失败了，有 `ci-pipeline-failed` 标签。**但通过 v8 Actions 接口查询该 PR 的流水线运行记录为空**，v5 pipelines 接口同样为空。\n\n## 复现步骤\n\n```bash\n# 1) v8：\ncurl -s -H \"Authorization: Bearer $TOKEN\" \\\n  \"https://api.gitcode.com/api/v8/repos/Ascend/pytorch/actions/runs?page=1&per_page=100\"\n# 逐页取 .workflow_runs[]，过滤 pull_request_id==\"46806\"\n# 实际：0 条\n\n# 2) v5：PR 维度流水线接口\ncurl -s \"https://api.gitcode.com/api/v5/repos/Ascend/pytorch/merge_requests/46806/pipeline?access_token=$TOKEN\"\n# 实际：无记录（total=0）\n```\n\n## 期望 vs 实际\n\n| | 期望 | 实际 |\n|---|---|---|\n| v8 `actions/runs` | 能查到 #46806 关联的运行记录（或提供外部流水线的关联查询方式） | `pull_request_id==46806` 命中 **0 条** |\n| v5 `merge_requests/46806/pipeline` | 有流水线记录 | `total=0` |\n| 事实上的流水线 | — | 存在且已终态：`PR-pipeline_pytorch#69186`，sha=a9169594，FAILED |\n\n## 影响\n\n- agent无法查询ci状态，无法根据失败定位问题。\n\n## 诉求\n\n v8 或者 v5 接口OK。",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "freedomwn1",
+   "is_author": false,
+   "created_at": "2026-10-10 10:11",
+   "body": "此 PR 并没触发 平台Action 流水线，还是走的你们内部的流水线，通过平台流水线openapi肯定无法 查询到"
+  }
+ ]
+}

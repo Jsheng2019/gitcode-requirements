@@ -1,0 +1,88 @@
+{
+ "number": 717,
+ "issue_updated_at": "2026-12-18 14:44",
+ "comment_count": 13,
+ "body": "### 描述\n\n用户使用场景：可以选择时间范围、状态、仓库等进行导出PR，\n平时补丁版本需要导出历史合入的PR进行代码回合排查。gitee的企业里面可以选择时间范围、状态、仓库等进行导出。\n\n导出的字段包含：标题  仓库  pr路径  创建时间  创建人 目标分支   合入时间  状态 等",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-12-18 14:43",
+   "body": "已上线，待验收"
+  },
+  {
+   "author": "xuxuxuting",
+   "is_author": false,
+   "created_at": "2026-05-15 10:52",
+   "body": "补录"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-05-29 14:50",
+   "body": "https://zouwu.gitcode.com/requirements/requirement/detail/933"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-05-29 14:50",
+   "body": "待排期"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-05-29 14:28",
+   "body": "5.29与@wxltrulli 沟通确认需要支持如下字段\n[x] 项目：当前项目名称(仓库)\n[x] 链接：PR链接(路径)\n[x] 标题：PR标题\n[x] 目标分支：某组织的某项目的某分支\n[x]  创建时间：PR的创建时间\n[x]  创建人：PR的创建人\n[x]  合入时间：PR合入时间，为空则不填\n[x]  PR状态：已开启 / 已关闭 / 已合入\n[x]  Labels： Label(多个)\n[x]  关联issue ：issue链接\n\n其中，Labels和关联issue非硬性需求。\n\n\n"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-05-23 15:19",
+   "body": ">PR状态：已开启 / 已关闭，需要精确为：开启，已合入，关闭\n>其他导出的字段可以满足业务要求\n\n收到，确认需求落库"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-05-23 14:17",
+   "body": "PR状态：已开启 / 已关闭，需要精确为：开启，已合入，关闭\n其他导出的字段可以满足业务要求"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-05-23 14:07",
+   "body": "https://zouwu.gitcode.com/requirements/requirement/detail/933"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-05-23 11:22",
+   "body": "由于此处用户提到需要导出的字段包括：标题 仓库 pr路径 创建时间 创建人 目标分支 合入时间 状态 **等**\n“等”的描述比较模糊，可能并不全面，为避免最终实现效果与预期结果差异，现在需要与用户核对并穷举一下需要导出的字段，目前可能涉及的字段如下（仅供参考），请先确认这些字段能够满足需求。\n[x]  项目：当前项目名称(仓库)\n[x] 链接：PR链接(路径)\n[x] 标题：PR标题\n[ ] 描述：PR描述\n[ ] 源分支：某组织的某项目的某分支\n[x] 目标分支：某组织的某项目的某分支\n[x]  创建时间：PR的创建时间\n[x]  创建人：PR的创建人\n[x]  合入时间：PR合入时间，为空则不填\n[x]  PR状态：已开启 / 已关闭 / 已合入\n[ ]  合入状态：允许合入 / 合入受阻\n[ ]  合入详情：存在冲突 / 门禁审查未通过 / 门禁审查人数不足 等\n[ ]  合并人：合并人员(单名)\n[ ]  审查人：审查人员(多名)\n[ ]  测试人：测试人员(多名)\n[ ]  评审人：评审人员(多名)\n[x]  Label： Label(多个)\n[ ]  里程碑：里程碑名称\n[ ]  看板：看板名称\n[x]  关联issue ：issue链接\n\n\n\n\n"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-05-21 16:15",
+   "body": "[@Hly2700w](https://gitcode.com/Hly2700w) "
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-05-14 10:44",
+   "body": ">1. 补丁版本\n>  在做补丁版本时候，我们会导出主干分支已经合入的所有PR列表，分给各个模块owner，排查是否需要将问题回合到补丁版本里面。\n>    指定时间范围，补丁版本排查这一段时间已合入的代码。\n>\t指定目标分支，涉及分支有合入的都需要分析。\n>\t状态有open|close|merged，只关注已合入的。\n>\t涉及很多个仓库，每个仓库要能支持导出。\n>\t\n>2. 内外协同\n>  内部有gauss内源仓库，会每隔2个月， 从社区导出最近这两个月，主干分支所有合入代码，分给各个模块责任人，排查是否内源也存在问题，是否需要同步。\n\n[@gitcode-xxm](https://gitcode.com/gitcode-xxm) "
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-05-13 20:14",
+   "body": "1. 补丁版本\n  在做补丁版本时候，我们会导出主干分支已经合入的所有PR列表，分给各个模块owner，排查是否需要将问题回合到补丁版本里面。\n    指定时间范围，补丁版本排查这一段时间已合入的代码。\n\t指定目标分支，涉及分支有合入的都需要分析。\n\t状态有open|close|merged，只关注已合入的。\n\t涉及很多个仓库，每个仓库要能支持导出。\n\t\n2. 内外协同\n  内部有gauss内源仓库，会每隔2个月， 从社区导出最近这两个月，主干分支所有合入代码，分给各个模块责任人，排查是否内源也存在问题，是否需要同步。"
+  },
+  {
+   "author": "gitcode-xxm",
+   "is_author": false,
+   "created_at": "2025-05-06 17:33",
+   "body": "参考节前沟通的内容，可以让业务负责补丁回合排查的同事，描述一下具体的场景？\n\n比如导出这些数据之后，是具体会怎么使用之类的，我们看看有没有其他的途径能够满足这个需求，之前说的是通过看板的导出，但是导出的信息目前来看，至少仓库、目标分支、合入时间、状态这些信息是没有的"
+  }
+ ]
+}

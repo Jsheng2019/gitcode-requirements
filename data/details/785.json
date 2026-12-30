@@ -1,0 +1,58 @@
+{
+ "number": 785,
+ "issue_updated_at": "2026-12-23 15:55",
+ "comment_count": 8,
+ "body": "### 描述\n\n1.看板当前排序的页面较混乱，希望添加排序/置顶的功能 便于管理\n2.看板内增加创建时间的字段，同时支持升序/降序的筛选\n3.看板增加支持导出问题单链接的功能\n4.看板针对每个小组（视图）体现总DI情况，对应关系 主要，严重3分 次要1分 其余0.1分\n5.负责人指定支持通过人名指定 当前只能手选",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "ShaoqiangLiu",
+   "is_author": false,
+   "created_at": "2025-08-16 16:26",
+   "body": "![image.png](https://raw.gitcode.com/user-images/assets/3941451/e2e825e0-2110-430f-bd7b-ec0d4bfbe82b/image.png 'image.png')"
+  },
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2025-07-14 21:23",
+   "body": "看板统计功能优化已上线\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/26863ea3-177f-458a-ba74-42cfc4d29744/image.png 'image.png')"
+  },
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2025-07-03 22:37",
+   "body": "看板列表支持名称排序已上线\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/86df63d1-efb5-4b79-a0d5-f2c320328a49/image.png 'image.png')\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/210770af-63a4-40c2-b222-b744c39d4fe9/image.png 'image.png')"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-06-25 19:31",
+   "body": ">看板针对每个小组（视图）体现总DI情况，对应关系 主要，严重3分 次要1分 其余0.1分\n>------\n>0623沟通【确认低优先级，可拆单】：需求改为统计页面支持按优先级选择x轴，能够统计各个优先级的数量即可。gitcode侧不统计分值，只统计数量。\n>![image.png](https://raw.gitcode.com/user-images/assets/3941451/10f4e92b-e755-4e20-8512-415a66649a7d/image.png 'image.png')\n\n驺吾：1080"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-06-25 19:30",
+   "body": ">看板当前排序的页面较混乱，希望添加排序/置顶的功能 便于管理\n>------\n>0623沟通：支持按名称排序\n\n驺吾：1079"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-06-23 15:57",
+   "body": "看板针对每个小组（视图）体现总DI情况，对应关系 主要，严重3分 次要1分 其余0.1分\n------\n0623沟通【确认低优先级，可拆单】：需求改为统计页面支持按优先级选择x轴，能够统计各个优先级的数量即可。gitcode侧不统计分值，只统计数量。\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/10f4e92b-e755-4e20-8512-415a66649a7d/image.png 'image.png')"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-06-23 15:48",
+   "body": "看板当前排序的页面较混乱，希望添加排序/置顶的功能 便于管理\n------\n0623沟通：支持按名称排序"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-06-20 10:35",
+   "body": "[ ] 看板当前排序的页面较混乱，希望添加排序/置顶的功能 便于管理【需沟通】\n[x] 看板内增加创建时间的字段，同时支持升序/降序的筛选【落库1041】\n[x] 看板增加支持导出问题单链接的功能【落库1060】\n[ ] 看板针对每个小组（视图）体现总DI情况，对应关系 主要，严重3分 次要1分 其余0.1分【需沟通】\n[x] 负责人指定支持通过人名指定 当前只能手选【落库1044】\n\n需要约个时间会上对一下具体需求"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "number": 2216,
+ "issue_updated_at": "2026-12-30 16:16",
+ "comment_count": 0,
+ "body": "### 描述\n\n 对于优先级（其他字段类似）的值没有变化时，不要有操作日志\n\n 如图：\n ![47b81c57-341b-49dc-afc4-e034423942d6.png](https://raw.atomgit.com/user-images/assets/3941451/02c856f9-c6d5-459a-8639-0ec2af9671e8/47b81c57-341b-49dc-afc4-e034423942d6.png '47b81c57-341b-49dc-afc4-e034423942d6.png')\n\n https://atomgit.com/src-openeuler/grafana/issues/624\n\n From: yangwei",
+ "priority": null,
+ "internal_record": null,
+ "comments": []
+}

@@ -1,0 +1,16 @@
+{
+ "number": 233,
+ "issue_updated_at": "2026-12-23 18:57",
+ "comment_count": 1,
+ "body": "## OpenAPI 错误反馈\n\n请填写以下信息，以帮助我们了解问题\n\n### OpenAPI URL 地址\n\nv5\n\n### 请求方法\n\nPOST\n\n### 需求方来源\n\n计算 OSDT\n\n### 错误描述\n\n参考接口文档：\n![image.png](https://cdn-img.gitcode.com/fa/ae/7f710a9a169866e7c6e0821b2c519e20cb7b9ee18994016b33c4d6f371b24d42.png 'image.png')\n新建文件，该接口的committer[name]几个参数，API文档显示未formdata类型，和content、message的body类型有冲突\n\n### 重现步骤\n\n构造入参如图：\n![image.png](https://cdn-img.gitcode.com/ee/ba/2e40eb6a7bc67abce3c92e82b0739eb995b4aaff7415625433970a851d44b0f4.png 'image.png')\n\n### 预期行为\n\n新建文件的author和comitter信息是入参传送的\n\n### 实际行为\n\n实际接口返回的author和commit信息还是入参传的token的人的信息\n![image.png](https://cdn-img.gitcode.com/da/de/41dadea1618145bbec4739171f2b715e4ed92fc4219d284ab87f4a5d9f03a1f0.png 'image.png')\n\n### 环境\n\nJmeter5.6.3",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2024-11-07 14:12",
+   "body": "与230重复"
+  }
+ ]
+}

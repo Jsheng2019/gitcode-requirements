@@ -1,0 +1,22 @@
+{
+ "number": 556,
+ "issue_updated_at": "2026-12-23 16:54",
+ "comment_count": 2,
+ "body": "## OH 数据迁移问题反馈\n\n请提供你在 OH 数据迁移过程中遇到的问题\n\n### 功能模块\n\npr\n\n### 问题简要描述\n\n2个接口获取的同一个PR的closed_at时间不同\n\n### 重现步骤\n\n![1737530925781.jpg](https://cdn-img.gitcode.com/da/ed/d39aedf1804e4b16a3ef3ad28908adb196322580d25eb95f9f188ec602ce70ba.jpg '1737530925781.jpg')\n\n1、获取单个Pull Request\ntrace-id: 4299d738cc1b18fe2abedba4181ea307\n\n2、获取Pull Request列表\ntrace-id: 246d2b30bf3cac9c27573780e1cf9988\n\n### 期望的结果\n\n### 实际的结果\n\n### 附加信息\n\n### 严重等级\n\n一般缺陷（Medium）",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-02-10 11:11",
+   "body": "已验证![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/a525140f-fa5d-4b10-8c75-2d95eb1c69a8/image.png 'image.png')"
+  },
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2025-02-08 20:28",
+   "body": "已上线修复\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/ce7919b5-08e5-4a06-9b18-40ed9d06f6e1/image.png 'image.png')\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/29b54c52-6d74-496a-8a7b-d1a42263fde7/image.png 'image.png')"
+  }
+ ]
+}

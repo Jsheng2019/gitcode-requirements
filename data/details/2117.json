@@ -1,0 +1,22 @@
+{
+ "number": 2117,
+ "issue_updated_at": "2026-12-23 10:23",
+ "comment_count": 2,
+ "body": "### 描述\n\n用户反馈现在AI检视普遍很慢，几个小时才会出结果\nPR链接：https://gitcode.com/cann/ops-math/pull/5901",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-11-06 14:22",
+   "body": "已进行优化，当前排队时间已缩减"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-09-22 14:15",
+   "body": "近期代码检视使用量快速增加导致性能下降，引起的慢的问题，内部正在沟通进行扩容，近期将升级"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "number": 1845,
+ "issue_updated_at": "2026-12-23 11:41",
+ "comment_count": 1,
+ "body": "### 描述\n\nPR：https://atomgit.com/src-openeuler/postgresql/pull/198\n下面是两个webhook的请求体，一个是pr创建的，一个是source change，但这个pr应该没有这个事件才对\n<a href=\"https://gitcode.com/user-attachments/files/3941451/7df7f3a0e367428fa07f201dcf3e6b8c.txt\" target=\"_blank\">7df7f3a0e367428fa07f201dcf3e6b8c.txt</a>\n<a href=\"https://gitcode.com/user-attachments/files/3941451/eb123c30df2d42b3b963d7b88dbdc3bc.txt\" target=\"_blank\">eb123c30df2d42b3b963d7b88dbdc3bc.txt</a>",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "gcw_LEXBvzPn",
+   "is_author": false,
+   "created_at": "2026-05-27 10:06",
+   "body": "7df7f3a0e367428fa07f201dcf3e6b8c.txt -> 对应请求 31356740-ccbc-4588-8f05-e8a4aa4ad508 的消息trace_id\neb123c30df2d42b3b963d7b88dbdc3bc.txt -> 对应请求 1e63eee0204f92c7006b773bc0fb671a/vDLVFI 的消息trace_id \n\n有多条trace-id 说明有多次请求，才会发送多条webhook，每一条webhook都能溯源，但是鉴于知悉问题时间过久，导致日志，数据等已经无法查询；从webhook的主体来看，一个是源代码更新，一个是创建pr的时候触发的，两者并不冲突"
+  }
+ ]
+}

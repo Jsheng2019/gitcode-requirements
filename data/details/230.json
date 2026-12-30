@@ -1,0 +1,52 @@
+{
+ "number": 230,
+ "issue_updated_at": "2026-12-23 18:57",
+ "comment_count": 7,
+ "body": "### 描述\n\n### 文档\n![image.png](https://cdn-img.gitcode.com/ef/ed/e30f98e6dca3717581ceae41e63f3a8d8c4588fed88b0049943c563d6450ab19.png 'image.png')\n\n### 文档中请求有 body 和 formdata 两种类型，这两种应该是互斥的\n\n### 使用 body 方式传 Committer 无效的\n![image.png](https://cdn-img.gitcode.com/ca/ab/ca14a937b80adcd1668ed6ebcf361fa071aa8a37f8b2a11b7825d47c3f5ebdcb.png 'image.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "weixin_37646636",
+   "is_author": false,
+   "created_at": "2024-11-14 20:35",
+   "body": "# 验收通过\n\n\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/a2aabb1e-9292-4e05-828c-b0d5082a7474/image.png 'image.png')"
+  },
+  {
+   "author": "aron1",
+   "is_author": false,
+   "created_at": "2024-11-14 17:34",
+   "body": "![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/38ca2d86-3f92-436a-93fc-83225c829ca0/image.png 'image.png')\n已上线"
+  },
+  {
+   "author": "ibforu",
+   "is_author": true,
+   "created_at": "2024-11-13 14:33",
+   "body": " [@aron1](https://gitcode.com/aron1)   [@gitcode-xxm](https://gitcode.com/gitcode-xxm)   \n\n功能OK，需要把 OpenAPI 文档 [新建文件](https://docs.gitcode.com/docs/openapi/repos/#4-%e6%96%b0%e5%bb%ba%e6%96%87%e4%bb%b6) 更新下  \n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/1b75048b-f27a-4c54-8997-a8833d59649b/image.png 'image.png')"
+  },
+  {
+   "author": "aron1",
+   "is_author": false,
+   "created_at": "2024-11-12 15:57",
+   "body": "已上线，待验收：\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/d32a7ab2-13ed-40cf-b7ea-6f6993e4e69d/image.png 'image.png')"
+  },
+  {
+   "author": "weixin_37646636",
+   "is_author": false,
+   "created_at": "2024-11-11 19:30",
+   "body": "# author 和 commiter 都不是必须的\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/eef334f6-0a6d-4170-8fd0-0431b1b07810/image.png 'image.png')"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2024-11-11 17:09",
+   "body": " [@dengmengmian](https://gitcode.com/dengmengmian)  [@gitcode-xxm](https://gitcode.com/gitcode-xxm) 作者已经支持，commiter需要底座支持"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": false,
+   "created_at": "2024-11-08 16:33",
+   "body": "更新文件，接口，也有同样的问题"
+  }
+ ]
+}

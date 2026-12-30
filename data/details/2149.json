@@ -1,0 +1,16 @@
+{
+ "number": 2149,
+ "issue_updated_at": "2026-12-30 15:24",
+ "comment_count": 1,
+ "body": "### 描述\n\nPR评论区偶现 评论 的时候，发送评论 按钮不见了\n\n![51a21a235c6ed56bd6d664a83693f31e.png](https://raw.atomgit.com/user-images/assets/3941451/c46f2644-4607-4ddc-b070-e9fd1cebe4ec/51a21a235c6ed56bd6d664a83693f31e.png '51a21a235c6ed56bd6d664a83693f31e.png')\n\nFrom: hu core",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-11-03 17:16",
+   "body": "已修复，待验收\nhttps://zouwu.gitcode.com/requirements/bug/detail/5409"
+  }
+ ]
+}

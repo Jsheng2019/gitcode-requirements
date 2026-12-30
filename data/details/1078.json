@@ -1,0 +1,22 @@
+{
+ "number": 1078,
+ "issue_updated_at": "2026-12-23 13:54",
+ "comment_count": 2,
+ "body": "### 描述\n\n在华为云 codearts 上配了两个 job，gitcode 的PR检查里面会显示这两个同名的检查任务，但里面的内容都是空的，理论上应该显示执行日志\nhttps://gitcode.com/jl-brother1/test/pull/1/check\n疑问：1. 这个是 codearts 主动调的 gitcode 的接口，还是gitcode自动显示的呢？2. 为什么显示的内容是空的？\n\nFrom: jianglong",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2025-09-16 16:45",
+   "body": "目前已经具备回显这个功能，现在没有显示是流水线接口数据没有传过来，目前底座詹世栩已经在找流水线同事陈瑜进行问题定位。"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2025-09-05 14:18",
+   "body": "![2af675924a563558caa4c37820500960.png](https://raw.gitcode.com/user-images/assets/3941451/0476e4d9-6faa-4d3a-b1ab-e40109ac564e/2af675924a563558caa4c37820500960.png '2af675924a563558caa4c37820500960.png')"
+  }
+ ]
+}

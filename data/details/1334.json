@@ -1,0 +1,64 @@
+{
+ "number": 1334,
+ "issue_updated_at": "2026-12-23 13:43",
+ "comment_count": 9,
+ "body": "### 描述\n\nhttps://api.gitcode.com/api/v5/enterprises/:enterprise/pull_requests接口能力增强：\n1：响应体中增加PR创建人author的信息\n2：响应体中增加总页数total_page的数据\n\nhttps://api.gitcode.com/api/v5/enterprises/:enterprise/pull_requests接口bug修复：\n1：筛选条件仓库名未生效，未能成功过滤出指定仓库的PR清单",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-05-07 09:52",
+   "body": "已上线，待验收。"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-04-30 14:20",
+   "body": "长时间未验收，此单暂时关闭，后续问题重新提单跟踪"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-04-23 15:52",
+   "body": "已上线，待验收。"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-01-13 15:15",
+   "body": "https://zouwu.gitcode.com/requirements/requirement/detail/3302\n企业PR列表接口支持按labels筛选\n"
+  },
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2025-11-13 20:56",
+   "body": "响应体已增加PR创建人author的信息\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/0621803b-162e-4721-aa91-10f2774ee89a/image.png 'image.png')"
+  },
+  {
+   "author": "yp_hw_user",
+   "is_author": true,
+   "created_at": "2025-11-11 15:59",
+   "body": "[@xiaogang_o](https://gitcode.com/xiaogang_o) \n1：希望这个接口能够增加label标签名筛选过滤的能力\n"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-11-10 15:04",
+   "body": "内部落单：https://zouwu.gitcode.com/requirements/requirement/detail/2728"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2025-11-10 09:26",
+   "body": "仓库筛选是未生效的 文档去掉这个参数 可以使用项目pr列表接口 \n\n"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2025-11-10 09:26",
+   "body": "总条数在header中\n\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/ea9610c0-1e54-4981-8a23-87779cb1872a/image.png 'image.png')"
+  }
+ ]
+}

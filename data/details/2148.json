@@ -1,0 +1,34 @@
+{
+ "number": 2148,
+ "issue_updated_at": "2026-12-23 10:20",
+ "comment_count": 4,
+ "body": "### 描述\n\n如题： 用户希望自定义角色可以支持设置私密issue\n\nFrom: xiexiunian",
+ "priority": null,
+ "internal_record": "https://zouwu.gitcode.com/requirements/requirement/detail/5364",
+ "comments": [
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-11-10 15:40",
+   "body": ">同时需要维护者也能设置issue为私密issue [@Hly2700w](https://gitcode.com/Hly2700w)\n\n已向底座补充此项内容"
+  },
+  {
+   "author": "yao-xiaobai",
+   "is_author": true,
+   "created_at": "2026-11-10 15:26",
+   "body": "同时需要维护者也能设置issue为私密issue [@Hly2700w](https://gitcode.com/Hly2700w)"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-11-06 18:52",
+   "body": "内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/5364"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-11-06 18:52",
+   "body": "### 会议沟通补充记录\n本需求暂时 **仅对权限点支持** ，允许自定义角色设置issue可见性字段；\n\n暂时不对issue可见性字段本身的逻辑做调整，包括但不限于：\n- 私密issue在被关闭前，无法转为公开\n- 私密issue被视为安全漏洞，允许提交「协作开发补丁」\n  ![image.png](https://raw.atomgit.com/user-images/assets/3941451/b2d27012-e2eb-4f2b-bc47-1f23f291fc44/image.png 'image.png')"
+  }
+ ]
+}

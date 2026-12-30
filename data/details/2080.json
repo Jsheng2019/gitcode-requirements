@@ -1,0 +1,28 @@
+{
+ "number": 2080,
+ "issue_updated_at": "2026-12-26 10:04",
+ "comment_count": 3,
+ "body": "### 描述\n\nhttps://gitcode.com/cann/cann-recipes-infer/pull/656/diffs\nPR特别卡顿，添加评论/跳转评论艰难，体感时延大于10s，导致review效率低",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "haimbb000",
+   "is_author": false,
+   "created_at": "2026-12-26 10:04",
+   "body": "PR 页面响应慢的问题已修复上线，本单标记为已完成。如打开 PR 或跳转评论仍明显卡顿，欢迎补充 PR 链接和触发步骤。"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-09-09 09:45",
+   "body": "已修复上线"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-08-27 16:36",
+   "body": "ssr渲染导致页面响应慢，待修复\nhttps://zouwu.gitcode.com/requirements/bug/detail/5001"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "number": 1250,
+ "issue_updated_at": "2026-12-23 13:47",
+ "comment_count": 5,
+ "body": "1. 用户希望拿到：\n**项目:**  提交数量、下载使用量、项目访问量\n**时间:**  0924 ~ 至今\n**仓库方位: **  https://gitcode.com/cann 下所有公开仓\n\n2. 用户希望通过接口拿到代码仓的下载统计数据，包括如下字段:\n    用户id、用户邮箱、操作类型、操作时间、IP\n\n 接收邮箱: yaoxiaotian@h-partners.com\n\n From: songchangxia",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2025-10-30 21:00",
+   "body": "需求已上线\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/aa2a0482-21c0-47a1-a958-28fefc91ce29/image.png 'image.png')"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-10-22 16:43",
+   "body": "已内部落单：https://zouwu.gitcode.com/requirements/requirement/detail/2536\n预计在11月13日前的迭代版本中上线"
+  },
+  {
+   "author": "yao-xiaobai",
+   "is_author": true,
+   "created_at": "2025-10-22 16:29",
+   "body": ">已提供导出附件，请确认附件内容是否符合要求，确认后再落接口需求\n\n符合要求"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-10-22 11:51",
+   "body": "已提供导出附件，请确认附件内容是否符合要求，确认后再落接口需求"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2025-10-20 10:55",
+   "body": "项目访问量 先提供数据 后续再看是否能够提供新接口\n下载统计数据 新加字段 邮箱ip"
+  }
+ ]
+}

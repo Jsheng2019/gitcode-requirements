@@ -1,0 +1,28 @@
+{
+ "number": 181,
+ "issue_updated_at": "2026-12-23 19:53",
+ "comment_count": 3,
+ "body": "### 描述\n\ngitcode 没有仓库的标签这个一功能，使用gitee \"替换所有仓库标签\" 接口，参考如下文档：\n\n替换所有仓库标签 ：[https://gitee.com/api/v5/swagger#/putV5ReposOwnerRepoProjectLabels](https://gitee.com/api/v5/swagger#/putV5ReposOwnerRepoProjectLabels)",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "weixin_37646636",
+   "is_author": false,
+   "created_at": "2024-11-05 10:12",
+   "body": "# 用户关闭issue\n\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/6e2a07a5-11b4-4795-9330-996c0d8a4d22/image.png 'image.png')"
+  },
+  {
+   "author": "ibforu",
+   "is_author": false,
+   "created_at": "2024-11-05 10:11",
+   "body": "后面如果需要，会转需求，现在关闭 Issue"
+  },
+  {
+   "author": "gitcode-xxm",
+   "is_author": false,
+   "created_at": "2024-10-24 13:53",
+   "body": "是的，目前没有给项目添加  Topic 的功能，这个接口暂时不提供"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "number": 395,
+ "issue_updated_at": "2026-12-23 17:03",
+ "comment_count": 1,
+ "body": "### 描述\n\n更新保护分支规则，入参merger、pusher传developer，更新后变成空\n![image.png](https://cdn-img.gitcode.com/cc/be/ccbe21efaaeab158547574f4c624898ce365aead0d64a6bcf77e98cd1be3bbb3.png 'image.png')\n\n更新后权限变成空了，应该是仓库管理员和开发者\n![image.png](https://cdn-img.gitcode.com/ba/ce/44b918ac014ebea7169bdac95506d796fbe3a4dc10b04bc884e6bf58c2e7f6f2.png 'image.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2024-11-28 11:35",
+   "body": "重复，更新到issue247"
+  }
+ ]
+}

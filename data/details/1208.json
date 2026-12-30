@@ -1,0 +1,22 @@
+{
+ "number": 1208,
+ "issue_updated_at": "2026-12-23 13:48",
+ "comment_count": 2,
+ "body": "### 描述\n\n![1758858478529.png](https://raw.gitcode.com/user-images/assets/3941451/49d369a3-d7ff-4d10-8316-5693721f12e5/1758858478529.png '1758858478529.png')\n\n希望能够有接口获取历史修改信息\n以及点赞、踩的用户信息",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2025-10-27 09:31",
+   "body": "已经上线"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-10-20 19:27",
+   "body": "内部落单：https://zouwu.gitcode.com/requirements/requirement/detail/2544"
+  }
+ ]
+}

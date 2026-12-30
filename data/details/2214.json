@@ -1,0 +1,16 @@
+{
+ "number": 2214,
+ "issue_updated_at": "2026-12-30 16:28",
+ "comment_count": 1,
+ "body": "### 描述\n\nopenEuler社区仓库较多，pr数也较多，目前配置了最大并发度进行限制，超过数量的pr进行排队。但是有些pr优先级较高（如内核更新等），需要优先执行，现状是必须按顺序排队，希望能支持插队（优先级抢占）能力，可一步进入排队队首",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-12-30 11:04",
+   "body": "已同步流水线，待流水线内部确认"
+  }
+ ]
+}

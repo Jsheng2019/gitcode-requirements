@@ -1,0 +1,22 @@
+{
+ "number": 1899,
+ "issue_updated_at": "2026-12-23 11:37",
+ "comment_count": 2,
+ "body": "## 新增 OpenAPI 反馈\n\n请提供您对 OpenAPI 的建议或功能请求\n\n### 功能名称\n\n提供代码仓runner配置详情接口\n\n### 功能描述\n\n仓库配置的runner信息提供获取接口\nrunner类型：自定义主机runner、自定义K8srunner等\n\n### 使用场景\n\n查询runner配置\n\n### 优先级\n\n高",
+ "priority": "高",
+ "internal_record": "https://zouwu.gitcode.com/requirements/requirement/detail/4294",
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-06-11 19:23",
+   "body": "已上线，待验收\nhttps://docs.gitcode.com/docs/apis/get-api-v-8-repos-owner-repo-actions-runners\nhttps://docs.gitcode.com/docs/apis/get-api-v-8-orgs-org-actions-runner-groups\nhttps://docs.gitcode.com/docs/apis/get-api-v-8-orgs-org-actions-runner-groups-runner-group-id-runners\nhttps://docs.gitcode.com/docs/apis/get-api-v-8-orgs-org-actions-runner-groups-runner-group-id\n\n"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-06-01 16:23",
+   "body": "只是查询的话，我们先给出GET相关接口可以吗？例如：\n- Runner 查询能力\n\t- 查询指定组织下的所有 Runner\n\t- 查询指定仓库下的所有 Runner\n\t- 获取指定 Runner 的详细配置信息\n- Runner Group 查询能力\n\t- 查询指定组织下的所有 Runner Group\n    - 获取指定 Runner Group 的详细信息\n    - 查询指定 Group 下的所有 Runner\n\n> 内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/4294\n    "
+  }
+ ]
+}

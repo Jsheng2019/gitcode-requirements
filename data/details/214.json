@@ -1,0 +1,28 @@
+{
+ "number": 214,
+ "issue_updated_at": "2026-12-23 18:57",
+ "comment_count": 3,
+ "body": "## OpenAPI 错误反馈\n\n请填写以下信息，以帮助我们了解问题\n\n### OpenAPI URL 地址\n\nv5\n\n### 请求方法\n\nGET\n\n### 需求方来源\n\n计算 OSDT\n\n### 错误描述\n\n获取某个Pull Request的所有评论，该接口的入参end_id无效\n![image.png](https://cdn-img.gitcode.com/eb/cc/e3bcc04c7da39fedddfbb7c88f562f156f9b854fff641a45e5149c062f296bf5.png 'image.png')\n\n### 重现步骤\n\n构造请求如下图\n![image.png](https://cdn-img.gitcode.com/fe/ff/3f2e4f27425f5b6e4f489ed81f120e350dc31af3b9d97da85ec4f83cb2cfd014.png 'image.png')\n结果还是返回的所有评论\n\n### 预期行为\n\n只返回id最大为1474691的所有评论\nend_id是这样用的吗？\n\n### 实际行为\n\n### 环境\n\nJmeter5.6.3",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "ibforu",
+   "is_author": false,
+   "created_at": "2024-11-15 14:51",
+   "body": "验收完毕"
+  },
+  {
+   "author": "aron1",
+   "is_author": false,
+   "created_at": "2024-11-14 17:34",
+   "body": "已上线：\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/850424fe-a72b-46d0-9761-1ecdb423075d/image.png 'image.png')"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2024-11-08 16:25",
+   "body": " [@gitcode-xxm](https://gitcode.com/gitcode-xxm) 这个参数无意义, 接口文档建议取消这个参数"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "number": 1973,
+ "issue_updated_at": "2026-12-23 10:30",
+ "comment_count": 1,
+ "body": "### 描述\n\n命令触发/ai review 未生效\nhttps://gitcode.com/opengauss/oGMemory/pull/105",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-07-03 13:34",
+   "body": "原因：命令触发/ai review后，pr进入后台队列进行排队，排队时，pr被强制推送，导致队列取消。\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/99a2068b-d02e-4bdf-814e-64dbcd4692dd/image.png 'image.png')"
+  }
+ ]
+}

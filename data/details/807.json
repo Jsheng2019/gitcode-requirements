@@ -1,0 +1,40 @@
+{
+ "number": 807,
+ "issue_updated_at": "2026-12-23 15:54",
+ "comment_count": 5,
+ "body": "### 描述\n\n参考gitee，pr合入时自动生成的commit_id会带有 !{pr_id} 的标识表示是合入自动生成的commit_id\ngitcode虽然提供了类似 See merge request: cann/ci_test!1 的标识，但是直接调用 open-api 获取仓库所有提交 的时候无法获取该标识，只有简写的commit_msg\n\n功能用途：\npatch同步代码时，pr的最后合入commit_id会squash pr对应的所有commit_id，需要用这个commit_id下载patch用于同步\n\n响应体：\n\n[\n  {\n    \"url\": \"https://api.gitcode.com/api/v5/repos/CANN/ci_test/commits/c3efc1201cc8c0afd3a89de3b219c99df29a20f9\",\n    \"sha\": \"c3efc1201cc8c0afd3a89de3b219c99df29a20f9\",\n    \"html_url\": \"https://gitcode.com/CANN/ci_test/commits/detail/c3efc1201cc8c0afd3a89de3b219c99df29a20f9\",\n    \"comments_url\": \"https://api.gitcode.com/api/v5/repos/CANN/ci_test/commits/c3efc1201cc8c0afd3a89de3b219c99df29a20f9/comments\",\n    \"commit\": {\n      \"author\": {\n        \"name\": \"m30012272\",\n        \"date\": \"2025-06-03T07:07:24+08:00\",\n        \"email\": \"m30012272@noreply.gitcode.com\",\n        \"login\": \"m30012272\"\n      },\n      \"committer\": {\n        \"name\": \"m30012272\",\n        \"date\": \"2025-06-03T07:07:24+08:00\",\n        \"email\": \"m30012272@noreply.gitcode.com\",\n        \"login\": \"m30012272\"\n      },\n      \"tree\": {\n        \"sha\": \"c524efa834986d6d2804f0ef636c3a6f5b3ff433\",\n        \"url\": \"https://api.gitcode.com/api/v5/repos/CANN/ci_test/git/trees/c524efa834986d6d2804f0ef636c3a6f5b3ff433\"\n      },\n      \"message\": \"merge test_merge into main\"\n    },\n    \"author\": {\n      \"name\": \"m30012272\",\n      \"email\": \"m30012272@noreply.gitcode.com\",\n      \"id\": 5837287,\n      \"login\": \"m30012272\",\n      \"type\": \"User\"\n    },\n    \"committer\": {\n      \"name\": \"m30012272\",\n      \"date\": \"2025-06-03T07:07:24+08:00\",\n      \"email\": \"m30012272@noreply.gitcode.com\",\n      \"id\": 5837287,\n      \"login\": \"m30012272\",\n      \"type\": \"User\"\n    },\n    \"parents\": [\n      {\n        \"sha\": \"63a6c50109799c4d08fe0ddf3473594b0890eac3\",\n        \"url\": \"https://api.gitcode.com/api/v5/repos/CANN/ci_test/commits/63a6c50109799c4d08fe0ddf3473594b0890eac3\"\n      },\n      {\n        \"sha\": \"3553a2c6f274c1c4898e1e3198f175787a86e5c9\",\n        \"url\": \"https://api.gitcode.com/api/v5/repos/CANN/ci_test/commits/3553a2c6f274c1c4898e1e3198f175787a86e5c9\"\n      }\n    ]\n  },\n  {\n    \"url\": \"https://api.gitcode.com/api/v5/repos/CANN/ci_test/commits/3553a2c6f274c1c4898e1e3198f175787a86e5c9\",\n    \"sha\": \"3553a2c6f274c1c4898e1e3198f175787a86e5c9\",\n    \"html_url\": \"https://gitcode.com/CANN/ci_test/commits/detail/3553a2c6f274c1c4898e1e3198f175787a86e5c9\",\n    \"comments_url\": \"https://api.gitcode.com/api/v5/repos/CANN/ci_test/commits/3553a2c6f274c1c4898e1e3198f175787a86e5c9/comments\",\n    \"commit\": {\n      \"author\": {\n        \"name\": \"m30012272\",\n        \"date\": \"2025-06-03T07:06:39+08:00\",\n        \"email\": \"m30012272@noreply.gitcode.com\",\n        \"login\": \"m30012272\"\n      },\n      \"committer\": {\n        \"name\": \"m30012272\",\n        \"date\": \"2025-06-03T07:06:39+08:00\",\n        \"email\": \"m30012272@noreply.gitcode.com\",\n        \"login\": \"m30012272\"\n      },\n      \"tree\": {\n        \"sha\": \"c524efa834986d6d2804f0ef636c3a6f5b3ff433\",\n        \"url\": \"https://api.gitcode.com/api/v5/repos/CANN/ci_test/git/trees/c524efa834986d6d2804f0ef636c3a6f5b3ff433\"\n      },\n      \"message\": \"update: 更新文件 README.md\"\n    },\n    \"author\": {\n      \"name\": \"m30012272\",\n      \"email\": \"m30012272@noreply.gitcode.com\",\n      \"id\": 5837287,\n      \"login\": \"m30012272\",\n      \"type\": \"User\"\n    },\n    \"committer\": {\n      \"name\": \"m30012272\",\n      \"date\": \"2025-06-03T07:06:39+08:00\",\n      \"email\": \"m30012272@noreply.gitcode.com\",\n      \"id\": 5837287,\n      \"login\": \"m30012272\",\n      \"type\": \"User\"\n    },\n    \"parents\": [\n      {\n        \"sha\": \"63a6c50109799c4d08fe0ddf3473594b0890eac3\",\n        \"url\": \"https://api.gitcode.com/api/v5/repos/CANN/ci_test/commits/63a6c50109799c4d08fe0ddf3473594b0890eac3\"\n      }\n    ]\n  },\n  {\n    \"url\": \"https://api.gitcode.com/api/v5/repos/CANN/ci_test/commits/63a6c50109799c4d08fe0ddf3473594b0890eac3\",\n    \"sha\": \"63a6c50109799c4d08fe0ddf3473594b0890eac3\",\n    \"html_url\": \"https://gitcode.com/CANN/ci_test/commits/detail/63a6c50109799c4d08fe0ddf3473594b0890eac3\",\n    \"comments_url\": \"https://api.gitcode.com/api/v5/repos/CANN/ci_test/commits/63a6c50109799c4d08fe0ddf3473594b0890eac3/comments\",\n    \"commit\": {\n      \"author\": {\n        \"name\": \"songchangxia\",\n        \"date\": \"2025-02-18T07:23:28+08:00\",\n        \"email\": \"songchangxia@huawei.com\",\n        \"login\": \"songchangxia\"\n      },\n      \"committer\": {\n        \"name\": \"songchangxia\",\n        \"date\": \"2025-02-18T07:23:28+08:00\",\n        \"email\": \"songchangxia@huawei.com\",\n        \"login\": \"songchangxia\"\n      },\n      \"tree\": {\n        \"sha\": \"fb171195fa140348dcbf53dc9b071666b49f97bb\",\n        \"url\": \"https://api.gitcode.com/api/v5/repos/CANN/ci_test/git/trees/fb171195fa140348dcbf53dc9b071666b49f97bb\"\n      },\n      \"message\": \"Initial commit\"\n    },\n    \"author\": {\n      \"name\": \"songchangxia\",\n      \"email\": \"songchangxia@huawei.com\",\n      \"id\": 426131,\n      \"login\": \"songchangxia\",\n      \"type\": \"User\"\n    },\n    \"committer\": {\n      \"name\": \"songchangxia\",\n      \"date\": \"2025-02-18T07:23:28+08:00\",\n      \"email\": \"songchangxia@huawei.com\",\n      \"id\": 426131,\n      \"login\": \"songchangxia\",\n      \"type\": \"User\"\n    }\n  }\n]",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2025-06-06 20:19",
+   "body": "功能已上线\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/85af6167-4e9c-42e9-9f7b-3630262188eb/image.png 'image.png')"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2025-06-05 14:46",
+   "body": "0606上线"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-06-05 11:04",
+   "body": "https://zouwu.gitcode.com/requirements/requirement/detail/969"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2025-06-05 10:40",
+   "body": "与产品经理确认，参考github的格式 message中同时返回commit描述和扩展信息 用\\n\\n链接![image.png](https://raw.gitcode.com/user-images/assets/3941451/4e90e7ad-0bd7-433c-9c08-74e1c1810f55/image.png 'image.png')\n\n\n涉及接口，仓库commit列表，commit详情"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-06-05 10:19",
+   "body": "分析中"
+  }
+ ]
+}

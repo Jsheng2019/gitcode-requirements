@@ -1,0 +1,22 @@
+{
+ "number": 829,
+ "issue_updated_at": "2026-12-23 15:52",
+ "comment_count": 2,
+ "body": "### 描述\n\npr界面底下的评论建议可以增加一个开关，只过滤出检视人提出的检视意见。事件信息太多非常容易折叠掉有用信息",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2025-06-25 10:15",
+   "body": "已上线检视意见跳转功能，由于是新功能，检视意见位置需要存数据库，历史数据无法兼容\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/026c7255-a14a-49ed-9f0d-d5811a382158/image.png 'image.png')"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-06-17 21:26",
+   "body": "我们目前产品规划中有一个“支持快速跳转检视意见”的需求正在开发中，届时会将代码检视意见过滤并单独形成一个小窗口进行展示，用户可以通过小窗口快速查看检视意见，并支持点击对应检视意见跳转到该检视意见所在的代码行查看上下文，功能类似于GitHub的检视意见跳转，该功能预计近期会上线，应该可以满足您的需求，如下图：\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/ee12e9de-9276-4a64-b34a-e8996bf15281/image.png 'image.png')\n"
+  }
+ ]
+}

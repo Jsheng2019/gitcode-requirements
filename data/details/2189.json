@@ -1,0 +1,16 @@
+{
+ "number": 2189,
+ "issue_updated_at": "2026-12-30 15:12",
+ "comment_count": 1,
+ "body": "### 描述\n\n用户希望检视意见的问题反馈能够更详细一点，\nFor eg: https://gitcode.com/Ascend/msagent/pull/471\n![40efc3af-fa30-4796-b078-c11047957168.png](https://raw.atomgit.com/user-images/assets/3941451/66603b8e-5e6a-4dc9-9602-7612d96bdfab/40efc3af-fa30-4796-b078-c11047957168.png '40efc3af-fa30-4796-b078-c11047957168.png')\n如截图，显示的问题统计没有具体的说明\n\n![fdbe28c8-fa4a-48d7-945a-094266764c08.png](https://raw.atomgit.com/user-images/assets/3941451/7631c338-3bbb-406a-a75a-9a666be14f29/fdbe28c8-fa4a-48d7-945a-094266764c08.png 'fdbe28c8-fa4a-48d7-945a-094266764c08.png')\n\nFrom: xiezuomeng",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-12-18 14:37",
+   "body": "将最低评论级别改为低，就会评论p3的问题\n![企业微信截图_9c9c5645-7e6a-4cba-8a66-14201cfdbc9d.png](https://raw.atomgit.com/user-images/assets/3941451/dd910afb-b326-46e8-984f-113d61735f37/企业微信截图_9c9c5645-7e6a-4cba-8a66-14201cfdbc9d.png '企业微信截图_9c9c5645-7e6a-4cba-8a66-14201cfdbc9d.png')"
+  }
+ ]
+}

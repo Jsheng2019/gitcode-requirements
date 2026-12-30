@@ -1,0 +1,28 @@
+{
+ "number": 1913,
+ "issue_updated_at": "2026-12-23 10:32",
+ "comment_count": 3,
+ "body": "### 描述\n\n详情链接： https://atomgit.com/openeuler/infrastructure/issues/428",
+ "priority": null,
+ "internal_record": "https://zouwu.gitcode.com/requirements/requirement/detail/4394",
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-09-04 13:43",
+   "body": "已对页面进行优化，待验收"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-08-27 16:30",
+   "body": "已在测试中\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/3576c7e3-8e0b-42a3-9b01-77e4161a0961/image.png 'image.png')"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-06-12 15:42",
+   "body": "经分析，卡顿原因是diff文件过多时，默认未读diff均展开引发，将对此进行优化\n> 内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/4394"
+  }
+ ]
+}

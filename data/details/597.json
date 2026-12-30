@@ -1,0 +1,58 @@
+{
+ "number": 597,
+ "issue_updated_at": "2026-12-23 16:04",
+ "comment_count": 8,
+ "body": "### 描述\n\n列出一个组织的所有成员：\ncurl -L 'https://api.gitcode.com/api/v5/orgs/openUBMC/members?access_token=HcEM7xFhdDiiuVY2z9fUBxH8&page=2&per_page=100' \\\n-H 'Accept: application/json'\n返回：\n {\n    \"followers_url\": \"https://api.gitcode.com/api/v5/users/z30066551/followers\",\n    \"html_url\": \"https://gitcode.com/z30066551\",\n<span style=\"color:#e60000;\">    \"id\": \"4020936\",\n    \"login\": \"z30066551\",\n    \"name\": \"Zhangliji\",</span>\n    \"type\": \"User\",\n    \"url\": \"https://api.gitcode.com/api/v5/z30066551\"\n  }\n\n获取组织成员详情：\ncurl -L 'https://api.gitcode.com/api/v5/orgs/openUBMC/members/Ninth999?access_token=VD8FEXDa7RVFVkye3rz_xSox' \\\n-H 'Accept: application/json'\n返回：\n<span style=\"color:#e60000;\">    \"id\": \"67a703a2358e2823fa572ce7\",\n    \"login\": \"Ninth999\",\n    \"name\": \"Zhangliji\",</span>\n\n获取企业的一个成员：\ncurl -L 'https://api.gitcode.com/api/v5/enterprises/openUBMC/members/Ninth999?access_token=HcEM7xFhdDiiuVY2z9fUBxH8' \\\n-H 'Accept: application/json'\n返回：\n{\n  \"user\": {\n    \"html_url\": \"https://gitcode.com/Ninth999\",\n<span style=\"color:#e60000;\">    \"id\": \"4020936\",\n    \"login\": \"Ninth999\",\n    \"name\": \"z30066551\"</span>\n  }\n\n该员工修改过用户名和昵称，现在这几个接口查回来的name和login不一致，id也不一致",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-03-21 09:58",
+   "body": "已验证\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/aa955de6-0787-4f17-9628-e121219a2f2d/image.png 'image.png')\n\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/512cb66e-f8c9-40b3-92d8-30a6e1215f21/image.png 'image.png')\n\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/db60cb01-4432-4864-9dbd-2b8171e3ff46/image.png 'image.png')"
+  },
+  {
+   "author": "aron1",
+   "is_author": false,
+   "created_at": "2025-03-20 20:01",
+   "body": "已上线修复：\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/26ec8d02-65ba-4b31-9a5d-695cdef9967d/image.png 'image.png')\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/dc441369-5822-4660-938b-253351b75137/image.png 'image.png')"
+  },
+  {
+   "author": "dengmengmian",
+   "is_author": false,
+   "created_at": "2025-03-18 15:49",
+   "body": "列出一个组织的所有成员的 Login 取值错误。20 号发版。@wxltrulli "
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-03-18 14:43",
+   "body": "[@xiaogang](https://gitcode.com/xiaogang) 列出一个组织的所有成员：这个接口查询到\"user_id\": \"4020936”的用户，login是z30066551\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/3f8a5a7b-a413-4b42-902c-7be13b0f5db4/image.png 'image.png')\n\n获取组织成员详情，这个接口\"user_id\": \"4020936”的用户，login是Ninth999\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/878dc5fc-fa13-462d-853a-6f6699647f05/image.png 'image.png')\n"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2025-03-14 11:48",
+   "body": "[@wxltrulli](https://gitcode.com/wxltrulli) login是用户名。name是昵称"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-03-07 09:10",
+   "body": ">这三个接口统一加两个字段 object_id和user_id\n\n[@xiaogang](https://gitcode.com/xiaogang) 还有个问题是，同一个人查出来的login、name不同"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2025-03-04 17:42",
+   "body": "3/6修复\n"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2025-03-04 17:41",
+   "body": "这三个接口统一加两个字段 object_id和user_id"
+  }
+ ]
+}

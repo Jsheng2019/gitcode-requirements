@@ -1,0 +1,46 @@
+{
+ "number": 696,
+ "issue_updated_at": "2026-12-23 16:00",
+ "comment_count": 6,
+ "body": "### 描述\n\nhttps://gitcode.com/opengauss/Plugin/pull/2098\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/0d429588-4cad-4805-af18-154ac14638a5/image.png 'image.png')\n![image.png](https://cdn-img.gitcode.com/db/ab/670d294940b4ab5d12526bbd04c5762fade4848bea7d470ef04399a133568529.png 'image.png')\n\n在描述里面关联的issue，在右侧关联issue搜索不到，没有展示在第一个",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-05-16 11:06",
+   "body": "已验证"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-05-16 10:53",
+   "body": "![image.png](https://raw.gitcode.com/user-images/assets/3941451/cb3df5a6-a8db-405a-8098-4c1299b3f3de/image.png 'image.png')"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-05-13 17:47",
+   "body": "515上线"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-05-06 16:48",
+   "body": "https://zouwu.gitcode.com/requirements/requirement/detail/806"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-04-28 20:06",
+   "body": "![image.png](https://raw.gitcode.com/user-images/assets/3941451/9357166f-07bb-4319-b986-c58075b4d44f/image.png 'image.png')\n参考github，在描述里面添加的issue，在右侧手动关联issue是展示出来了的，置灰不能操作"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-04-28 18:24",
+   "body": "产品设计如此，在描述里关联的issue，不允许用户通过右侧搜索中进行取消等操作"
+  }
+ ]
+}

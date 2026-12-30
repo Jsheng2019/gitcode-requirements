@@ -1,0 +1,34 @@
+{
+ "number": 1914,
+ "issue_updated_at": "2026-12-23 10:32",
+ "comment_count": 4,
+ "body": "### 描述\n\n新增 Action 复合操作能力，可批量串联多步骤任务，精简配置、减少流水线文件冗余，提升编排效率与运维便捷性。\n参考样例：https://github.com/Jsheng2019/Start_Workflow/actions/runs/26990125536/workflow",
+ "priority": null,
+ "internal_record": "https://zouwu.gitcode.com/requirements/requirement/detail/4352",
+ "comments": [
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-06-18 15:00",
+   "body": "# GitCode Actions 类型插件元数据语法参考\n\n开发 GitCode Actions 插件需要遵循一系列规范和最佳实践，并兼容 GitHub Action 类型插件的语法与规范，确保插件能够在不同的环境中稳定运行。本文档涵盖插件元数据定义、代码开发、安全规范、测试调测及打包发布的完整流程。\n\n## 适用对象\n\n本文档面向 GitCode Actions 类型插件的开发人员。\n\n## 插件项目结构\n\nGitCode Actions 插件的项目目录结构如下：\n\n```\naction-repo/\n├── dist/\n│   └── index.js              # 插件核心代码（构建产物）\n│   └── stop.js               # [可选] 插件停止后处理代码\n├── action.yml                # 插件元数据文件\n└── README.md                 # 插件说明文档\n```\n\n| 目录/文件 | 说明 |\n|-----------|------|\n| `action.yml` | 元数据文件，定义插件输入参数、输出结果、执行文件等核心配置 |\n| `dist/` | 可执行代码所在目录，由构建工具生成 |\n| `README.md` | 插件的详细介绍文档 |\n| 其他 | JS/TS 项目开发源码，目录结构无强制规定 |\n\n> **注意**\n> - 插件打包文件必须为 `.zip` 后缀\n> - 插件包根目录下必须包含元数据文件 `action.yml`\n\n**脚手架工程：** [action-demo](https://github.com/WooSharing/action-demo.git)\n\n---\n\n## `action.yml` 元数据语法\n\n`action.yml` 是插件的核心配置文件，包含插件的元数据、输入输出、运行环境等信息。在 使用 `action.yml` 来识别和加载插件。\n\n### 完整示例\n\n```yaml\n# action.yml\nname: 'action-demo'\nversion: '1.0.0'\nauthor: 'XXX'\ndescription: '样例插件'\ninputs:\n  token:\n    description: 'token'\n    required: true\n    default: ${{ X_AUTH_TOKEN }}\n  key_input:\n    description: '单行输入测试'\n    required: true\n    default: test\n    layout:\n      type: 'input'\n      label: '单行输入'\n      extend_prop:\n        visible_conditions:\n        - comp: 'token'\n          symbol: '!=='\n          value: 'test'\n        disabled_conditions:\n        - comp: 'token'\n          symbol: '==='\n          value: 'test'\n      validation:\n        required_message: '请输入值'\n        regex: '^[a-zA-Z0-9-_\\\\u4e00-\\\\u9fa5]{1,32}$'\n        regex_message: '类型错误'\noutputs:\n  record_id:\n    description: \"recordId\"\n  compile_error:\n    description: \"编译错误数\"\n    type: metrics\n    properties:\n      catalog_cn: \"编译报告\"\n      catalog_en: \"Compile Report\"\n      name_cn: \"编译错误数\"\n      name_en: \"Number of Compilation Errors\"\nruns:\n  using: 'node16'\n  main: 'dist/main.js'\n  post: 'dist/stop.js'\n```\n\n### 文件格式规范\n\n| 规则 | 说明 |\n|------|------|\n| 格式 | **强制** YAML 格式 |\n| 文件名 | **强制** 必须命名为 `action.yml`，大小写敏感 |\n\n### 命名规范\n\n> 这条回复较长，此处只保留开头部分，完整内容请到 GitCode 上的原 issue 查看。"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-06-18 15:00",
+   "body": "# 插件指南\n\n本文档介绍如何在 GitCode Actions 中使用和开发 Action 插件。\n\n> 💡 完整的插件开发规范请参考 [GitCode Actions 插件开发规范](./字典文件/GitCode Actions 插件开发规范.md)\n\n---\n\n## 一、什么是 Action 插件？\n\n**Action 插件** 是可复用的操作组件，封装了特定的功能，可在工作流的 `steps` 中通过 `uses` 调用。\n\n**常见插件：**\n- `checkout` - 检出代码\n- `setup-node` - 安装 Node.js\n- `upload-artifact` - 上传构建产物\n\n---\n\n## 二、使用插件\n\n### 2.1 引用方式总览\n\n| 方式 | 语法 | 说明 |\n|------|------|------|\n| 官方插件 | `uses: action-name@ref` | 直接写插件名称 |\n| 开源插件 | `uses: owner/repo@ref` | GitCode 公开仓库中的插件 |\n| 本仓引用 | `uses: ./path/to/action` | 当前仓库中的插件 |\n| 跨仓引用 | `uses: owner/repo/path@ref` | 其他仓库中的插件 |\n\n### 2.2 官方插件\n\nGitCode 提供了官方维护的插件，可以直接使用插件名称引用：\n\n```yaml\nsteps:\n  - uses: checkout@v4\n  - uses: setup-node@v4\n  - uses: cache@v4\n  - uses: upload-artifact@v4\n```\n\n**常用官方插件：**\n\n| 插件 | 用途 | 引用方式 |\n|------|------|----------|\n| `checkout` | 检出代码 | `checkout@v4` |\n| `setup-node` | 安装 Node.js | `setup-node@v4` |\n| `setup-python` | 安装 Python | `setup-python@v5` |\n| `setup-java` | 安装 Java | `setup-java@v4` |\n| `cache` | 缓存依赖 | `cache@v4` |\n| `upload-artifact` | 上传产物 | `upload-artifact@v4` |\n| `download-artifact` | 下载产物 | `download-artifact@v4` |\n\n### 2.3 开源插件\n\nGitCode 公开仓库中的开源插件：\n\n```yaml\nsteps:\n  - uses: my-org/my-action@v1              # 引用仓库根目录\n  - uses: my-org/my-action/setup@v1        # 引用子目录\n```\n\n### 2.4 本仓引用\n\n引用当前仓库中自定义的插件：\n\n```\n你的仓库\n├── .gitcode\n│   └── actions\n│       └── my-action\n│           ├── action.yml\n│           └── index.js\n└── .gitcode\n    └── workflows\n        └── ci.yml\n```\n\n```yaml\n# .gitcode/workflows/ci.yml\nsteps:\n  - uses: checkout@v4\n  - uses: ./.gitcode/actions/my-action\n```\n\n### 2.5 跨仓引用\n\n引用其他仓库中的插件：\n\n```yaml\nsteps:\n  - uses: other-org/shared-actions@v1\n  - uses: other-org/shared-actions/setup-node@v1\n```\n\n### 2.6 版本指定方式\n\n| 方式 | 语法 | 说明 |\n|------|------|------|\n| Tag | `@v1` | 推荐，语义化版本 |\n| 分支 | `@main` | 跟踪最新代码 |\n| SHA | `@a1b2c3d` | 精确锁定版本 |\n\n### 2.7 传递参数\n\n使用 `with` 关键字传递参数：\n\n```yaml\nsteps:\n  - uses: setup-node@v4\n    with:\n      node-version: '18'\n      cache: 'npm'\n```\n\n> 这条回复较长，此处只保留开头部分，完整内容请到 GitCode 上的原 issue 查看。"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-06-11 16:19",
+   "body": "目前已支持：同仓的action复用能力，跨仓的action后续支持（预计630）"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-06-05 18:46",
+   "body": "内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/4352"
+  }
+ ]
+}

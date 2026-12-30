@@ -1,0 +1,16 @@
+{
+ "number": 185,
+ "issue_updated_at": "2026-12-23 19:53",
+ "comment_count": 1,
+ "body": "### 描述\n\n导入仓库，不能批量导入仓库或者按照组织导入",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "weixin_37646636",
+   "is_author": false,
+   "created_at": "2024-10-24 09:54",
+   "body": "和用户沟通完毕：功能新需求，目前接口切换阶段，非刚需新需求 后续接口切换完毕后再做。"
+  }
+ ]
+}

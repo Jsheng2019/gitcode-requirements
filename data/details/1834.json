@@ -1,0 +1,34 @@
+{
+ "number": 1834,
+ "issue_updated_at": "2026-12-26 10:03",
+ "comment_count": 4,
+ "body": "### 描述\n\n检查页面，当任务太多，打开后看不清楚，\n![图片.png](https://raw.gitcode.com/user-images/assets/3941451/7ceab9fa-7bfd-4f90-a904-d1e85de00800/图片.png '图片.png')\n\n鼠标放到红框内，ｃｔｒｌ　＋　滚轮放大可看清楚，但是稍有不慎，鼠标移动出框，就导致了整个页面的缩放，操作不方便．\n\n建议参考：\nｐｒ评论中这个链接点开后显示的任务列表更友好，打开能看清楚\n![图片.png](https://raw.gitcode.com/user-images/assets/3941451/947a6fc1-a856-4809-bd28-79fc6b52e665/图片.png '图片.png')\n![图片.png](https://raw.gitcode.com/user-images/assets/3941451/e8a3a71d-3ece-4def-9080-0f49e0b19400/图片.png '图片.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "haimbb000",
+   "is_author": false,
+   "created_at": "2026-12-26 10:03",
+   "body": "新版流水线已调整检查页面的任务展示，本单标记为已完成。如任务较多时仍不便查看，欢迎在原帖补充流水线链接或截图。"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-07-02 15:00",
+   "body": "新版流水线中对页面进行了重新调整，待验收\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/aff9c349-f1fe-416c-8a5e-abbf0b885428/image.png 'image.png')"
+  },
+  {
+   "author": "stevenaw0",
+   "is_author": true,
+   "created_at": "2026-05-14 17:13",
+   "body": ">将对此进行持续优化，基于GitHub功能对齐后，再进行调整\n>https://github.com/pytorch/pytorch/actions/runs/24986269710?pr=181562\n>![image.png](https://raw.gitcode.com/user-images/assets/3941451/8741a38e-e0f2-4c08-8936-105560cada0a/image.png 'image.png')\n\n[@Hly2700w](https://gitcode.com/Hly2700w) \n\n之前交流过，这个不清晰，放大后又看不到全貌。\n期望采用更加清晰明了的展示方式"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-05-14 16:43",
+   "body": "将对此进行持续优化，基于GitHub功能对齐后，再进行调整\nhttps://github.com/pytorch/pytorch/actions/runs/24986269710?pr=181562\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/8741a38e-e0f2-4c08-8936-105560cada0a/image.png 'image.png')"
+  }
+ ]
+}

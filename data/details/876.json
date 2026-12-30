@@ -1,0 +1,64 @@
+{
+ "number": 876,
+ "issue_updated_at": "2026-12-23 14:58",
+ "comment_count": 9,
+ "body": "## 功能需求\n- 存储库 GC（页面已找到此功能，需要提供API）\n- 创建Issue，填写信息（可配置一些信息是必选）\n- V5 API  - 看板Issue，需要需要支持按时间排序\n- [企业级里程碑](https://gitcode.com/gitcode-dev/euler-api-list/issues/768)\n\n## 【项目 -> 看板】方案\n- 现有的数量超出看板的指标很多\n  - minspore 企业中管理Bug的项目，其中Issue数量已达到 44000 + 条。（分成多个看板去承载，对社区方来说不现实）\n  - 归于企业的Issue（不关联仓库）的数量已经 40000 + 条，需要提供可行的迁移方案\n- 对于看板平替的方案，  社区意见：是一个体验感降低的方案，建议提供更加合理的方案",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2025-11-06 10:18",
+   "body": "企业看板需求单\nhttps://zouwu.gitcode.com/requirements/requirement/detail/2408"
+  },
+  {
+   "author": "ibforu",
+   "is_author": true,
+   "created_at": "2025-09-25 15:55",
+   "body": "## openEuler 迁移必须功能：自定义字段、里程碑\n- 自定义字段：时间，用来 CVE修复时间把控的场景\n- 里程碑：版本管理"
+  },
+  {
+   "author": "ibforu",
+   "is_author": true,
+   "created_at": "2025-07-09 14:15",
+   "body": "> 需求2：创建Issue，填写信息（可配置一些信息是必选）\n\n这个需求补充下，这些必须项是需要可以管理的，举个例子：可以根据这个字段筛出这些 Issue 进行处理。\nIssue模板满足不了管理的需求\n"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-07-09 11:51",
+   "body": "需求6：minspore 企业中管理Bug的项目，其中Issue数量已达到 44000 + 条。（分成多个看板去承载，对社区方来说不现实）\n答复：\n#### 方案一：\n还是放在看板中，看板内容分页处理。\n风险：看板内容过多时筛选时间可能较长。\n\n#### 方案二\n企业版中规划企业级issue，详细功能待设计\n周期较长\n\n#### 以上方案还在讨论中，不作为最终结论"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-07-09 11:36",
+   "body": "需求5：归于企业的Issue（不关联仓库）的数量已经 40000 + 条，需要提供可行的迁移方案\n答复：\n对于【issue可以不用关联仓库提交】这一点功能上目前暂不支持。\n迁移方案可以是新建一个专门存放“未关联项目的issue”，先将这些issue存放到gitcode的指定项目下，后续如果需要将此issue分配到仓，则可以操作“转移issue”，普通用户可进行同组织跨项目的issue转移，企业版可以进行跨组织跨项目的issue转移。\n目前对于“能否识别到gitee上未关联项目的issue”这一问题还在调研中。\n\n0709：当前gitee中未关联到仓的issue，都是私有的"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-07-09 11:03",
+   "body": "需求4：企业级里程碑\n已落需求排期中"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-07-09 10:54",
+   "body": "需求3：V5 API - 看板Issue，需要需要支持按时间排序\n支持。看板时间相关字段功能上线后会同步支持时间排序"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-07-09 10:53",
+   "body": "需求2：创建Issue，填写信息（可配置一些信息是必选）\n答复：\n以下2处均是创建issue必填字段的一些配置，请根据需求场景配置\n1. 可以通过issue模版功能实现，配置YAML模版，可以任意配置必填字段以及选择下拉框，文档参考：https://docs.gitcode.com/docs/help/home/org_project/issue/issue_template#%E8%A1%A8%E5%8D%95yaml%E9%85%8D%E7%BD%AE%E6%A8%A1%E6%9D%BF\n\n2. issue高级功能中有issue类型、 issue优先级、issue状态都是必填的，且有默认值。"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-07-09 10:48",
+   "body": "需求1：存储库 GC（页面已找到此功能，需要提供API）\n答复：\n清理仓库调用底座接口，暂未开放open API。\n考虑到此处限制24小时仅调用1次，频繁调用意义不大且可能影响性能\n![企业微信截图_eeaa9566-34b3-4910-b8bd-e81c5ccf5b27.png](https://raw.gitcode.com/user-images/assets/3941451/f0299bfa-eefa-4c99-93d4-1fd4fe0c5710/企业微信截图_eeaa9566-34b3-4910-b8bd-e81c5ccf5b27.png '企业微信截图_eeaa9566-34b3-4910-b8bd-e81c5ccf5b27.png')"
+  }
+ ]
+}

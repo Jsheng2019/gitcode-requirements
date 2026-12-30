@@ -1,0 +1,34 @@
+{
+ "number": 1205,
+ "issue_updated_at": "2026-12-23 13:49",
+ "comment_count": 4,
+ "body": "### 描述\n\n## 当前页面上轻量级PR功能（非WebIDE）只支持非仓库成员使用此方式提交PR\n- 对于用户来说，页面上的修改功能是最直接的方式，WebIDE是次选（如果没有特别注意，可能不会认识到WebIDE功能）\n- 当前 openEuler 社区，仓库的管理人员会使用页面上的轻量级PR功能（非WebIDE），Gitee支持",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "ibforu",
+   "is_author": true,
+   "created_at": "2025-12-01 16:12",
+   "body": "已验收"
+  },
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2025-11-20 21:13",
+   "body": "需求已上线\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/5e3cfce9-8853-40ec-abc1-ff264728c842/image.png 'image.png')"
+  },
+  {
+   "author": "ibforu",
+   "is_author": true,
+   "created_at": "2025-11-08 11:26",
+   "body": "[@Hly2700w](https://gitcode.com/Hly2700w) \n还是未支持**仓库成员**提交轻量级PR"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-10-20 19:21",
+   "body": "已支持\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/7db76045-4544-4455-a530-48ae41736e5d/image.png 'image.png')"
+  }
+ ]
+}

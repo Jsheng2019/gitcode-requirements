@@ -1,0 +1,22 @@
+{
+ "number": 128,
+ "issue_updated_at": "2026-12-23 20:57",
+ "comment_count": 2,
+ "body": "## 新增 OpenAPI 反馈\n\n请提供您对 OpenAPI 的建议或功能请求\n\n### 功能名称\n\n删除一个公钥\n\n### 功能描述\n\nURI: `https://gitee.com/api/v5/user/keys/{id}`\n\nMETHOD: `DELETE`\n\n#### Parameters\n\n|Parameter   |Value    |Description                                                                      |Type |Data Type|\n|------------|---------|---------------------------------------------------------------------------------|-----|---------|\n|access_token|         |用户授权码                                                                         |query|string   |\n|id*         |         |公钥 ID                                                                           |path |string   |\n\n### 使用场景\n\n### 优先级\n\n中",
+ "priority": "中",
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "gitcode-xxm",
+   "is_author": true,
+   "created_at": "2024-12-01 21:07",
+   "body": "接口文档： https://docs.gitcode.com/docs/openapi/users/#11-%e5%88%a0%e9%99%a4%e4%b8%80%e4%b8%aa%e5%85%ac%e9%92%a5"
+  },
+  {
+   "author": "jiulongSQ",
+   "is_author": false,
+   "created_at": "2024-11-08 10:32",
+   "body": "内测通过。但删除成功的提示为1\n\n不存在或已删除的公钥，建议接口提示优化一下。\n{\n    \"error_code\": 404,\n    \"error_code_name\": \"NOT_PATH\",\n    \"error_message\": \"Key Not Found\",\n    \"trace_id\": \"7831f4850ff44845be1fc5bc49adba1e\"\n}"
+  }
+ ]
+}

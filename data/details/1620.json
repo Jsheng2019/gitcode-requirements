@@ -1,0 +1,9 @@
+{
+ "number": 1620,
+ "issue_updated_at": "2026-12-23 12:40",
+ "comment_count": 0,
+ "body": "### 描述\n\nhttps://gitee.com/src-openeuler/gnuplot/issues/IC653Z?from=project-issue#note_40900919_link\nhttps://atomgit.com/src-openeuler/gnuplot/issues/8?ref=&did=e51d6a66eb4c4fb70743025a0e2218e06dc8670e#tid-139126228\n迁移后显示账户已注销，但评论账户已迁移注册atomgit\n![image.png](https://raw.atomgit.com/user-images/assets/8744768/7c7a3747-baef-455b-a598-002420fd2bc4/image.png 'image.png')\n![image.png](https://raw.atomgit.com/user-images/assets/8744768/aad80a37-31f8-4b67-bfe0-cd6f49094012/image.png 'image.png')\n\n以下issue也存在相似情况\nhttps://atomgit.com/src-openeuler/gnuplot/issues/9\nhttps://atomgit.com/src-openeuler/gnuplot/issues/10\nhttps://atomgit.com/src-openeuler/mailman/issues/29\nhttps://atomgit.com/src-openeuler/mailman/issues/30\nhttps://atomgit.com/src-openeuler/mailman/issues/31\n\n----\n\n原始issue： https://gitcode.com/openeuler/infrastructure/issues/407",
+ "priority": null,
+ "internal_record": null,
+ "comments": []
+}

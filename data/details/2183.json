@@ -1,0 +1,16 @@
+{
+ "number": 2183,
+ "issue_updated_at": "2026-12-14 18:07",
+ "comment_count": 1,
+ "body": "### 功能名称\n\n期望runner资源池支持对接macOS、windows类型的runner\n\n### 功能描述\n\n当前 runner 资源池仅支持 Ubuntu 和 EulerOS 两种操作系统类型。本需求为资源池增加 macOS、windows 类型：macOS、windows 机器可注册进资源池并被 workflow 调度，任务在 macOS、windows 环境下完成构建。\n\n### 使用场景\n\n计算产业部分产品需要对外发布客户端，其中 macOS、windows 版本的客户端依赖 workflow 构建。华为云 CodeArts 支持 macOS、windows 类型机器，GitCode 同步支持后，这部分构建可以放到 GitCode workflow 上执行，不再依赖CodeArts。\n\n### 优先级\n\n高",
+ "priority": "高",
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-12-14 18:07",
+   "body": "已与CodeArts Pipeline苗艳星沟通，确认本问题将内部拉群提需单独讨论"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "number": 701,
+ "issue_updated_at": "2026-12-23 15:59",
+ "comment_count": 8,
+ "body": "### 描述\n\nissue可以转移仓库",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-06-27 14:37",
+   "body": ">issue转移后看板关联掉了\n\n此问题后续fix,预计7/10上线"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-06-25 11:42",
+   "body": "issue转移后看板关联掉了"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-06-12 18:08",
+   "body": "预估6月底上线"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-06-05 13:41",
+   "body": "重新排期"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-05-16 10:54",
+   "body": "底座522版本预估无法支持，上线时间待确认"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-05-13 16:55",
+   "body": "底座延期至522版本，gitcode对应的预计523版本"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-05-06 16:46",
+   "body": "https://zouwu.gitcode.com/requirements/requirement/detail/810"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-04-30 16:24",
+   "body": "期望5.15"
+  }
+ ]
+}

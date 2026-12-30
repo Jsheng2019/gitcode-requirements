@@ -1,0 +1,16 @@
+{
+ "number": 2115,
+ "issue_updated_at": "2026-12-23 10:23",
+ "comment_count": 1,
+ "body": "### 描述\n\n![6453e57240d0d215a319815eb684cdd4.png](https://raw.gitcode.com/user-images/assets/3941451/89b92e74-84d6-454e-9166-9aa2978f3826/6453e57240d0d215a319815eb684cdd4.png '6453e57240d0d215a319815eb684cdd4.png')\n\n同时第一次自动生成token的时候，需要征得用户同意",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-10-10 11:36",
+   "body": "用户问题：被创建了token，但是用户不知情，用户提出一个方案第一次自动生成token的时候，需要征得用户同意\n\n处理办法：暂不处理，待超管账号问题处理后，可以解决此问题"
+  }
+ ]
+}

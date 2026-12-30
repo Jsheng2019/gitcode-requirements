@@ -1,0 +1,34 @@
+{
+ "number": 2140,
+ "issue_updated_at": "2026-12-23 10:21",
+ "comment_count": 4,
+ "body": "### 描述\n\n公共能力skill能否集成到现有检视流程中成为默认配置，成为公共能力省去每个用户配置步骤",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-10-30 13:56",
+   "body": "已将提供的skill能力蒸馏，待验收"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-10-26 16:05",
+   "body": "如果是公共的skill能力，有助于改善AI review效果的，可以作为平台的公共skill能力蒸馏进来，可以提供一下具体的skill以供评估"
+  },
+  {
+   "author": "maocongcong",
+   "is_author": true,
+   "created_at": "2026-10-26 10:51",
+   "body": ">> 公共能力skill能否集成到现有检视流程中成为默认配置，成为公共能力省去每个用户配置步骤\n>\n>自定义skill能力，目前是「项目级」配置能力，项目下配置1次，项目下的AI Review能力即每次生效，无需每个用户都配置。\n>\n>看是不是有理解差异？\n\n[@Hly2700w](https://gitcode.com/Hly2700w) \n\n不是，我们的意思是能不能把效果好的skill集成到检视公共能力里面去，这样所有用户不用配置都能默认使用"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-10-23 14:35",
+   "body": "> 公共能力skill能否集成到现有检视流程中成为默认配置，成为公共能力省去每个用户配置步骤\n\n自定义skill能力，目前是「项目级」配置能力，项目下配置1次，项目下的AI Review能力即每次生效，无需每个用户都配置。\n\n看是不是有理解差异？"
+  }
+ ]
+}

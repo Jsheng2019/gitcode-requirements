@@ -1,0 +1,22 @@
+{
+ "number": 2179,
+ "issue_updated_at": "2026-12-23 10:20",
+ "comment_count": 2,
+ "body": "### 功能名称\n\n新增ations artifact容量显示和阈值告警功能\n\n### 功能描述\n\n新增ations artifact容量显示和阈值告警功能\n\n### 使用场景\n\nartifact容量不可见，当前门禁因容量不足而失败时才能感知到容量不足，新增容量显示和阈值告警功能，提醒管理员清理容量，避免门禁失败\n\n### 优先级\n\n中",
+ "priority": "中",
+ "internal_record": "https://zouwu.gitcode.com/requirements/requirement/detail/5617",
+ "comments": [
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-12-14 17:55",
+   "body": "注意：容量告警能力计划暂缓，企业版内各存储规格容量预警时将一并设计告警能力（artifacts容量展示需求完成后再支持，避免统计异常继而引发的告警异常，将分批次完成）"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-12-14 17:53",
+   "body": "artifact容量展示和删除相关能力，计划先作为企业版能力予以支持，原型如下图，请确认：\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/eace59a0-f235-49be-a4f9-1b3cf2172c3c/image.png 'image.png')\n\n内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/5617"
+  }
+ ]
+}

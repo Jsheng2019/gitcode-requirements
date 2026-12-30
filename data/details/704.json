@@ -1,0 +1,28 @@
+{
+ "number": 704,
+ "issue_updated_at": "2026-12-23 15:59",
+ "comment_count": 3,
+ "body": "标签从仓库移动到企业下，统一管理，创建/删除/更新标签，只能在企业中操作，只有管理员有权限\n\n### 描述",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-05-19 11:57",
+   "body": "组织关联企业后，需要单独给机器人账号的token刷新上企业标签的权限"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-04-30 17:01",
+   "body": "权限已于429上线了，待后续高斯转为企业。需要高斯提供token，嘉栋创建一个opengaussmirror"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-04-30 16:24",
+   "body": "期望5.15"
+  }
+ ]
+}

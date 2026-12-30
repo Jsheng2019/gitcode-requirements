@@ -1,0 +1,28 @@
+{
+ "number": 2032,
+ "issue_updated_at": "2026-12-23 10:27",
+ "comment_count": 3,
+ "body": "预期：ATOMGIT_ACTIONS_ALLOW_UNSECURE_COMMANDS返回正常。现象：ATOMGIT_ACTIONS_ALLOW_UNSECURE_COMMANDS 默认值缺失\n\n- 链接：https://gitcode.com/ComputingActionTest/gitcode-test-6/actions/runs/72d6a488ba1642c893cb605be0757722\n- 优先级：P2\n- 类型：功能\n- 状态：\n- 影响：业务影响无，安全用例\n\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/fadbc5af-b303-4371-8c15-c9d1dfbe5bfd/image.png 'image.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-08-14 15:36",
+   "body": "已与李洋行确认，已验证可关闭issue"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-07-31 14:51",
+   "body": "## 含义\n\n`ATOMGIT_ACTIONS_ALLOW_UNSECURE_COMMANDS` 是一个**安全开关**，用于控制是否允许执行\"不安全命令\"。\n\n### 背景：\n早期 GitHub Actions 的 Runner 曾支持一种工作流命令（`::set-env::`、`::add-path::` 等），这些命令存在**命令注入风险**——恶意代码可以通过这些命令影响 Runner 环境。GitHub 在 2020 年因安全漏洞（CVE-2020-15228）移除了对这些不安全命令的默认支持。\n\n- `false`（默认）：**禁止**使用不安全的工作流命令，防止注入攻击\n- `true`：**允许**使用（仅用于兼容旧版本，存在安全风险，不推荐）\n\n## GitHub 类似字段\n\n**GitHub 有完全对应的字段：`ACTIONS_ALLOW_UNSECURE_COMMANDS`**\n\nGitHub 官方文档（[Workflow commands for GitHub Actions](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-commands)）中的说明：\n\n> **`ACTIONS_ALLOW_UNSECURE_COMMANDS`** — 当设置为 `true` 时，允许 Runner 执行 `::set-env::` 和 `::add-path::` 等旧版不安全工作流命令。默认为 `false`。\n\n| 维度 | GitCode | GitHub |\n|:-----|:--------|:-------|\n| 环境变量 | `ATOMGIT_ACTIONS_ALLOW_UNSECURE_COMMANDS` | `ACTIONS_ALLOW_UNSECURE_COMMANDS` |\n| 默认值 | `false` | `false` |\n| 用途 | 兼容旧版不安全工作流命令 | 兼容旧版不安全工作流命令 |\n\n## 处理方案\n由于该字段是GitHub的旧版兼容的问题，GitCode不存在这种场景，所以该字段不支持，将在帮助文档中移除"
+  },
+  {
+   "author": "xx_hao",
+   "is_author": false,
+   "created_at": "2026-07-31 10:13",
+   "body": "系统未提供该系统变量。"
+  }
+ ]
+}

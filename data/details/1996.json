@@ -1,0 +1,16 @@
+{
+ "number": 1996,
+ "issue_updated_at": "2026-12-23 10:29",
+ "comment_count": 1,
+ "body": "### 描述\n\nhttps://gitcode.com/openeuler/ubs-engine/pull/1146\n\n用户反馈本周才刚开始，怎么就已经400多次review了？是不是有问题？然后现在每个仓AI检视上限次数是多少？每周几更新的？",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-07-14 13:37",
+   "body": "欧拉组织限额已提升至5000次，组织下所有仓库共用额度，每周一更新，若再次触发限额，可联系进行提额"
+  }
+ ]
+}

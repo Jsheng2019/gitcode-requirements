@@ -1,0 +1,64 @@
+{
+ "number": 1800,
+ "issue_updated_at": "2026-12-26 10:03",
+ "comment_count": 9,
+ "body": "### 描述\n\nge_common llt失败后，我要看看报错，看到它一点一点从前往后加载，效率极低．\n![图片.png](https://raw.gitcode.com/user-images/assets/3941451/fb8e7e95-bc61-4467-9afa-582be089460b/图片.png '图片.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "haimbb000",
+   "is_author": false,
+   "created_at": "2026-12-26 10:03",
+   "body": "新版流水线已支持日志倒序加载，本单标记为已完成。如使用该功能后仍难以及时定位报错，欢迎补充流水线链接，我会跟进。"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-07-02 14:57",
+   "body": "新版流水线中已支持倒序加载，待验收\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/3f0923cc-61d5-43f7-b304-3cdc0f021c4a/image.png 'image.png')"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-06-12 10:48",
+   "body": "已提需至流水线，待排期"
+  },
+  {
+   "author": "stevenaw0",
+   "is_author": true,
+   "created_at": "2026-05-08 14:07",
+   "body": "[@lvyiming01](https://gitcode.com/lvyiming01) 帮忙组织个会议讨论下这个问题吧。\n\n另外，从尾部加载并不是最后一行放到第一行，而是先加载日志的最后一段。"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-05-08 12:09",
+   "body": "肖刚说的是加载完成后，倒序，也就是「查看最新日志」的功能，并不是：「从尾部加载」让最后一行数据跑到第一行来。\n当前无法支持，同CodeArts pipeline。\n\n如当前情况阻塞社区使用，可以约一下三方会议对接一下：CANN、CodeArts Pipeline、GitCode\n\n"
+  },
+  {
+   "author": "stevenaw0",
+   "is_author": true,
+   "created_at": "2026-04-30 10:33",
+   "body": "易用性：让开发者等待15分钟才看到报错日志，这个是不可接受的。\n技术上：我知道不是页面故意卡着，而是华为云的日志接口就是一段一段的。但是这取决于你调用华为云的接口，使用desc排序，可以获取最后的一段日志，具体可以跟 肖刚 交流下。"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-04-30 10:04",
+   "body": "暂不支持从尾部加载，流水线日志是CodeArts Pipeline流式返回的，从上到下的顺序在各个日志查看工具里面都是常规展示形式。\n\n「可是等待日志加载完已经要至少15分钟了。」——日志表达的是流水线实际返回的运行顺序，并不是页面上故意卡着日志不加载出来一条条放出来的假动画，所以这个15分钟是必须要等的，不能说从尾部加载就不用等这个15分钟了"
+  },
+  {
+   "author": "stevenaw0",
+   "is_author": true,
+   "created_at": "2026-04-30 09:12",
+   "body": "「查看最新日志」 含义不明确，在你解释之前，我一直不理解是什么含义。我认为是日志加载完成之后，再次刷新一下呢。可是等待日志加载完已经要至少15分钟了。\n\n希望改进，默认从尾部加载。 华为云自己的日志已经改为了默认从尾部加载了。"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-04-29 21:05",
+   "body": "如果是流水线日志已经加载出来了的前提下，可以点击右上角「查看最新日志」快速定位到最新的位置，也就是本需求中提及的「首先加载文档最后一段」"
+  }
+ ]
+}

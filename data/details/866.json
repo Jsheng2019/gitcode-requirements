@@ -1,0 +1,28 @@
+{
+ "number": 866,
+ "issue_updated_at": "2026-12-23 14:59",
+ "comment_count": 3,
+ "body": "### 描述\n\n## [列出企业的所有成员](https://docs.gitcode.com/docs/apis/get-api-v-8-enterprises-enterprise-members)\n- A企业：组织opengauss所属的企业（id为4）\n- a成员：opengauss_bot\n- B企业：组织opengaussmirror所属的企业（id为5）",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2025-08-11 09:59",
+   "body": "已修复上线\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/751a2817-051f-4e05-81b8-f29d484f97b5/image.png 'image.png')"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-07-08 16:17",
+   "body": ">用户已经退出了企业，但是用该用户的token仍能查询企业成员 [@Hly2700w](https://gitcode.com/Hly2700w)\n\n排查后gitcode无需处理，需要底座处理 [@ShaoqiangLiu](https://gitcode.com/ShaoqiangLiu) "
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2025-07-07 10:18",
+   "body": "用户已经退出了企业，但是用该用户的token仍能查询企业成员 [@Hly2700w](https://gitcode.com/Hly2700w) "
+  }
+ ]
+}

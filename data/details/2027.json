@@ -1,0 +1,22 @@
+{
+ "number": 2027,
+ "issue_updated_at": "2026-12-23 10:28",
+ "comment_count": 2,
+ "body": "预期：使用 github 上下文时报错应提示 atomgit 替代。现象：github.ref 被解析为 placeholder_ref\n\n- 链接：https://gitcode.com/ComputingActionTest/gitcode-test-4/actions/runs/07faabc52d364cd5889414aa63c128da\n- 优先级：P2\n- 类型：功能\n- 状态：\n- 影响：业务影响无，github迁移问题",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-08-14 10:53",
+   "body": "流水线已与用户沟通，非问题"
+  },
+  {
+   "author": "xx_hao",
+   "is_author": false,
+   "created_at": "2026-07-31 10:29",
+   "body": "1、非功能问题，沟通\n2、应解析为空"
+  }
+ ]
+}

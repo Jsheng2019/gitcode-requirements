@@ -1,0 +1,16 @@
+{
+ "number": 1965,
+ "issue_updated_at": "2026-12-23 10:30",
+ "comment_count": 1,
+ "body": "### 描述\n\n期望当用户CANNLab审核通过时发送信息给用户，每个用户仅发送一次，发送内容固定，可以接受存在限制。",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": true,
+   "created_at": "2026-06-30 16:53",
+   "body": "经评估，采用用户提供短信内容和名单，gitcode代发的方式，后续由书田线下对接，此单关闭"
+  }
+ ]
+}

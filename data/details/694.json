@@ -1,0 +1,34 @@
+{
+ "number": 694,
+ "issue_updated_at": "2026-12-23 16:00",
+ "comment_count": 4,
+ "body": "## OH 数据迁移问题反馈\n\n请提供你在 OH 数据迁移过程中遇到的问题\n\n### 功能模块\n\n其它\n\n### 问题简要描述\n\n看板无法筛选字段\n\n### 重现步骤\n\n如图，用户想筛选issue状态\n![image.png](https://cdn-img.gitcode.com/eb/fd/e21b9468f45d4a210377ec79e134ca2eb4347021c5ecda6e5cde6459f2c3568e.png 'image.png')\n\n### 期望的结果\n\n### 实际的结果\n\n### 附加信息\n\n### 严重等级\n\n一般缺陷（Medium）",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-05-23 10:09",
+   "body": "已验证"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-05-13 17:00",
+   "body": "已排期，预计522上线\n看板优化：增加 issue 自定义字段（issue 状态、issue 类型）的筛选\nhttps://zouwu.gitcode.com/requirements/requirement/detail/853"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-04-30 16:27",
+   "body": "期望5.15"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-04-28 16:53",
+   "body": "后续通过需求处理，交互要梳理清晰，预估5月底版本上线"
+  }
+ ]
+}

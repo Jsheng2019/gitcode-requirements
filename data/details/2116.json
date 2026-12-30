@@ -1,0 +1,28 @@
+{
+ "number": 2116,
+ "issue_updated_at": "2026-12-26 10:04",
+ "comment_count": 3,
+ "body": "### 描述\n\nhttps://gitcode.com/Ascend/torchair/pull/3725/check\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/5962a129-26c4-45c7-a68a-0ab2348206b1/image.png 'image.png')\n\n实际是OK的\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/c0653f9c-d4b0-4137-a4b3-7f4111cd8811/image.png 'image.png')",
+ "priority": null,
+ "internal_record": "https://zouwu.gitcode.com/requirements/requirement/detail/5148",
+ "comments": [
+  {
+   "author": "haimbb000",
+   "is_author": false,
+   "created_at": "2026-12-26 10:04",
+   "body": "PR 检查页的 CI 状态展示已优化上线，本单标记为已完成。如页面显示仍与实际运行结果不一致，欢迎贴一下 PR 或流水线链接。"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-10-10 10:39",
+   "body": "已优化上线，待验收"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-09-22 19:35",
+   "body": "内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/5148"
+  }
+ ]
+}

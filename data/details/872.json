@@ -1,0 +1,22 @@
+{
+ "number": 872,
+ "issue_updated_at": "2026-12-23 14:59",
+ "comment_count": 2,
+ "body": "### 描述\n\n![image.png](https://cdn-img.gitcode.com/ef/ab/334e7fa81babd76f4e8b6f1b8966a6a158d39ca36b35b8a1ac111d30c3395217.png 'image.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "ShaoqiangLiu",
+   "is_author": false,
+   "created_at": "2025-08-16 16:27",
+   "body": "需求拒绝"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-07-14 15:22",
+   "body": "暂不支持，与 Gitee 的 issue 编号不同，GitCode 项目中的 issue 使用与 PR 类似的自增 iid（在同一项目内唯一），要定位到某个具体的 issue，需结合 iid 和项目信息一起使用\n______\n\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/b9bffef5-3435-426b-b310-dcca047a65f4/image.png 'image.png')"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "number": 1344,
+ "issue_updated_at": "2026-12-23 12:51",
+ "comment_count": 6,
+ "body": "Issue工作流流当前仅支持【管理员、维护者】可以自由更改的限制，不支持自有角色或者白名单对状态进行管控\n比如：业务方期望待办到进行中仅由 管理员可以修改，测试到完成状态仅由QA人员可以修改\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/58fd2676-838b-4a41-a6a7-e88f49be286f/image.png 'image.png')\n\n### 描述",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "ibforu",
+   "is_author": true,
+   "created_at": "2026-03-24 11:16",
+   "body": "转1705"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-01-16 11:32",
+   "body": "暂不支持，计划在企业版中处理\n在Gitcode管理看板中禁止所有人改变Issue的状态——可在工作流设置中，把所有流转勾选项都取消"
+  },
+  {
+   "author": "ibforu",
+   "is_author": true,
+   "created_at": "2026-01-13 15:51",
+   "body": "问题： 需求管理混乱，Gitcode组织内任何人都有修改任何Issue的权限，导致Issue无法管控修改混乱，未测试完整的issue关闭、张冠李戴关闭、为接纳需求关闭、恶意拒绝等各种情况误关闭的issue众多，并且人工耗时耗力难以全量识别问题。\n期望：\n方案一： Issue的状态流两两有限制，能指定固定的责任人进行Issue的两两状态流转，比如待处理到已接纳只能某2位人员管理，待测试到完成只能3位QA人员有权限转换。\n方案二： 在Gitcode管理看板中禁止所有人改变Issue的状态，仅支持社区通过自有机器人进行Issue状态修改"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-01-12 16:59",
+   "body": "1月12日沟通：\n期望完全对标Gitee的工作流功能，能够做到：\n- 指定流转状态的单根流转线路配置负责人，例如：待办--->进行中，只允许张三、李四2人流转，其他人不允许流转"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-01-08 21:30",
+   "body": "经评估本功能暂时无法支持，建议用户放宽工作流流转节点，确保对应角色人员可以进行正常流转\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/316d3571-7137-4241-ab0f-d6eb03bb5e4a/image.png 'image.png')"
+  },
+  {
+   "author": "ibforu",
+   "is_author": true,
+   "created_at": "2025-11-24 19:36",
+   "body": "## Gitee 当前功能\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/c7aadc59-3a0c-453a-a547-51683f71c3da/image.png 'image.png')"
+  }
+ ]
+}

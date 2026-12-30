@@ -1,0 +1,22 @@
+{
+ "number": 869,
+ "issue_updated_at": "2026-12-23 14:59",
+ "comment_count": 2,
+ "body": "## 维护者实际有20，但显示25\n![image.png](https://cdn-img.gitcode.com/fd/ea/941f47deabfebac5ce65089e3a660b3b7d1aa25a546f812e781faa996250016f.png 'image.png')\n![image.png](https://cdn-img.gitcode.com/cd/ca/96265cdcad3b952a8d8c16691ac0ff8f487367ccb142b35dde19c0985e6b331f.png 'image.png')\n\n![image.png](https://cdn-img.gitcode.com/fa/ed/f1ae812280d959e45c1e8c203a4f27a047b870812f663494c833546117c39d56.png 'image.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "ShaoqiangLiu",
+   "is_author": false,
+   "created_at": "2025-09-09 18:00",
+   "body": "8月版本已修复"
+  },
+  {
+   "author": "",
+   "is_author": false,
+   "created_at": "2025-07-03 15:09",
+   "body": "排查后需底座处理，涉及接口 [@ShaoqiangLiu](https://gitcode.com/ShaoqiangLiu) \n组织角色列表：/api/v4/groups/{group_id}/custom_roles，组织成员列表：/api/v4/groups/{group_id}/members/list"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "number": 1940,
+ "issue_updated_at": "2026-12-23 10:31",
+ "comment_count": 2,
+ "body": "### 描述\n\n## 场景\n1、xx高校活动，引导客户贡献代码。一个队伍一个PR。试用co-authored-by，来标识 共同贡献者\n2、用户提交代码后，commit信息中，引用了gitcode的默认邮箱。\n3、由于没有关联用户个人邮箱，CLA签署检查，发送CLA签署邮件也失败\n\nPR： https://gitcode.com/cann/cann-ops-competitions/pull/400/commit\n\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/97b458a6-799d-4b20-9e82-23d346b6d216/image.png 'image.png')\n\n## 建议\n1、精简D2开发者提交体验，联合开发者场景，默认，要主动关联 用户的个人邮箱\n2、如果没有，再尝试试用gitcode的邮箱。\n3、提醒用户使用个人邮箱，告知如何配置",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-09-04 14:03",
+   "body": "经沟通确认，可关闭\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/0bb71292-d895-4f90-acb2-080d3f0c7d30/image.png 'image.png')"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-06-15 15:41",
+   "body": "## 0615沟通结论\n### 已澄清的点\n- 该co-authored-by的邮箱是用户提交commit时产生的，并非创建PR时，所以明确在PR创建时进行提示和拦截是后置行为，并不友好，不考虑此方向\n- 用户在页面上做commit提交时，是可以选择所提交的邮箱的。\n\t> ![image.png](https://raw.gitcode.com/user-images/assets/3941451/7a10133c-8ab7-421a-95f9-b16820f6fddf/image.png 'image.png')\n- 明确GitCode侧并不是默认强制使用 ` [@noreply](https://gitcode.com/noreply).gitcode.com ` 系统创建的邮箱；也不能改为默认使用用户的个人邮箱，主要考虑：\n\t- 用户可以有多个邮箱，在现有逻辑中，用户可以在「个人设置-电子邮件」中指定默认邮箱，平台的默认行为不做强制，而是由用户决定，当前逻辑是合理的。\n    - 截图所示场景，应该是：<span style=\"color:#e60000;\">**用户在注册账号后，从来没有绑定过个人邮箱导致**</span> \n    - 所以，其根本症结在于： **应该引导用户在注册时就去设置个人邮箱** \n- 已介绍「引导用户在注册时就去设置个人邮箱」的案例（openeuler-guide）\n\n### 后续\n- 请客户进一步提供运营使用场景，并可尝试了解openeuler-guide注册流程，通过特定页面进行引导是否接受，客户评估后在进行第二轮沟通"
+  }
+ ]
+}

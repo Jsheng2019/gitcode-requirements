@@ -1,0 +1,64 @@
+{
+ "number": 160,
+ "issue_updated_at": "2026-12-23 20:56",
+ "comment_count": 9,
+ "body": "## OpenAPI 错误反馈\n\n请填写以下信息，以帮助我们了解问题\n\n### OpenAPI URL 地址\n\nv5\n\n### 请求方法\n\nPUT\n\n### 需求方来源\n\n计算 OSDT\n\n### 错误描述\n\n![image.png](https://cdn-img.gitcode.com/ca/db/c40a566dbd73c219583c3bbd6584f71651a1573426302e30e82f91dbfe986cb4.png 'image.png')\n按照接口文档构造入参\n实际请求：PUT https://api.gitcode.com/api/v5/repos/wxlorg/wxlorg-repo/collaborators/wxl6666\n\n返回：\n{\"error_code\":403,\"error_code_name\":\"FORBIDDEN\",\"error_message\":\"Forbidden\",\"trace_id\":\"2a9e397991204f0cadac409af0ebeff1\"}\n\n### 重现步骤\n\n![image.png](https://cdn-img.gitcode.com/ee/cc/83e0ec18c4c2017f338ad099ad652eb69167f54496ba5af9efa5f3b1eadef5dc.png 'image.png')\n\n### 预期行为\n\n添加项目成员或更新项目成员权限成功\n\n### 实际行为\n\n接口返回Forbidden\n\n### 环境\n\nJmeter-5.6.3",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2024-11-22 15:11",
+   "body": "已验证，页面上功能OK\n"
+  },
+  {
+   "author": "aron1",
+   "is_author": false,
+   "created_at": "2024-11-21 19:36",
+   "body": "已修复：![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/cfeb9b07-e0e6-48b2-a14d-3e6ce2f2d98a/image.png 'image.png')\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/f242c8ff-a97c-4b98-8323-cab12604a820/image.png 'image.png')"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2024-11-21 11:46",
+   "body": "接口请求成功，但是被邀请人收到的通知异常，点击也报错，无法通过该邀请加入项目\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/9450b481-3d43-49f3-a4e6-7d49db717112/image.png 'image.png')\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/27498013-99b9-46f7-b045-ded2d5e0193d/image.png 'image.png')\n\n"
+  },
+  {
+   "author": "aron1",
+   "is_author": false,
+   "created_at": "2024-11-19 18:02",
+   "body": "已上线:\n\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/9fce82a2-d025-41a1-8c8b-075834dd6902/image.png 'image.png')\n\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/a355249a-9775-4f9d-b76b-19af51d4787a/image.png 'image.png')\n"
+  },
+  {
+   "author": "gitcode-xxm",
+   "is_author": false,
+   "created_at": "2024-11-18 23:05",
+   "body": " [@dengmengmian](https://gitcode.com/dengmengmian)  邀请用户逻辑需要修复，非白名单组织邀请用户时，走上层的邀请用户逻辑，而不是直接报错"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2024-11-05 10:25",
+   "body": ">抱歉，回复的有点晚了，目前我们的添加遵循网页上邀请的方式，发出邀请后，还需要被邀请的用户确认一下，请帮忙确认一下：\n>\n>- 【项目设置】-【项目成员】 中是否有被邀请的用户，例如上述举例的请求中的 `wxl6666`\n>- 也可以请 [@wxl6666](https://gitcode.com/wxl6666) 帮忙确认一下，他在右上角的【通知中心】-【邀请消息】 中是否收到了你的项目邀请\n\ngitee的接口不需要到页面上去确认啊，直接调用就行。[https://gitee.com/api/v5/swagger#/putV5ReposOwnerRepoCollaboratorsUsername](https://gitee.com/api/v5/swagger#/putV5ReposOwnerRepoCollaboratorsUsername)\n\n实际上gitcode页面上，邀请的双方也没有通知\n\n请确认下接口的使用"
+  },
+  {
+   "author": "gitcode-xxm",
+   "is_author": false,
+   "created_at": "2024-10-24 14:05",
+   "body": "抱歉，回复的有点晚了，目前我们的添加遵循网页上邀请的方式，发出邀请后，还需要被邀请的用户确认一下，请帮忙确认一下：\n\n- 【项目设置】-【项目成员】 中是否有被邀请的用户，例如上述举例的请求中的 `wxl6666`\n- 也可以请 [@wxl6666](https://gitcode.com/wxl6666) 帮忙确认一下，他在右上角的【通知中心】-【邀请消息】 中是否收到了你的项目邀请"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2024-10-18 16:01",
+   "body": " [@gitcode-xxm](https://gitcode.com/gitcode-xxm) 刚开始的时候也发现继承模式的问题了，改成了独立模式也不行\n \n "
+  },
+  {
+   "author": "gitcode-xxm",
+   "is_author": false,
+   "created_at": "2024-10-18 14:11",
+   "body": " [@wxltrulli](https://gitcode.com/wxltrulli) ，针对这个问题，初步怀疑是 <https://gitcode.com/wxlorg/>  组织下的项目默认是继承模式，因此单独添加项目成员时，系统提示 `403 Forbidden` 了\n \n 在 GitCode 的产品权限模式里面，目前不支持继承模式的项目直接添加项目成员，仅支持：\n \n- 将项目改为独立模式，参考接口 <https://docs.gitcode.com/docs/openapi/repos/#16-%e6%9b%b4%e6%96%b0%e4%bb%93%e5%ba%93%e7%9a%84%e6%9d%83%e9%99%90%e6%a8%a1%e5%bc%8f>，然后邀请成员\n - 选择直接在组织上添加成员，然后自动继承到项目，目前暂未提供该接口，预计 1130 版本提供——《增加或更新授权用户所管理组织的成员（85）》\n \n\n[@dengmengmian](https://gitcode.com/dengmengmian)  确认一下，看添加成员这里有没有兼容独立模式和继承模式\n\n\n\n\n \n "
+  }
+ ]
+}

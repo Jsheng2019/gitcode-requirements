@@ -1,0 +1,28 @@
+{
+ "number": 2041,
+ "issue_updated_at": "2026-12-23 10:27",
+ "comment_count": 3,
+ "body": "预期：Secret 值在 step summary 和错误堆栈中必须被脱敏。现象：Secret 值在 step summary 和错误堆栈中未被脱敏\n\n- 链接：https://gitcode.com/ComputingActionTest/manual-case/actions/runs/c0f21654742b45a58b14e088a53945fc\n- 优先级：P0\n- 类型：安全\n- 状态：\n- 影响：业务影响大，部分密钥可能会打印到日志中，造成密钥泄露",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-08-14 15:38",
+   "body": "已与李洋行确认，已验证可关闭issue"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-08-07 15:14",
+   "body": "0801已上线北京"
+  },
+  {
+   "author": "xx_hao",
+   "is_author": false,
+   "created_at": "2026-07-31 10:03",
+   "body": "已上线广州"
+  }
+ ]
+}

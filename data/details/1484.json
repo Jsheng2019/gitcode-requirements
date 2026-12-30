@@ -1,0 +1,9 @@
+{
+ "number": 1484,
+ "issue_updated_at": "2026-12-23 12:45",
+ "comment_count": 0,
+ "body": "### 描述\n\n多域名兼容问题，需支持不同域名调用时返回不同域名内容",
+ "priority": null,
+ "internal_record": null,
+ "comments": []
+}

@@ -1,0 +1,16 @@
+{
+ "number": 52,
+ "issue_updated_at": "2026-12-23 22:01",
+ "comment_count": 1,
+ "body": "## 新增 OpenAPI 反馈\n\n请提供您对 OpenAPI 的建议或功能请求\n\n### 功能名称\n\n创建分支\n\n### 功能描述\n\nURI: `https://gitee.com/api/v5/repos/{owner}/{repo}/branches`\n\nMETHOD: `POST`\n\n### 使用场景\n\n### 优先级\n\n高",
+ "priority": "高",
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "gitcode-xxm",
+   "is_author": true,
+   "created_at": "2024-10-08 23:36",
+   "body": "接口文档地址： <https://docs.gitcode.com/docs/openapi/repos/#29-%e5%88%9b%e5%bb%ba%e5%88%86%e6%94%af>"
+  }
+ ]
+}

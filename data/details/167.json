@@ -1,0 +1,52 @@
+{
+ "number": 167,
+ "issue_updated_at": "2026-12-23 19:54",
+ "comment_count": 7,
+ "body": "### 描述\n\n## webhook 请求的 header\n```json\nheaders: {\n  \"host\": \"***\",\n  \"content-length\": \"3349\",\n  \"user-agent\": \"git-gitcode-hook\",\n  \"content-type\": \"application/json\",\n  \"x-gitcode-event\": \"Note Hook\",\n  \"x-gitcode-token\": \"11111231223123\",\n  \"lubanops-nenv-id\": \"444989\",\n  \"lubanops-ndomain-id\": \"254\",\n  \"lubanops-ndomain-type\": \"dX\",\n  \"accept-encoding\": \"gzip,deflate\",\n  \"via\": \"1.1 squid.david.dev (squid/4.9)\",\n  \"x-forwarded-for\": \"***\",\n  \"cache-control\": \"max-age=259200\"\n}\n```\n\n![image.png](https://cdn-img.gitcode.com/aa/db/6aa3166d3bd8a2f0bfb73fa8cd2759310fa64086df91d3dc1f2bfdc9a6f680d0.png 'image.png')\n\n<span style=\"font-size:18px;\">**事件的全局唯一标识符是已经有的，但是未在 header 中设置，请加上**</span>",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "ibforu",
+   "is_author": true,
+   "created_at": "2024-11-22 15:09",
+   "body": "验收完毕"
+  },
+  {
+   "author": "aron1",
+   "is_author": false,
+   "created_at": "2024-11-21 15:16",
+   "body": "已修复：![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/d13fd9ed-3bd8-47ae-9284-20f4363ec9a4/image.png 'image.png')"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2024-11-21 11:32",
+   "body": "![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/610f81a2-703f-4582-9f49-c4a6753da8d9/image.png 'image.png')"
+  },
+  {
+   "author": "ibforu",
+   "is_author": true,
+   "created_at": "2024-11-11 15:26",
+   "body": " [@gitcode-xxm](https://gitcode.com/gitcode-xxm)  \n ### 对于 bug 修复，请在评论中提供 bug验证修复的截图\n ### 新增的OpenAPI，评论中添加 OpenAPI 文档链接\n###  新增的功能点，评论中添加功能文档地址"
+  },
+  {
+   "author": "ibforu",
+   "is_author": true,
+   "created_at": "2024-11-11 14:41",
+   "body": " [@dengmengmian](https://gitcode.com/dengmengmian)    [@gitcode-xxm](https://gitcode.com/gitcode-xxm)    \n ### header 还是没有 事件的全局唯一标识符  \n ```json\n headers: {\n  \"host\": \"***\",\n  \"content-length\": \"2913\",\n  \"user-agent\": \"git-gitcode-hook\",\n  \"content-type\": \"application/json\",\n  \"x-gitcode-event\": \"Note Hook\",\n  \"x-gitcode-token\": \"****\",\n  \"lubanops-nenv-id\": \"444989\",\n  \"lubanops-ndomain-id\": \"254\",\n  \"lubanops-ndomain-type\": \"dX\",\n  \"accept-encoding\": \"gzip,deflate\",\n  \"via\": \"1.1 squid.david.dev (squid/4.9)\",\n  \"x-forwarded-for\": \"***\",\n  \"cache-control\": \"max-age=259200\"\n}\n ```\n \n ### 可以参考 github \n - https://docs.github.com/zh/webhooks/webhook-events-and-payloads#delivery-headers\n - ![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/c7ea3448-9929-4295-9821-0e87dceebcef/image.png 'image.png')"
+  },
+  {
+   "author": "ibforu",
+   "is_author": true,
+   "created_at": "2024-11-01 16:37",
+   "body": " [@gitcode-xxm](https://gitcode.com/gitcode-xxm)   \n 需求是否已排期？"
+  },
+  {
+   "author": "gitcode-xxm",
+   "is_author": false,
+   "created_at": "2024-10-20 15:29",
+   "body": "[@IggyLiu](https://gitcode.com/IggyLiu) ，这个需求麻烦你们看一下，应该是你们处理最便捷？"
+  }
+ ]
+}

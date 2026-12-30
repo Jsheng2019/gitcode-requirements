@@ -1,0 +1,22 @@
+{
+ "number": 1976,
+ "issue_updated_at": "2026-12-23 10:30",
+ "comment_count": 2,
+ "body": "openeuler 社区企业issue网页查询和导出的issue数量不一致\n已经联系嘉栋 世栩\n\nFrom: baoguanglizhuanjia",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-07-10 14:20",
+   "body": "无法复现，issue关闭，后续复现后处理"
+  },
+  {
+   "author": "yao-xiaobai",
+   "is_author": true,
+   "created_at": "2026-07-07 19:27",
+   "body": "网页：\n![40465e7dccfaa53317c331886bd9ee7.png](https://raw.gitcode.com/user-images/assets/3941451/78232970-d1da-4192-acd9-8a5db6ce97d9/40465e7dccfaa53317c331886bd9ee7.png '40465e7dccfaa53317c331886bd9ee7.png')\n\n<a href=\"https://gitcode.com/user-attachments/files/3941451/d32f9b57ab8e491db46f6574de246901.csv\" target=\"_blank\">d32f9b57ab8e491db46f6574de246901.csv</a>\n\n**网页890\n下载的 886\n差了4条**"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "number": 1922,
+ "issue_updated_at": "2026-12-23 10:32",
+ "comment_count": 2,
+ "body": "请问下AI检视支持基于代码树解析的能力，什么时候支持\n\n### 描述\n\n请问下AI检视支持基于代码树解析的能力，什么时候支持",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-06-26 10:53",
+   "body": "已上线，待验收"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-06-09 13:52",
+   "body": "此功能目前正在开发中，预计在六月底支持"
+  }
+ ]
+}

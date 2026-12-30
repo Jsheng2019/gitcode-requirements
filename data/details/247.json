@@ -1,0 +1,82 @@
+{
+ "number": 247,
+ "issue_updated_at": "2026-12-23 18:56",
+ "comment_count": 12,
+ "body": "# 缺少 更新保护分支规则 接口",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "gitcode-xxm",
+   "is_author": false,
+   "created_at": "2024-12-01 21:11",
+   "body": "接口文档： https://docs.gitcode.com/docs/openapi/repos/branch/#7-%e6%9b%b4%e6%96%b0%e4%bf%9d%e6%8a%a4%e5%88%86%e6%94%af%e8%a7%84%e5%88%99"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2024-11-28 17:09",
+   "body": "文档错误，是develop，今天会修正"
+  },
+  {
+   "author": "wxltrulli",
+   "is_author": false,
+   "created_at": "2024-11-28 11:36",
+   "body": "更新保护分支规则，该接口入参merger、pusher传developer，更新后权限变成空\n更新参数：\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/66beeeb4-cdf6-4127-8c4a-a3db3d9c1ba1/image.png 'image.png')\n\n更新后：\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/39a7d8ba-a237-4340-b0b5-7b17c513eb4b/image.png 'image.png')"
+  },
+  {
+   "author": "aron1",
+   "is_author": false,
+   "created_at": "2024-11-25 21:00",
+   "body": "已重新上线：\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/be84263d-dee6-48f6-a3e9-9d407aa1fefa/image.png 'image.png')"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2024-11-25 16:19",
+   "body": "禁止任何人合并或者推送 参数改为空字符串![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/294c404d-b0a6-4da9-a63e-d97924704f4c/image.png 'image.png')"
+  },
+  {
+   "author": "ShaoqiangLiu",
+   "is_author": false,
+   "created_at": "2024-11-22 23:03",
+   "body": "![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/14263077-fb4e-4c4e-adb6-1253fb912818/image.png 'image.png')"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2024-11-22 14:07",
+   "body": "![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/b8d9e345-7e9e-4e7b-88d3-359cf8ba7bc9/image.png 'image.png')"
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2024-11-22 14:06",
+   "body": "wildcard传入保护分支名称 [@IggyLiu](https://gitcode.com/IggyLiu) "
+  },
+  {
+   "author": "xiaogang_o",
+   "is_author": false,
+   "created_at": "2024-11-22 14:05",
+   "body": "![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/bf2515e0-7051-402f-9af2-e6373975ca1b/image.png 'image.png')"
+  },
+  {
+   "author": "ShaoqiangLiu",
+   "is_author": false,
+   "created_at": "2024-11-22 12:03",
+   "body": "验收不通过"
+  },
+  {
+   "author": "aron1",
+   "is_author": false,
+   "created_at": "2024-11-19 17:54",
+   "body": "已上线：\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/05d245be-4702-47eb-8948-6b529134313b/image.png 'image.png')"
+  },
+  {
+   "author": "yinlin",
+   "is_author": false,
+   "created_at": "2024-11-18 20:39",
+   "body": "没有API接口文档\n![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/aad2f078-506f-4486-a3c6-74338532eb63/image.png 'image.png')"
+  }
+ ]
+}

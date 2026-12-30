@@ -1,0 +1,16 @@
+{
+ "number": 2063,
+ "issue_updated_at": "2026-12-23 10:25",
+ "comment_count": 1,
+ "body": "### 描述\n\nAI检视无法将所有问题一次性检视出来的问题还在，之前说处理完上线观测，现在问题还是存在，当前看基本上一个pr多次/ai review都会触发新的\nPR链接：https://gitcode.com/openlibing/openlibing-ai-engineering/pull/26",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-08-11 15:09",
+   "body": "当前逻辑：\n• 首轮：高严重度尽量抓全\n• 再 review（同 SHA）：以回查 + 补漏为主，新增应少\n• 再 review（新 SHA）：允许新问题\n\n无法做到一次性把全部问题全部检出，这是 LLM 本身特性，LLM 是概率生成，不是静态规则引擎，只能做到尽可能发现。github的ai代码检视也无法做到一次性检出所有问题。"
+  }
+ ]
+}

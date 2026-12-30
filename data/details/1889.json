@@ -1,0 +1,22 @@
+{
+ "number": 1889,
+ "issue_updated_at": "2026-12-23 11:38",
+ "comment_count": 2,
+ "body": "### 描述\n\n1.你常用的几种“合并语法”在GitCode上的表现\n(1) <!- @include: xxx.md -->\n·在 VS Code 的 MPE 插件里能正常展开\n·在GitCode网页预览：只会原样显示这行注释，不会加载文件内容\n(2) !import[ :/xx.md] / [include xx.md]]\n·第三方插件语法\n·GitCode 不识别，直接当普通文本显示\n(3) GitLab 系的 :include(file=xx.md}\n·极狐 GitLab 有这个扩展\n·GitCode（截至2026-05-27）未开放此功能，会原样渲染\n(4)[!INCLUDE xX]\n·Azure DevOps / 微软文档系统语法\n·GitCode不支持\n一句话：**所有“文件嵌入/transclude\"语法，在 GitCode 在线预览都不会被执行，只会原样显示文本／注释。**",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-05-29 17:16",
+   "body": "## 结论\n\n**不采纳**\n\n经调研和测试，该需求不采纳，原因如下：\n\n1. **安全风险**：文件嵌入可能引入恶意内容，存在跨仓库引用、内容注入等安全隐患\n2. **性能问题**：嵌套嵌入（A 嵌入 B，B 嵌入 C）可能导致渲染性能急剧下降，影响页面加载速度\n3. **实现复杂度高**：需要处理路径解析、循环引用检测、权限控制、缓存策略等复杂问题\n4. **语法标准不统一**：MPE、GitLab、Azure DevOps 等平台的语法各不相同，难以选择一个标准\n5. **与主流平台一致**：GitHub 也不支持此能力，保持能力对齐避免用户迁移时产生困惑\n6. **投入产出比低**：实现成本高、风险大，但用户需求有限，属于小众场景\n\n## 需求背景\n\n用户反馈 GitCode 在线 Markdown 预览不支持任何文件嵌入（transclude/include）语法，包括：\n- `<!-- @include: ./file.md -->` - MPE 插件语法\n- `!import[./file.md]` - 第三方插件语法\n- `:include(file=./file.md)` - GitLab 系语法\n- `[!INCLUDE [file](./file.md)]` - Azure DevOps 语法\n\n## 调研结论\n\n| 平台 | 文件嵌入支持 | 测试链接 |\n|------|:----------:|----------|\n| GitHub | ❌ 不支持 | [测试结果](https://github.com/Huliangyi/PR_Tes-t/blob/develop/test-cases/main.md) |\n| GitCode | ❌ 不支持 | - |"
+  },
+  {
+   "author": "yao-xiaobai",
+   "is_author": true,
+   "created_at": "2026-05-27 14:16",
+   "body": "From:  songchangxia"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "number": 831,
+ "issue_updated_at": "2026-12-23 15:52",
+ "comment_count": 10,
+ "body": "参考项目列表\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/ee6b4808-1b17-4b3c-8a5c-486dd1a9091b/image.png 'image.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-04-24 14:05",
+   "body": "已上线，待验收。"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-01-14 14:23",
+   "body": "预计下周四上线"
+  },
+  {
+   "author": "",
+   "is_author": true,
+   "created_at": "2025-07-20 22:25",
+   "body": "底座预计7月版本上线"
+  },
+  {
+   "author": "",
+   "is_author": true,
+   "created_at": "2025-06-26 10:03",
+   "body": "依赖底座，待底座分析排期 https://zouwu.gitcode.com/requirements/requirement/detail/1060\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/50dbe77a-b2da-4ab9-be23-ed7b1f47a094/image.png 'image.png')"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-06-25 19:29",
+   "body": "驺吾1060"
+  },
+  {
+   "author": "",
+   "is_author": true,
+   "created_at": "2025-06-23 16:06",
+   "body": "考虑后续在看板中扩展"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-06-23 16:05",
+   "body": "0623沟通：确认用户主要关注的几项数据如图所示勾选的部分，确认可以在看板内增加导出字段来优化\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/6a53de5d-b53d-495a-a1c4-d80c74355697/image.png 'image.png')"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-06-20 13:52",
+   "body": "如果是看板的导出功能无法满足需求痛点，请描述一下具体问题的场景，我们可以针对看板来做需求优化"
+  },
+  {
+   "author": "",
+   "is_author": true,
+   "created_at": "2025-06-19 18:55",
+   "body": "![image.png](https://raw.gitcode.com/user-images/assets/3941451/035e93f6-9a62-4613-91af-e1f7e7974950/image.png 'image.png')"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2025-06-17 21:34",
+   "body": "组织issue的导出的issue量级会比较多，且涉及各项权限点校验比较复杂，同组织下的用户可能在不同项目中有不同的权限，即并不一定能够看到同组织下的所有issue，项目过多时相对应issue量级也会非常庞大，导出的过程将会很影响用户体验。\n\n建议通过“看板”功能来导出组织下的issue，从目前单内描述来看应该是可以满足用户需求的，看板导出位置如下图\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/be3660a6-539b-4574-866e-5cc268d6643d/image.png 'image.png')\n"
+  }
+ ]
+}

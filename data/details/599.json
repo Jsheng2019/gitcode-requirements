@@ -1,0 +1,22 @@
+{
+ "number": 599,
+ "issue_updated_at": "2026-12-23 16:04",
+ "comment_count": 2,
+ "body": "### 描述\n\nPR：\nhttps://gitcode.com/openUBMC/docs/pull/24\n![image.png](https://cdn-img.gitcode.com/cd/cf/8c3dcf7426c6490f0a974be5121892269e895bcf61030a0a6f3965bc48c4790d.png 'image.png')",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "wxltrulli",
+   "is_author": true,
+   "created_at": "2025-03-12 09:54",
+   "body": "![image.png](https://raw.gitcode.com/gitcode-dev/euler-api-list/attachment/uploads/0fcabb71-046b-4c1e-a8dc-9431d0699200/image.png 'image.png')\n0312验证，同一PR的评论，接口返回只需要2-3秒了"
+  },
+  {
+   "author": "ShaoqiangLiu",
+   "is_author": false,
+   "created_at": "2025-03-05 17:19",
+   "body": "底座0304版本有性能优化，即将上线"
+  }
+ ]
+}

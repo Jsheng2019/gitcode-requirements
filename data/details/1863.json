@@ -1,0 +1,28 @@
+{
+ "number": 1863,
+ "issue_updated_at": "2026-12-26 10:04",
+ "comment_count": 3,
+ "body": "## 起源\n有个外部X厂商开发者，吐糟gitcode上CANN代码，登录才能下载。抱怨github不需要登录也能下载。\n\n## 现状\n\ngitcode有个下载ZIP的功能，需要登录gitcode。不仅需要登录，登录界面还推送广告。有开发者反馈，推送了“skrach 2.0”广告，而我这边推送的是“google首次公布TPU”\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/84eecbfe-6746-4be0-a72d-270773cbf5e3/image.png 'image.png')\n\n1）github也有类似功能，不需要登录就能下载代码\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/a86c504c-fe8d-429b-94c4-afb5d7a24fd9/image.png 'image.png')\n\n2）这个广告推送逻辑是啥，下载CANN算子代码，推送谷歌TPU，有点讽刺\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/d8462567-4a73-4cbe-a8a5-2cc84e0fb863/image.png 'image.png')\n\n## 诉求\n针对CANN开源仓代码，下载代码，是否可以解除登录限制",
+ "priority": null,
+ "internal_record": "https://zouwu.gitcode.com/requirements/requirement/detail/4187",
+ "comments": [
+  {
+   "author": "haimbb000",
+   "is_author": true,
+   "created_at": "2026-12-26 10:03",
+   "body": "平台已为相关仓库上线免登录 ZIP 下载，本单标记为已完成。如下载时仍遇到登录提示，欢迎在原帖补充仓库和下载链接。"
+  },
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-05-22 12:55",
+   "body": "已支持免登录下载zip包功能，待验收"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-05-19 10:32",
+   "body": "# 问题一：gitcode有个下载ZIP的功能，需要登录gitcode。\n## 答复：\n将定向支持，白名单组织下的仓库支持。\n内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/4187\n\n# 问题二：推送了“skrach 2.0”广告\n## 答复：这个不是广告，这是「历史上的今天」\n![image.png](https://raw.gitcode.com/user-images/assets/3941451/1455948c-89f9-4397-b7c3-cb21a687020d/image.png 'image.png')"
+  }
+ ]
+}

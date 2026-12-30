@@ -1,0 +1,16 @@
+{
+ "number": 1500,
+ "issue_updated_at": "2026-12-23 12:44",
+ "comment_count": 1,
+ "body": "### 描述\n\nwebhook消息找不到",
+ "priority": null,
+ "internal_record": null,
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": true,
+   "created_at": "2025-12-23 16:09",
+   "body": "是此条webhook\n![企业微信截图_50772618-5359-419e-865b-8c0167b294e9.png](https://raw.gitcode.com/user-images/assets/3941451/338b345e-5083-479d-ac0a-de77222fa174/企业微信截图_50772618-5359-419e-865b-8c0167b294e9.png '企业微信截图_50772618-5359-419e-865b-8c0167b294e9.png')\n![企业微信截图_5920e306-e5fb-498f-b9ba-3ab62f6a6b58.png](https://raw.gitcode.com/user-images/assets/3941451/d6d9f440-49db-4d54-9f04-18c6248deb50/企业微信截图_5920e306-e5fb-498f-b9ba-3ab62f6a6b58.png '企业微信截图_5920e306-e5fb-498f-b9ba-3ab62f6a6b58.png')"
+  }
+ ]
+}

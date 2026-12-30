@@ -1,0 +1,16 @@
+{
+ "number": 1972,
+ "issue_updated_at": "2026-12-23 10:30",
+ "comment_count": 1,
+ "body": "### 描述\n\nai review和summary等功能不管是自动执行还是手动执行，都应该显示先当前执行情况，告知用户当时是否执行中，避免长时间没响应后，用户重复触发。\n\nFrom: xujing",
+ "priority": null,
+ "internal_record": "https://zouwu.gitcode.com/requirements/requirement/detail/4535",
+ "comments": [
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-07-03 15:26",
+   "body": "### ai review执行中的问题\n计划增加及时占位评论，包括所有AI命令均触发占位\n> 内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/4535\n\n**触发流程**：\n\n```\n用户评论 /ai review (或其他触发AI检视的命令)\n       ↓\n系统检测到命令\n       ↓\n立即创建占位评论 ← 新增\n       ↓\nAI 检视完成后原地更新占位评论\n```\n\n### summary功能\n是指流水线的job-summary还是指AI检视的 `/ai summary` 命令？\n如果是`/ai summary`，则是同一件事情"
+  }
+ ]
+}

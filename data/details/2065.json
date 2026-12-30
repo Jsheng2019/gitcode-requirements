@@ -1,0 +1,22 @@
+{
+ "number": 2065,
+ "issue_updated_at": "2026-12-23 10:25",
+ "comment_count": 2,
+ "body": "### 描述\n\n![1786417036969.png](https://raw.gitcode.com/user-images/assets/3941451/d865bcca-d786-45c1-adf6-09a727e6bad5/1786417036969.png '1786417036969.png')\n\n如图，希望支持 .atomgit",
+ "priority": null,
+ "internal_record": "https://zouwu.gitcode.com/requirements/requirement/detail/4861",
+ "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-10-30 09:20",
+   "body": "已上线，待验收"
+  },
+  {
+   "author": "Hly2700w",
+   "is_author": false,
+   "created_at": "2026-08-14 11:32",
+   "body": "内部记录：https://zouwu.gitcode.com/requirements/requirement/detail/4861"
+  }
+ ]
+}
