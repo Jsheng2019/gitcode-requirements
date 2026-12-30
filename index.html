@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>GitCode 需求跟踪</title>
+  <meta name="description" content="liujinsheng7 提交到 GitCode 的需求与问题：处理状态、优先级、描述和回复记录。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2317191d'/%3E%3Cpath d='M8 11h16M8 16h11M8 21h7' stroke='%23fff' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="page-head">
+      <h1>GitCode 需求跟踪</h1>
+      <p class="lede" id="lede">正在加载需求数据…</p>
+      <p class="stamp" id="stamp"></p>
+    </header>
+
+    <div class="toolbar">
+      <div class="tabs" id="tabs" role="group" aria-label="按状态筛选"></div>
+      <div class="tools">
+        <label class="search">
+          <span class="sr-only">搜索需求</span>
+          <input id="search" type="search" placeholder="搜索标题、描述或编号" autocomplete="off">
+        </label>
+        <label class="sort">
+          <span class="sr-only">排序方式</span>
+          <select id="sort">
+            <option value="created">最新提交在前</option>
+            <option value="updated">最近更新在前</option>
+          </select>
+        </label>
+      </div>
+    </div>
+
+    <p class="result" id="result" aria-live="polite"></p>
+
+    <main class="list" id="list">
+      <p class="notice">正在加载需求数据…</p>
+    </main>
+
+    <footer class="page-foot">
+      <p>状态依据 issue 的开放情况、“待验收”标签和是否已有回复得出：<strong>待回复</strong>表示尚未收到回复；<strong>已回复</strong>表示已有回复、issue 仍在处理；<strong>待验收</strong>表示 issue 带有“待验收”标签；<strong>已关闭</strong>表示 issue 已关闭。时间均为北京时间。</p>
+    </footer>
+  </div>
+
+  <noscript><p class="notice">此页面需要启用 JavaScript 才能显示需求列表。</p></noscript>
+
+  <script src="vendor/marked.min.js" defer></script>
+  <script src="vendor/purify.min.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
