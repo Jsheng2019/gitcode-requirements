@@ -1,5 +1,12 @@
 {
  "issues": {
+  "2205": {
+   "label": "",
+   "note": "已拉微信群单独讨论",
+   "color": "blue",
+   "updated_at": "2026-12-31 13:42",
+   "updated_by": "Jsheng2019"
+  },
   "2206": {
    "label": "",
    "note": "已同步 gitcode 方案供业务侧武凤翔评估，等待进一步反馈",
