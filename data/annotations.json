@@ -1,5 +1,12 @@
 {
  "issues": {
+  "2180": {
+   "label": "接纳",
+   "note": "需求已验收",
+   "color": "aqua",
+   "updated_at": "2026-12-31 15:37",
+   "updated_by": "Jsheng2019"
+  },
   "2182": {
    "label": "接纳",
    "note": "排期中",
