@@ -1,10 +1,10 @@
 {
  "issues": {
   "2180": {
-   "label": "",
-   "note": "需求已验收",
+   "label": "需求已验收",
+   "note": "",
    "color": "aqua",
-   "updated_at": "2026-12-31 15:37",
+   "updated_at": "2026-12-31 15:38",
    "updated_by": "Jsheng2019"
   },
   "2182": {
