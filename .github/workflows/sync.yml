@@ -1,0 +1,33 @@
+# Refreshes the exported issue data every hour and publishes it through GitHub Pages.
+name: Sync issues
+
+on:
+  schedule:
+    - cron: "12 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-issues
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+      - run: npm install -g @atomgit-cli/cli@0.19.0
+      - run: python3 sync.py
+        env:
+          GC_TOKEN: ${{ secrets.GITCODE_TOKEN }}
+      - name: Publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -m "Sync issues from GitCode" || echo "Nothing to publish"
+          # An annotation saved through the page may have reached main in the meantime.
+          git push || (git pull --rebase && git push)

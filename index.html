@@ -20,6 +20,10 @@
       <div class="tabs" id="tabs" role="group" aria-label="按状态筛选"></div>
       <div class="tools">
         <label class="select">
+          <span class="sr-only">按提交人筛选</span>
+          <select id="author"></select>
+        </label>
+        <label class="select">
           <span class="sr-only">按标签筛选</span>
           <select id="label"></select>
         </label>
@@ -51,7 +55,7 @@
     </main>
 
     <footer class="page-foot">
-      <p>页面数据是导出时的快照，最新状态以 GitCode 上的 issue 为准。</p>
+      <p>看板每小时自动同步一次。页面数据是同步时的快照，最新状态以 GitCode 上的 issue 为准。</p>
       <p>状态依据 issue 的开放情况、“待验收”标签和是否已有回复得出：<strong>待回复</strong>为尚未收到回复，<strong>已回复</strong>为已有回复且仍在处理，<strong>待验收</strong>为带有“待验收”标签，<strong>已拒绝</strong>为在 GitCode 上被标记为已拒绝，<strong>已关闭</strong>为其余已关闭的 issue。时间均为北京时间。</p>
     </footer>
   </div>

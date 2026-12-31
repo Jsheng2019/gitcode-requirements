@@ -15,6 +15,7 @@
 
   const state = {
     status: "all",
+    author: "",
     label: "",
     query: "",
     sort: "created_at",
@@ -29,6 +30,7 @@
 
   const byId = (id) => document.getElementById(id);
   const tabsEl = byId("tabs");
+  const authorEl = byId("author");
   const labelEl = byId("label");
   const rowsEl = byId("rows");
   const resultEl = byId("result");
@@ -344,6 +346,7 @@
       .filter(
         (issue) =>
           (state.status === "all" || issue.status === state.status) &&
+          (!state.author || issue.author === state.author) &&
           (!state.label || issue.labels.some((label) => label.name.toLowerCase() === state.label)) &&
           (!query || issue.search.includes(query)),
       )
@@ -353,7 +356,7 @@
   function renderRows() {
     const shown = visibleIssues();
     const query = state.query.trim();
-    const filtered = state.status !== "all" || state.label !== "" || query !== "";
+    const filtered = state.status !== "all" || state.author !== "" || state.label !== "" || query !== "";
     rowsEl.replaceChildren(...shown.map(buildRow));
     tableEl.hidden = shown.length === 0;
     noticeEl.hidden = shown.length !== 0;
@@ -388,8 +391,9 @@
   }
 
   function clearFilters() {
-    Object.assign(state, { status: "all", label: "", query: "" });
+    Object.assign(state, { status: "all", author: "", label: "", query: "" });
     byId("search").value = "";
+    authorEl.value = "";
     labelEl.value = "";
     syncTabs();
     renderRows();
@@ -446,6 +450,17 @@
     state.label = name.toLowerCase();
     labelEl.value = state.label;
     renderRows();
+  }
+
+  // Submitters with more issues come first in the menu.
+  function buildAuthorOptions() {
+    const counts = new Map();
+    for (const issue of data.issues) counts.set(issue.author, (counts.get(issue.author) || 0) + 1);
+    const authors = [...counts.keys()].sort((a, b) => counts.get(b) - counts.get(a) || a.localeCompare(b));
+    authorEl.replaceChildren(
+      new Option("全部提交人", ""),
+      ...authors.map((author) => new Option(`${author}（${counts.get(author)}）`, author)),
+    );
   }
 
   // Record sheet
@@ -816,11 +831,16 @@
     renderHead();
     buildTabs();
     buildLabelOptions();
+    buildAuthorOptions();
     byId("search").addEventListener("input", (event) => {
       state.query = event.target.value;
       refresh();
     });
     labelEl.addEventListener("change", (event) => setLabelFilter(event.target.value));
+    authorEl.addEventListener("change", (event) => {
+      state.author = event.target.value;
+      renderRows();
+    });
     for (const button of document.querySelectorAll(".sort")) button.addEventListener("click", () => applySort(button.dataset.key));
     byId("sheet-close").addEventListener("click", () => sheetEl.close());
     sheetEl.addEventListener("click", (event) => {
