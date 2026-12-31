@@ -1,11 +1,17 @@
 {
  "number": 2179,
- "issue_updated_at": "2026-12-23 10:20",
- "comment_count": 2,
+ "issue_updated_at": "2026-12-31 10:27",
+ "comment_count": 3,
  "body": "### 功能名称\n\n新增ations artifact容量显示和阈值告警功能\n\n### 功能描述\n\n新增ations artifact容量显示和阈值告警功能\n\n### 使用场景\n\nartifact容量不可见，当前门禁因容量不足而失败时才能感知到容量不足，新增容量显示和阈值告警功能，提醒管理员清理容量，避免门禁失败\n\n### 优先级\n\n中",
  "priority": "中",
  "internal_record": "https://zouwu.gitcode.com/requirements/requirement/detail/5617",
  "comments": [
+  {
+   "author": "lvyiming01",
+   "is_author": false,
+   "created_at": "2026-12-31 10:27",
+   "body": "已上线，待验收"
+  },
   {
    "author": "Hly2700w",
    "is_author": false,
